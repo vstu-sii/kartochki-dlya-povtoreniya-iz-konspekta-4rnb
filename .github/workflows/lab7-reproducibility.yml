@@ -1,0 +1,36 @@
+name: Lab7 archive reproducibility
+on:
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: Exact local final tag SHA after publication
+        required: true
+        type: string
+permissions:
+  contents: read
+jobs:
+  archive-smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.ref }}
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r backend/requirements.txt -r telegram_bot/requirements.txt pytest==8.3.4 pytest-asyncio==0.25.0
+      - run: python -m pytest tests/aiogram -q -o asyncio_mode=auto
+      - run: python -m unittest discover -s tests -p 'test_*.py'
+        env:
+          MODEL_PROVIDER: deterministic
+          TELEGRAM_BOT_TOKEN: ''
+      - name: Clean Compose and UI/API smoke
+        shell: pwsh
+        run: ./scripts/lab7/check-compose.ps1
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: lab7-clean-archive
+          path: artifacts/lab7-compose/

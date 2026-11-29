@@ -1,0 +1,11 @@
+INFO:     Started server process [26384]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:18708 (Press CTRL+C to quit)
+INFO:     127.0.0.1:50060 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50062 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50064 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50066 - "GET /openapi.json HTTP/1.1" 200 OK
+{"event": "llm_trace", "trace_id": "tr_57fb2acb077d44d8bbfce707fba22371", "timestamp": "2026-11-29T09:43:39.425296+00:00", "operation": "generate_cards", "model": "deterministic-grounded-v2", "prompt_sha256": "a8100a7aab271f02bcb8e5afb732d7faec6515401fcb05eb3b5211755dce963f", "prompt_chars": 1125, "prompt_preview": "[redacted]", "response": {"verdict": null, "card_count": 5, "prompt_version": "cards-v2.3", "usage": {"input_tokens": 281, "output_tokens": 505}, "fallback_reason": null, "validation_error": null, "cache_hit": false, "tool_status": "success"}, "latency_ms": 2, "fallback_used": false}
+INFO:     127.0.0.1:50070 - "POST /v1/ai/card-sets HTTP/1.1" 201 Created
+INFO:     127.0.0.1:50072 - "GET /v1/ai/card-sets/set_d1799e58131e4a639acea7b956ca6424 HTTP/1.1" 404 Not Found

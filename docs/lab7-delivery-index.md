@@ -1,0 +1,8 @@
+# Lab7 — delivery
+
+- [reviews/razbor-obrascheniy-v-podderzhku-rh5e/deploy-check.md](../reviews/razbor-obrascheniy-v-podderzhku-rh5e/deploy-check.md)
+- [reviews/razbor-obrascheniy-v-podderzhku-rh5e/infra-review.md](../reviews/razbor-obrascheniy-v-podderzhku-rh5e/infra-review.md)
+- [reviews/razbor-obrascheniy-v-podderzhku-rh5e/readme-pr.md](../reviews/razbor-obrascheniy-v-podderzhku-rh5e/readme-pr.md)
+- [docs/lab7-delivery-status.md](../docs/lab7-delivery-status.md)
+
+Общая база e2c808e6a8a032c198020c8e825f3a4f7654711a. Подготовлено локально 29.11.2026. Детальные ограничения и выполненные проверки указаны в каждом документе.

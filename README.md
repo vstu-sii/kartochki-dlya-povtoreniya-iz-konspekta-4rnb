@@ -1,112 +1,51 @@
-# Lab4 — Quality & Safety
+# Карточки для повторения из конспекта
 
-Актуальная проверка всей роли:
+Telegram-бот для подготовки к устному ответу. Загруженный PDF превращается в 5 или 10 карточек, ответы своими словами проходят разбор, наборы и прогресс сохраняются. Основной Telegram runtime находится в bot/, адаптер запуска — telegram_bot/app.py. Web API предыдущих лабораторных сохранён в backend/ и ml/.
 
-```bash
-python -m pip install -r backend/requirements.txt
-python tests/evals/run_full_suite.py
+## Версии
+
+Локальный итоговый пакет Lab7 собирается в lab7-final-review, тег final. Ролевые материалы находятся в lab7-product-review, lab7-ai-review, lab7-delivery-review и lab7-quality-review. Их общий runtime основан на e2c808e6a8a032c198020c8e825f3a4f7654711a. Статус фактических проверок находится в docs/lab7-delivery-status.md.
+
+Рецензируемый проект и сырые результаты — reviews/razbor-obrascheniy-v-podderzhku-rh5e/. Пакет для галереи — docs/gallery-submission.md после локальной сборки ролевых веток. Закрывающий отчёт — docs/quality/course-final.md.
+
+## Поднять архив через год
+
+Требуются Git и Docker Engine с Compose v2. Для использования старого локального тега final после clone нужен доступ к его опубликованному архиву или bundle. На момент подготовки Lab7 он существует только локально у владельца.
+
+```powershell
+git clone <адрес-архива-или-репозитория-с-тегом-final> flashcards
+Set-Location flashcards
+git checkout --detach final
+Copy-Item .env.example .env
 ```
 
-Нужен Git checkout с историей коммита Lab3 для воспроизводимого security-before.
-В CI используется Python 3.11 и fetch-depth: 0. Все модельные измерения локальные, без ключа Gemini.
+Первую техническую проверку выполните без токенов Telegram и провайдера. В .env задайте MODEL_PROVIDER=deterministic, очистите GEMINI_API_KEY и TELEGRAM_BOT_TOKEN. Это запускает локальный алгоритм Web API. Для реального Telegram-бота нужны ключ Gemini и токен BotFather.
 
-**Статус повторного локального прогона 19.10.2026: gate зелёный.** Все 132 уникальных golden-кейса исполняются; application 37/37, security after 17/17, review agreement 92,86%. Три дополнительных сценария имитируют атаки Demo Day. Таймаут инструмента, injection и повтор без identity закрыты точечными runtime-исправлениями и регрессионными сценариями. Окончательным релизным доказательством считается зелёный запуск того же gate на теге.
-
-- [Пороги, команды и результаты](docs/quality/lab4-quality-gates.md)
-- [Актуальный eval-отчёт и исторический baseline](docs/quality/eval-report-1.md)
-- [Открытые дефекты, владельцы и критерии закрытия](docs/quality/open-findings-lab4.md)
-- [Security before](docs/quality/security-report-1.md) / [after](docs/quality/security-report-2.md)
-
-В GitHub Actions можно вручную запустить **Lab4 full quality gates**.
-Даже при провале сохраняются JSON и логи всех наборов. Запрет merge требует назначения
-full-evals обязательной проверкой в настройках GitHub; наличие workflow само по себе этого не гарантирует.
-
-Ниже сохранена общая инструкция запуска прототипа предыдущей версии; она не является
-доказательством production-ready или закрытия перечисленных проблем.
-
----
-
-
-# Карточки для повторения — Lab 3 MVP
-
-Рабочий прототип подготовки к устной защите: интерфейс отправляет учебный текст в API, AI Service создаёт grounded-карточки, Application API сохраняет их в PostgreSQL, а dashboard показывает каждый модельный вызов.
-
-## Запуск одной командой
-
-```bash
-docker compose -f compose.yml up --build --wait
+```powershell
+docker compose -f compose.yml up --build -d --wait
+docker compose -f compose.yml ps
+Invoke-RestMethod http://localhost:8080/api/health
 ```
 
-После запуска:
+Web UI находится на http://localhost:8080, OpenAPI — http://localhost:8080/api/docs. Остановить сервисы с сохранением данных можно командой docker compose down. Повторный up использует сохранённый postgres-data volume. Веб-сервис Render использует единый корневой Dockerfile, Compose запускает отдельный telegram-bot. Одновременно один Telegram-токен должен обслуживаться одним активным адаптером.
 
-- приложение: http://localhost:8080;
-- OpenAPI backend: http://localhost:8080/api/docs;
-- трассировка prompt/response: http://localhost:3000;
-- health: `docker compose -f compose.yml ps` — все сервисы `healthy`.
+## Настройка Telegram
 
-Telegram Adapter входит в тот же Compose. Без токена он запускается в безопасном
-режиме ожидания, чтобы проверка проекта не зависела от секретов. Для настоящего
-бота создайте токен через BotFather и задайте `TELEGRAM_BOT_TOKEN` в локальном
-`.env` или в секретах прод-сервиса. После этого бот принимает PDF до 10 МБ и
-40 страниц, извлекает текст (для сканов использует OCR), создаёт карточки,
-показывает подтверждающую цитату и проверяет ответы по смыслу. Синонимы и
-формулировки своими словами разрешены — ответ не обязан совпадать с эталоном дословно.
-Оценки «полезно/не полезно» и текущая позиция сохраняются в БД; после `/start`
-бот продолжает последнюю незавершённую сессию.
-Локально адаптер использует long polling; на Render backend автоматически
-регистрирует защищённый webhook на `RENDER_EXTERNAL_URL`, поэтому сервису не
-нужно постоянно опрашивать Telegram.
+В .env заполните TELEGRAM_BOT_TOKEN и GEMINI_API_KEY. GEMINI_MODEL выбирает основную доступную ключу модель, GEMINI_FALLBACK_MODELS задаёт резервные через запятую. При общей квоте Google смена модели не создаёт новую квоту. На Render используйте PostgreSQL DATABASE_URL и секреты окружения. Локальный адаптер использует polling, Render регистрирует webhook. Исходные цитаты проверяются внутри генерации, пользователю Telegram они не показываются.
 
-Остановка с сохранением БД: `docker compose -f compose.yml down`. Полная очистка демонстрационных данных: `docker compose -f compose.yml down -v`.
+В меню доступны библиотека, повторение, PDF, прогресс и напоминания. Перед включением напоминаний пользователь указывает срок подготовки в днях, общий для его карточек, часовой пояс и удобный час. Кнопка «Следующая карточка» переводит дальше и планирует текущую через 10 минут. Напоминания требуют работающего процесса, бесплатный спящий сервис может задержать доставку.
 
-## Бесплатная модель Gemini
+## Проверки архива
 
-1. Получите API-ключ в [Google AI Studio](https://aistudio.google.com/apikey).
-2. Скопируйте `.env.example` в `.env`.
-3. Заполните `GEMINI_API_KEY` и оставьте `MODEL_PROVIDER=gemini`.
-4. Запустите Compose командой выше.
-
-Используется `gemini-3.8-flash` с JSON Schema. Для каждого запроса есть до трёх
-попыток; при лимите, сетевой ошибке или некорректном ответе включается локальный
-grounded baseline, поэтому бот не перестаёт работать. Ключи и `.env` не попадают
-в Git. Бесплатный тариф подходит для демонстрации и раннего пилота, но имеет
-лимиты. Кроме того, согласно условиям Google, данные бесплатного тарифа могут
-использоваться для улучшения продуктов. Для коммерческой работы с приватными
-учебными материалами нужен оплачиваемый тариф и политика обработки данных.
-
-## Проверки
-
-```bash
-python -m unittest discover -s tests -p "test_*.py"
-python tests/evals/run_application_evals.py
-docker compose -f compose.yml config --quiet
+```powershell
+python -m venv .venv
+.\.venv\Scripts\python -m pip install -r backend/requirements.txt -r telegram_bot/requirements.txt pytest==8.3.4 pytest-asyncio==0.25.0
+.\.venv\Scripts\python -m pytest tests/aiogram -q -o asyncio_mode=auto
+.\.venv\Scripts\python -m unittest discover -s tests -p 'test_*.py'
 ```
 
-Application eval пишет `artifacts/evals/application-results.json`. CI дополнительно
-запускает unit-тесты, собирает Compose, ждёт health checks и проверяет сквозной
-путь UI → API → модель → БД.
+Полный legacy gate запускается командой python tests/evals/run_full_suite.py. Ему нужна история Git для security-before. Он измеряет предыдущий Web/API baseline, для нового aiogram Gemini adapter нужен отдельный live golden. scripts/lab7/check-compose.ps1 сохраняет протокол контейнерного smoke. Подготовленный workflow .github/workflows/lab7-reproducibility.yml запускает тот же smoke на указанном ref после разрешённой публикации.
 
-## Состав системы
+Публичный адрес — https://kartochki-dlya-povtoreniya-iz-konspekta.onrender.com/. Доступность на 29.11.2026 проверена в docs/lab7-delivery-status.md. Необходимы действующая БД и квоты модели. Зависимости Python зафиксированы, Docker base tags в старой конфигурации не закреплены digest, для побитового архива требуется отдельно сохранить образы и их digests.
 
-| Компонент | Путь | Ответственность |
-|---|---|---|
-| Telegram Adapter | `telegram_bot/` | PDF из Telegram, карточки, ответы и кнопки |
-| Web-клиент | `frontend/prototype/` | браузерный E2E, loading/error states, карточка и review |
-| Application API | `backend/` | валидация, async-вызов AI, идемпотентность, сохранение |
-| Baseline | `ml/models/baseline.py` | structured cards/review, retry и fallback |
-| Trace SDK/dashboard | `ml/tracing/` | хеш/размер запроса, model, latency, usage и fallback; текст скрыт по умолчанию |
-| БД | `backend/models/`, `migrations/` | documents, card sets, cards, reviews, study sessions, ratings |
-| Evals | `tests/evals/`, `.github/workflows/evals.yml` | mini/full прогоны и порог CI |
-| Product validation | `docs/use-cases/validation-lab3.md` | E2E, отклонения, задачи и владельцы |
-
-## Границы готовности
-
-- карточки grounded: каждая содержит страницу и дословную цитату из PDF;
-- ответ Gemini проходит строгую JSON-схему и серверную проверку grounding;
-- трассы по умолчанию не содержат текст PDF (`TRACE_CONTENT=false`);
-- прогресс и история оценок сохраняются, незавершённая сессия восстанавливается;
-- сессии старше 30 дней не открываются;
-- `render.yaml` обновляет существующий Render-сервис, а не создаёт новый продукт;
-- перед реальными продажами выполните чек-лист `docs/production-readiness.md`.
-
-Правила работы команды: `CONTRIBUTING.md`. Полный отчёт ограничений: `docs/iteration-notes.md`.
+Историческая инструкция сохранена в docs/archive/README-before-lab7.md. Результаты старых лабораторных относятся к названным там версиям.
