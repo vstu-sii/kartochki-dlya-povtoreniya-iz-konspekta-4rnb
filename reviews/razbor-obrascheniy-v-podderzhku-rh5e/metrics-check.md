@@ -1,7 +1,5 @@
 # Протокол воспроизведения метрик AI
 
-Проверка 29.11.2026. Команда `razbor-obrascheniy-v-podderzhku-rh5e`, тег `lab6-quality-demo-2026-11-26-r1`, SHA `c0d8e441bffdfc184f162d0fce6cb1ae0a3fe72e`. Зависимость evals `8f6d9bc0b9ec13ddf6ce6f147ab177258564a51c`, runtime `1a44f7186ef6cb97ed2e5888e9a94bc1a5cae13e`.
-
 ## Выполнено
 
 Повторён авторский LAB06 runner на точном теге с опубликованной зависимостью LAB05. JSON полного результата находится в Quality-пакете `evidence/peer-evals/full-quality/report.json`. В текущей AI-ветке собственная машинная сверка `evidence/metrics-comparison.json` содержит объявленное и воспроизведённое значения. Все восемь сравнений совпали.
