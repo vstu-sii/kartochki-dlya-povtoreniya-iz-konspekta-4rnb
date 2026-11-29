@@ -1,0 +1,27 @@
+[
+  {
+    "label": "LAB03 raw",
+    "source": "../../ml/experiments/lab5/history/lab3-first-mistral.json",
+    "exists_at_tag": false
+  },
+  {
+    "label": "LAB04 replay",
+    "source": "../../tests/evidence/model-v2.1/current-runtime-replay-taxonomy.json",
+    "exists_at_tag": false
+  },
+  {
+    "label": "12.11 live",
+    "source": "../quality/final-quality-report.md",
+    "exists_at_tag": false
+  },
+  {
+    "label": "19.11 live",
+    "source": "../experiments/lab5-final-20261119.md",
+    "exists_at_tag": false
+  },
+  {
+    "label": "26.11 replay",
+    "source": "../experiments/lab5-category.md",
+    "exists_at_tag": false
+  }
+]

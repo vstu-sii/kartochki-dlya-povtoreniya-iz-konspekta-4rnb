@@ -1,0 +1,16 @@
+{
+  "checks": [
+    {
+      "suite": "unittest",
+      "exit_code": 0
+    },
+    {
+      "suite": "aiogram",
+      "exit_code": 0
+    },
+    {
+      "suite": "legacy-full-suite",
+      "exit_code": 0
+    }
+  ]
+}

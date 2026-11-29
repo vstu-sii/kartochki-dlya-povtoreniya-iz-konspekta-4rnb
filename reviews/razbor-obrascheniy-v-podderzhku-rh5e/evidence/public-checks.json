@@ -1,0 +1,47 @@
+{
+  "checked_at": "2026-11-29T09:31:20.995272+00:00",
+  "scope": "public unauthenticated HTTP boundary checks; no paid model calls requested",
+  "checks": [
+    {
+      "method": "GET",
+      "url": "https://siiski-volchkova-shared-repository-ic7x.onrender.com/health",
+      "status": 200,
+      "elapsed_seconds": 18.062,
+      "body": "{\"status\":\"ok\",\"baseline_mode\":\"cascade\",\"architecture\":\"event-queue-v1\",\"infrastructure\":\"lab04\",\"revision\":\"1a44f7186ef6cb97ed2e5888e9a94bc1a5cae13e\"}"
+    },
+    {
+      "method": "GET",
+      "url": "https://siiski-volchkova-shared-repository-ic7x.onrender.com/",
+      "status": 200,
+      "elapsed_seconds": 0.594,
+      "body": "HTML omitted"
+    },
+    {
+      "method": "GET",
+      "url": "https://siiski-volchkova-shared-repository-ic7x.onrender.com/api/tickets",
+      "status": 401,
+      "elapsed_seconds": 0.516,
+      "body": "{\"detail\":\"Operator authentication required\"}"
+    },
+    {
+      "method": "GET",
+      "url": "https://siiski-volchkova-shared-repository-ic7x.onrender.com/metrics",
+      "status": 401,
+      "elapsed_seconds": 0.515,
+      "body": "{\"detail\":\"Authentication required\"}"
+    },
+    {
+      "method": "POST",
+      "url": "https://siiski-volchkova-shared-repository-ic7x.onrender.com/api/demo/tickets",
+      "status": 401,
+      "elapsed_seconds": 0.563,
+      "body": "{\"detail\":\"Operator authentication required\"}"
+    },
+    {
+      "method": "GET",
+      "url": "https://kartochki-dlya-povtoreniya-iz-konspekta.onrender.com/health",
+      "error": "ReadTimeout",
+      "elapsed_seconds": 55.531
+    }
+  ]
+}

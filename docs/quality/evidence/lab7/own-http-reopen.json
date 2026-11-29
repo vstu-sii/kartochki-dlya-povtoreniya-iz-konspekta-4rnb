@@ -1,0 +1,29 @@
+{
+  "scope": "same isolated SQLite after process restart; synthetic records only",
+  "checks": [
+    {
+      "method": "GET",
+      "path": "/v1/ai/card-sets/latest",
+      "status": 200,
+      "same_id": true,
+      "auth": "none",
+      "finding": "global latest set is readable without identity"
+    },
+    {
+      "method": "POST",
+      "path": "/v1/ai/sessions",
+      "status": 201
+    },
+    {
+      "method": "GET",
+      "path": "/v1/ai/sessions/<id>",
+      "status": 200,
+      "same_card_set": true
+    },
+    {
+      "path": "/v1/ai/sessions/<id>",
+      "status": 401,
+      "auth": "none"
+    }
+  ]
+}
