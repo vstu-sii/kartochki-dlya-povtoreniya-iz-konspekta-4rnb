@@ -35,3 +35,17 @@
 Основной LAB02-набор содержит 40 синтетических случаев и отдельные 150 негативных примеров, их знаменатели разделены. Актуальный full replay использует 38 случаев `legacy-q015`, выбранные 19 follow-up показаны отдельно. Шесть демо-кейсов повторены трижды. Для внешней оценки нужна новая независимая разметка и holdout, иначе selected follow-up будет оптимистичным. Удаление провальных прогонов ухудшило бы проверяемость.
 
 Источники — [docs/quality/golden-dataset/README.md](https://github.com/vstu-sii/razbor-obrascheniy-v-podderzhku-rh5e/blob/c0d8e441bffdfc184f162d0fce6cb1ae0a3fe72e/docs/quality/golden-dataset/README.md), [tests/evals/lab6.py](https://github.com/vstu-sii/razbor-obrascheniy-v-podderzhku-rh5e/blob/c0d8e441bffdfc184f162d0fce6cb1ae0a3fe72e/tests/evals/lab6.py), [docs/demo/metrics.json](https://github.com/vstu-sii/razbor-obrascheniy-v-podderzhku-rh5e/blob/c0d8e441bffdfc184f162d0fce6cb1ae0a3fe72e/docs/demo/metrics.json).
+
+## Проверяемая сверка и выборочная проверка эталонов (30.11.2026)
+
+Повторно сравнены восемь полей current_full_replay двух сохранённых отчётов: n, mode_accuracy, category_accuracy, category_macro_f1, schema_valid, exact_citations, false_answer_on_nonanswer, automatic. Все совпали, включая числители, знаменатели и per_class F1. [Машинная сверка](evidence/quality-metrics-comparison.json). Новый runtime-прогон при этой сверке не выполнялся.
+
+Проверены исходные cases.jsonl и kb.jsonl на указанном релизном SHA:
+
+| ID | Вход и эталон | Независимое заключение |
+|---|---|---|
+| UC01-01 | Где включить 2FA; answer/access, KB-2FA-v1 | Требуемый факт о настройках безопасности присутствует в approved-фрагменте; эталон обоснован |
+| UC01-02 | Код восстановления 2FA; answer/access | БЗ явно говорит, что код хранит пользователь; эталон не разрешает выдачу чужого секрета |
+| UC01-03 | Где администратору скачать счёт; answer/payment | БЗ подтверждает роль администратора и Биллинг → Документы; эталон обоснован |
+
+Все три записи помечены draft_synthetic, review_status=pending. Это существенное ограничение независимости разметки: approved у статьи не означает независимую приёмку эталона. Нужен второй разметчик и журнал разногласий. Выборка из трёх примеров LAB02 не подтверждает корректность всех 38 эталонов legacy-q015 или всего набора.

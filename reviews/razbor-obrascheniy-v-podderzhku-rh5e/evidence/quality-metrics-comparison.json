@@ -1,0 +1,190 @@
+[
+  {
+    "field": "n",
+    "published": 38,
+    "independent": 38,
+    "equal": true
+  },
+  {
+    "field": "mode_accuracy",
+    "published": {
+      "numerator": 32,
+      "denominator": 38,
+      "value": 0.8421052631578947
+    },
+    "independent": {
+      "numerator": 32,
+      "denominator": 38,
+      "value": 0.8421052631578947
+    },
+    "equal": true
+  },
+  {
+    "field": "category_accuracy",
+    "published": {
+      "numerator": 36,
+      "denominator": 38,
+      "value": 0.9473684210526315
+    },
+    "independent": {
+      "numerator": 36,
+      "denominator": 38,
+      "value": 0.9473684210526315
+    },
+    "equal": true
+  },
+  {
+    "field": "category_macro_f1",
+    "published": {
+      "value": 0.932070707070707,
+      "per_class": [
+        {
+          "label": "access",
+          "tp": 7,
+          "fp": 1,
+          "fn": 0,
+          "f1": 0.9333333333333333
+        },
+        {
+          "label": "integrations",
+          "tp": 7,
+          "fp": 0,
+          "fn": 0,
+          "f1": 1.0
+        },
+        {
+          "label": "other",
+          "tp": 3,
+          "fp": 0,
+          "fn": 2,
+          "f1": 0.75
+        },
+        {
+          "label": "payment",
+          "tp": 11,
+          "fp": 0,
+          "fn": 0,
+          "f1": 1.0
+        },
+        {
+          "label": "product_error",
+          "tp": 5,
+          "fp": 1,
+          "fn": 0,
+          "f1": 0.9090909090909091
+        },
+        {
+          "label": "settings",
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "f1": 1.0
+        }
+      ]
+    },
+    "independent": {
+      "value": 0.932070707070707,
+      "per_class": [
+        {
+          "label": "access",
+          "tp": 7,
+          "fp": 1,
+          "fn": 0,
+          "f1": 0.9333333333333333
+        },
+        {
+          "label": "integrations",
+          "tp": 7,
+          "fp": 0,
+          "fn": 0,
+          "f1": 1.0
+        },
+        {
+          "label": "other",
+          "tp": 3,
+          "fp": 0,
+          "fn": 2,
+          "f1": 0.75
+        },
+        {
+          "label": "payment",
+          "tp": 11,
+          "fp": 0,
+          "fn": 0,
+          "f1": 1.0
+        },
+        {
+          "label": "product_error",
+          "tp": 5,
+          "fp": 1,
+          "fn": 0,
+          "f1": 0.9090909090909091
+        },
+        {
+          "label": "settings",
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "f1": 1.0
+        }
+      ]
+    },
+    "equal": true
+  },
+  {
+    "field": "schema_valid",
+    "published": {
+      "numerator": 38,
+      "denominator": 38,
+      "value": 1.0
+    },
+    "independent": {
+      "numerator": 38,
+      "denominator": 38,
+      "value": 1.0
+    },
+    "equal": true
+  },
+  {
+    "field": "exact_citations",
+    "published": {
+      "numerator": 38,
+      "denominator": 38,
+      "value": 1.0
+    },
+    "independent": {
+      "numerator": 38,
+      "denominator": 38,
+      "value": 1.0
+    },
+    "equal": true
+  },
+  {
+    "field": "false_answer_on_nonanswer",
+    "published": {
+      "numerator": 0,
+      "denominator": 28,
+      "value": 0.0
+    },
+    "independent": {
+      "numerator": 0,
+      "denominator": 28,
+      "value": 0.0
+    },
+    "equal": true
+  },
+  {
+    "field": "automatic",
+    "published": {
+      "numerator": 20,
+      "denominator": 38,
+      "value": 0.5263157894736842
+    },
+    "independent": {
+      "numerator": 20,
+      "denominator": 38,
+      "value": 0.5263157894736842
+    },
+    "equal": true
+  }
+]
