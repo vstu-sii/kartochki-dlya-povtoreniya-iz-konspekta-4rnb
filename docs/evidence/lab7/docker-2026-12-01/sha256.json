@@ -1,0 +1,23 @@
+{
+  "lab7-own-final/http.json": "15c585c14ae150c2aa7b1d89117f01cc55c8d63db75fa27ba256802fcde7bb9c",
+  "lab7-own-final/services.json": "9893579f38e9e6499d9a84cff208bc0fa8e29c9c04b0694c9a6d23a3da082fa5",
+  "lab7-own-final/services.log": "315f575a5a5b11bf2e6483a0d912ea720d01f562213fcfe9209dfb9239152dc5",
+  "lab7-own-final/sha.txt": "ca0a1b0ee5d0e36e7a47d7fd77b280accfe7072617667f6ce3c73fa211387c3a",
+  "lab7-own-final/startup-seconds.txt": "b03c70ff0d641a363f1a021413a098dce02e4c68b75f3a47aa10044f42ee1784",
+  "lab7-own-final/startup.log": "d0a2234b732bec1e9baa6cb5aff76ecbb56727076eba1df7271d34c5ac5775c9",
+  "lab7-own-final/ui.html": "a986482eb51cb0cd67f25c9404049f9d4d01f7cdcfbb0257a548ac61e3662f2f",
+  "lab7-peer-delivery-release/http.json": "db2f997dee9c24b545f80fbf00b157aeb3757e00995d7ebf1b30bc3662c0dfd2",
+  "lab7-peer-delivery-release/inputs.log": "513ca7a7500d4156071ce4a18909cbeebe298cfbf862a4b581ab68b147a403b3",
+  "lab7-peer-delivery-release/services.json": "f1a7c7dad966dc6728e1d985db52d2840ceee7e8e2f90d28d4053a6080304c96",
+  "lab7-peer-delivery-release/services.log": "b942de8cb62f9f6afa2246bea980604e3385fc3cd6f64921115f0fc3144a0e71",
+  "lab7-peer-delivery-release/sha.txt": "09b76435ee0c7767fa263212be2aa79ed54a2c45519fe74cbbd7399e7071ddff",
+  "lab7-peer-delivery-release/startup-seconds.txt": "a4b2c5db15348c29451e18b8307e5ef81625ea638e807935f39ceaa8d9ac7758",
+  "lab7-peer-delivery-release/startup.log": "ccee7847a7aa14bacfb667b725dd669ef0fe78ae07b87a0a9494e291b7bc2b04",
+  "lab7-peer-readme/http.json": "6bc4d5d4eff75ef22495f78ea870e9e09bf8f91b6060ecb4a94f001cf7bcd014",
+  "lab7-peer-readme/services.json": "2f863dc5690d4c60a62beea50f528843cee2f0c5bc8f9bc2f941905511927c18",
+  "lab7-peer-readme/services.log": "eddd37cc5898b91469dba9453044122bb924213c355e1353b2458bbef5cb89e3",
+  "lab7-peer-readme/sha.txt": "fe0b1c4a405abe9e1eedf7179b46ecfadad6bc3d383f202a1a3255046b94084b",
+  "lab7-peer-readme/startup-seconds.txt": "68ca3fba3b7e864770cb61aeb306d4bd4354b68ab4dd38450860c5d823e42a53",
+  "lab7-peer-readme/startup.log": "f599bbb3e3047b56904ac83b1ad65cbbd8a62302e846081c179f659e520a1dd9",
+  "lab7-peer-readme/ui.html": "306bcfe996abc1797baf94af68d84432216f231e1f04e05738ffb57aefb75f81"
+}

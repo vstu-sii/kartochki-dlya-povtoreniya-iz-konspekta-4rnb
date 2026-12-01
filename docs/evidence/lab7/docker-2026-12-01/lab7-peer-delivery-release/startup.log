@@ -1,0 +1,401 @@
+ Image python:3.12-slim Pulling 
+ Image postgres:16-alpine Pulling 
+ Image support-triage:lab04 Pulling 
+ Image support-triage:lab04 Pulling 
+ Image support-triage:lab04 Pulling 
+ Image support-triage:lab04 Error pull access denied for support-triage, repository does not exist or may require 'docker login'
+ Image support-triage:lab04 Error pull access denied for support-triage, repository does not exist or may require 'docker login'
+ Image support-triage:lab04 Error pull access denied for support-triage, repository does not exist or may require 'docker login'
+ 98e9a0326760 Pulling fs layer 0B
+ 59b353deb50e Pulling fs layer 0B
+ b9f6a8f632b2 Pulling fs layer 0B
+ 8e5860b895ab Pulling fs layer 0B
+ 7a36a4ed4172 Pulling fs layer 0B
+ 6cedc56424d1 Pulling fs layer 0B
+ 576cb8ef4643 Pulling fs layer 0B
+ 47714f1b82c2 Pulling fs layer 0B
+ 881fc932939e Pulling fs layer 0B
+ cc382d912eb7 Pulling fs layer 0B
+ 40748add9f4f Pulling fs layer 0B
+ 30cf67d7101c Pulling fs layer 0B
+ 286d8c291daa Pulling fs layer 0B
+ e3e428093f5e Pulling fs layer 0B
+ 98e9a0326760 Download complete 0B
+ b9f6a8f632b2 Download complete 0B
+ 40748add9f4f Downloading 15.73MB
+ 286d8c291daa Download complete 0B
+ 30cf67d7101c Download complete 0B
+ e3e428093f5e Downloading 5.243MB
+ 59b353deb50e Download complete 0B
+ cc382d912eb7 Download complete 0B
+ 881fc932939e Downloading 1.049MB
+ 47714f1b82c2 Download complete 0B
+ 7a36a4ed4172 Download complete 0B
+ 6cedc56424d1 Download complete 0B
+ 8e5860b895ab Download complete 0B
+ 576cb8ef4643 Downloading 5.243MB
+ 40748add9f4f Downloading 25.17MB
+ 881fc932939e Download complete 0B
+ 576cb8ef4643 Downloading 16.78MB
+ 02682a6b40e8 Download complete 0B
+ dada3b93fb98 Downloading 598kB
+ 21a336b2ac9e Download complete 0B
+ 111e8faa2bc5 Downloading 2.151MB
+ 881fc932939e Extracting 1B
+ 40748add9f4f Downloading 29.84MB
+ 576cb8ef4643 Downloading 53.48MB
+ dada3b93fb98 Download complete 0B
+ e3e428093f5e Download complete 0B
+ 111e8faa2bc5 Download complete 0B
+ 881fc932939e Extracting 1B
+ 576cb8ef4643 Downloading 94.37MB
+ 40748add9f4f Download complete 0B
+ 59b353deb50e Pull complete 0B
+ 40748add9f4f Extracting 1B
+ 6cedc56424d1 Pull complete 0B
+ 881fc932939e Pull complete 0B
+ 576cb8ef4643 Downloading 111.5MB
+ cc382d912eb7 Pull complete 0B
+ 40748add9f4f Extracting 1B
+ 7a36a4ed4172 Pull complete 0B
+ 576cb8ef4643 Downloading 111.5MB
+ 40748add9f4f Extracting 1B
+ 576cb8ef4643 Downloading 111.5MB
+ 40748add9f4f Extracting 1B
+ 576cb8ef4643 Downloading 111.5MB
+ 40748add9f4f Extracting 1B
+ 576cb8ef4643 Downloading 111.5MB
+ 40748add9f4f Extracting 1B
+ 576cb8ef4643 Download complete 0B
+ 30cf67d7101c Extracting 1B
+ 40748add9f4f Pull complete 0B
+ 576cb8ef4643 Extracting 1B
+ 30cf67d7101c Pull complete 0B
+ e3e428093f5e Extracting 1B
+ 576cb8ef4643 Extracting 1B
+ e3e428093f5e Extracting 1B
+ 576cb8ef4643 Extracting 1B
+ e3e428093f5e Extracting 1B
+ 576cb8ef4643 Extracting 1B
+ 286d8c291daa Pull complete 0B
+ e3e428093f5e Pull complete 0B
+ Image python:3.12-slim Pulled 
+ 576cb8ef4643 Extracting 1B
+ 576cb8ef4643 Extracting 1B
+ 576cb8ef4643 Extracting 1B
+ 576cb8ef4643 Extracting 1B
+ 576cb8ef4643 Extracting 1B
+ 576cb8ef4643 Extracting 1B
+ 576cb8ef4643 Extracting 1B
+ 576cb8ef4643 Extracting 2B
+ 576cb8ef4643 Extracting 2B
+ 98e9a0326760 Extracting 1B
+ b9f6a8f632b2 Pull complete 0B
+ 47714f1b82c2 Pull complete 0B
+ 8e5860b895ab Pull complete 0B
+ 576cb8ef4643 Pull complete 0B
+ 98e9a0326760 Pull complete 0B
+ Image postgres:16-alpine Pulled 
+ Image support-triage:lab04 Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 774B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 941B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/python:3.12-slim@sha256:5e2bdb1b0d542d5039cffb8181c65930093949194a65c365dfb1b0fe13a4fa5b
+#3 ...
+
+#4 [auth] library/python:pull token for registry-1.docker.io
+#4 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/python:3.12-slim@sha256:5e2bdb1b0d542d5039cffb8181c65930093949194a65c365dfb1b0fe13a4fa5b
+#3 DONE 0.7s
+
+#5 [internal] load build context
+#5 transferring context: 406.69kB done
+#5 DONE 0.0s
+
+#6 [ 1/10] FROM docker.io/library/python:3.12-slim@sha256:5e2bdb1b0d542d5039cffb8181c65930093949194a65c365dfb1b0fe13a4fa5b
+#6 resolve docker.io/library/python:3.12-slim@sha256:5e2bdb1b0d542d5039cffb8181c65930093949194a65c365dfb1b0fe13a4fa5b done
+#6 sha256:05e0eee5572e9c9f50408a2132590133b830a668a1cf2ff2b150f19c57707e2b 248B / 248B 0.1s done
+#6 sha256:2dc99d2d0a39fce31e37615eb4c932e16dcc4c2b0ce9993714280081b5dbe085 0B / 12.12MB 0.2s
+#6 sha256:2dc99d2d0a39fce31e37615eb4c932e16dcc4c2b0ce9993714280081b5dbe085 12.12MB / 12.12MB 0.3s
+#6 sha256:68bced9e0afa4479df17c3646e27c7c7e9ce9ba70c0e6c73b6826487b89037d9 1.29MB / 1.29MB 0.2s done
+#6 sha256:37fb86c2a767b88d500c6872195f88078f64765fe0d2f9cc375cc2efbd4c0a41 0B / 29.86MB 0.2s
+#6 sha256:2dc99d2d0a39fce31e37615eb4c932e16dcc4c2b0ce9993714280081b5dbe085 12.12MB / 12.12MB 0.4s done
+#6 sha256:37fb86c2a767b88d500c6872195f88078f64765fe0d2f9cc375cc2efbd4c0a41 29.86MB / 29.86MB 0.3s
+#6 sha256:37fb86c2a767b88d500c6872195f88078f64765fe0d2f9cc375cc2efbd4c0a41 29.86MB / 29.86MB 0.4s done
+#6 extracting sha256:37fb86c2a767b88d500c6872195f88078f64765fe0d2f9cc375cc2efbd4c0a41
+#6 extracting sha256:37fb86c2a767b88d500c6872195f88078f64765fe0d2f9cc375cc2efbd4c0a41 0.5s done
+#6 DONE 1.0s
+
+#6 [ 1/10] FROM docker.io/library/python:3.12-slim@sha256:5e2bdb1b0d542d5039cffb8181c65930093949194a65c365dfb1b0fe13a4fa5b
+#6 extracting sha256:68bced9e0afa4479df17c3646e27c7c7e9ce9ba70c0e6c73b6826487b89037d9 0.0s done
+#6 extracting sha256:2dc99d2d0a39fce31e37615eb4c932e16dcc4c2b0ce9993714280081b5dbe085
+#6 extracting sha256:2dc99d2d0a39fce31e37615eb4c932e16dcc4c2b0ce9993714280081b5dbe085 0.2s done
+#6 DONE 1.2s
+
+#6 [ 1/10] FROM docker.io/library/python:3.12-slim@sha256:5e2bdb1b0d542d5039cffb8181c65930093949194a65c365dfb1b0fe13a4fa5b
+#6 extracting sha256:05e0eee5572e9c9f50408a2132590133b830a668a1cf2ff2b150f19c57707e2b done
+#6 DONE 1.2s
+
+#7 [ 2/10] WORKDIR /app
+#7 DONE 3.2s
+
+#8 [ 3/10] COPY requirements.lock ./requirements.lock
+#8 DONE 0.0s
+
+#9 [ 4/10] RUN pip install --no-cache-dir -r requirements.lock
+#9 1.058 Collecting annotated-types==0.8.0 (from -r requirements.lock (line 2))
+#9 1.102   Downloading annotated_types-0.8.0-py3-none-any.whl.metadata (15 kB)
+#9 1.129 Collecting anyio==4.16.0 (from -r requirements.lock (line 3))
+#9 1.142   Downloading anyio-4.16.0-py3-none-any.whl.metadata (4.7 kB)
+#9 1.164 Collecting attrs==26.1.0 (from -r requirements.lock (line 4))
+#9 1.176   Downloading attrs-26.1.0-py3-none-any.whl.metadata (8.8 kB)
+#9 1.196 Collecting backoff==2.2.1 (from -r requirements.lock (line 5))
+#9 1.209   Downloading backoff-2.2.1-py3-none-any.whl.metadata (14 kB)
+#9 1.235 Collecting certifi==2026.10.23 (from -r requirements.lock (line 6))
+#9 1.247   Downloading certifi-2026.10.23-py3-none-any.whl.metadata (2.5 kB)
+#9 1.358 Collecting charset-normalizer==3.5.2 (from -r requirements.lock (line 7))
+#9 1.371   Downloading charset_normalizer-3.5.2-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (46 kB)
+#9 1.405 Collecting click==8.5.1 (from -r requirements.lock (line 8))
+#9 1.417   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+#9 1.474 Collecting fastapi==0.115.6 (from -r requirements.lock (line 9))
+#9 1.487   Downloading fastapi-0.115.6-py3-none-any.whl.metadata (27 kB)
+#9 1.512 Collecting googleapis-common-protos==1.76.0 (from -r requirements.lock (line 10))
+#9 1.524   Downloading googleapis_common_protos-1.76.0-py3-none-any.whl.metadata (8.5 kB)
+#9 1.542 Collecting h11==0.16.0 (from -r requirements.lock (line 11))
+#9 1.555   Downloading h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+#9 1.576 Collecting httpcore==1.0.9 (from -r requirements.lock (line 12))
+#9 1.588   Downloading httpcore-1.0.9-py3-none-any.whl.metadata (21 kB)
+#9 1.608 Collecting httpcore2==2.16.0 (from -r requirements.lock (line 13))
+#9 1.621   Downloading httpcore2-2.16.0-py3-none-any.whl.metadata (27 kB)
+#9 1.645 Collecting httpx==0.28.1 (from -r requirements.lock (line 14))
+#9 1.657   Downloading httpx-0.28.1-py3-none-any.whl.metadata (7.1 kB)
+#9 1.676 Collecting httpx2==2.16.0 (from -r requirements.lock (line 15))
+#9 1.689   Downloading httpx2-2.16.0-py3-none-any.whl.metadata (10 kB)
+#9 1.710 Collecting idna==3.20 (from -r requirements.lock (line 16))
+#9 1.722   Downloading idna-3.20-py3-none-any.whl.metadata (7.2 kB)
+#9 1.784 Collecting jiter==0.19.0 (from -r requirements.lock (line 17))
+#9 1.797   Downloading jiter-0.19.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (5.2 kB)
+#9 1.821 Collecting jsonschema==4.25.1 (from -r requirements.lock (line 18))
+#9 1.834   Downloading jsonschema-4.25.1-py3-none-any.whl.metadata (7.6 kB)
+#9 1.854 Collecting jsonschema-specifications==2025.9.1 (from -r requirements.lock (line 19))
+#9 1.866   Downloading jsonschema_specifications-2025.9.1-py3-none-any.whl.metadata (2.9 kB)
+#9 1.923 Collecting langfuse==4.0.0 (from -r requirements.lock (line 20))
+#9 1.936   Downloading langfuse-4.0.0-py3-none-any.whl.metadata (2.4 kB)
+#9 1.987 Collecting openai==3.46.0 (from -r requirements.lock (line 21))
+#9 1.999   Downloading openai-3.46.0-py3-none-any.whl.metadata (45 kB)
+#9 2.026 Collecting opentelemetry-api==1.45.2 (from -r requirements.lock (line 22))
+#9 2.039   Downloading opentelemetry_api-1.45.2-py3-none-any.whl.metadata (1.4 kB)
+#9 2.056 Collecting opentelemetry-exporter-http-transport==0.66b2 (from -r requirements.lock (line 23))
+#9 2.068   Downloading opentelemetry_exporter_http_transport-0.66b2-py3-none-any.whl.metadata (2.3 kB)
+#9 2.085 Collecting opentelemetry-exporter-otlp-common==0.66b2 (from -r requirements.lock (line 24))
+#9 2.098   Downloading opentelemetry_exporter_otlp_common-0.66b2-py3-none-any.whl.metadata (1.9 kB)
+#9 2.117 Collecting opentelemetry-exporter-otlp-proto-common==1.45.2 (from -r requirements.lock (line 25))
+#9 2.130   Downloading opentelemetry_exporter_otlp_proto_common-1.45.2-py3-none-any.whl.metadata (1.8 kB)
+#9 2.151 Collecting opentelemetry-exporter-otlp-proto-http==1.45.2 (from -r requirements.lock (line 26))
+#9 2.163   Downloading opentelemetry_exporter_otlp_proto_http-1.45.2-py3-none-any.whl.metadata (3.0 kB)
+#9 2.186 Collecting opentelemetry-proto==1.45.2 (from -r requirements.lock (line 27))
+#9 2.199   Downloading opentelemetry_proto-1.45.2-py3-none-any.whl.metadata (2.3 kB)
+#9 2.221 Collecting opentelemetry-sdk==1.45.2 (from -r requirements.lock (line 28))
+#9 2.233   Downloading opentelemetry_sdk-1.45.2-py3-none-any.whl.metadata (1.6 kB)
+#9 2.256 Collecting opentelemetry-semantic-conventions==0.66b2 (from -r requirements.lock (line 29))
+#9 2.268   Downloading opentelemetry_semantic_conventions-0.66b2-py3-none-any.whl.metadata (2.4 kB)
+#9 2.289 Collecting packaging==25.0 (from -r requirements.lock (line 30))
+#9 2.301   Downloading packaging-25.0-py3-none-any.whl.metadata (3.3 kB)
+#9 2.394 Collecting protobuf==7.36.2 (from -r requirements.lock (line 31))
+#9 2.408   Downloading protobuf-7.36.2-cp310-abi3-manylinux2014_x86_64.whl.metadata (595 bytes)
+#9 2.429 Collecting psycopg==3.2.13 (from -r requirements.lock (line 32))
+#9 2.441   Downloading psycopg-3.2.13-py3-none-any.whl.metadata (4.5 kB)
+#9 2.558 Collecting psycopg-binary==3.2.13 (from -r requirements.lock (line 33))
+#9 2.571   Downloading psycopg_binary-3.2.13-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (2.9 kB)
+#9 2.637 Collecting pydantic==2.14.3 (from -r requirements.lock (line 34))
+#9 2.650   Downloading pydantic-2.14.3-py3-none-any.whl.metadata (141 kB)
+#9 3.082 Collecting pydantic_core==2.50.4 (from -r requirements.lock (line 35))
+#9 3.095   Downloading pydantic_core-2.50.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (6.6 kB)
+#9 3.127 Collecting PyYAML==6.0.2 (from -r requirements.lock (line 36))
+#9 3.139   Downloading PyYAML-6.0.2-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (2.1 kB)
+#9 3.163 Collecting referencing==0.37.0 (from -r requirements.lock (line 37))
+#9 3.177   Downloading referencing-0.37.0-py3-none-any.whl.metadata (2.8 kB)
+#9 3.202 Collecting requests==2.34.2 (from -r requirements.lock (line 38))
+#9 3.215   Downloading requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
+#9 3.356 Collecting rpds-py==2026.9.1 (from -r requirements.lock (line 39))
+#9 3.369   Downloading rpds_py-2026.9.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.1 kB)
+#9 3.387 Collecting sniffio==1.3.1 (from -r requirements.lock (line 40))
+#9 3.399   Downloading sniffio-1.3.1-py3-none-any.whl.metadata (3.9 kB)
+#9 3.427 Collecting starlette==0.41.3 (from -r requirements.lock (line 41))
+#9 3.440   Downloading starlette-0.41.3-py3-none-any.whl.metadata (6.0 kB)
+#9 3.458 Collecting truststore==0.10.5 (from -r requirements.lock (line 42))
+#9 3.471   Downloading truststore-0.10.5-py3-none-any.whl.metadata (4.5 kB)
+#9 3.493 Collecting typing_extensions==4.16.0 (from -r requirements.lock (line 43))
+#9 3.506   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+#9 3.523 Collecting typing-inspection==0.4.5 (from -r requirements.lock (line 44))
+#9 3.535   Downloading typing_inspection-0.4.5-py3-none-any.whl.metadata (2.6 kB)
+#9 3.557 Collecting tzdata==2026.6 (from -r requirements.lock (line 45))
+#9 3.569   Downloading tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+#9 3.594 Collecting urllib3==2.8.0 (from -r requirements.lock (line 46))
+#9 3.606   Downloading urllib3-2.8.0-py3-none-any.whl.metadata (7.4 kB)
+#9 3.664 Collecting uvicorn==0.34.0 (from -r requirements.lock (line 47))
+#9 3.677   Downloading uvicorn-0.34.0-py3-none-any.whl.metadata (6.5 kB)
+#9 3.859 Collecting wrapt==1.17.3 (from -r requirements.lock (line 48))
+#9 3.872   Downloading wrapt-1.17.3-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (6.4 kB)
+#9 4.144 Downloading annotated_types-0.8.0-py3-none-any.whl (13 kB)
+#9 4.157 Downloading anyio-4.16.0-py3-none-any.whl (134 kB)
+#9 4.172 Downloading attrs-26.1.0-py3-none-any.whl (67 kB)
+#9 4.185 Downloading backoff-2.2.1-py3-none-any.whl (15 kB)
+#9 4.197 Downloading certifi-2026.10.23-py3-none-any.whl (135 kB)
+#9 4.212 Downloading charset_normalizer-3.5.2-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (257 kB)
+#9 4.229 Downloading click-8.5.1-py3-none-any.whl (126 kB)
+#9 4.242 Downloading fastapi-0.115.6-py3-none-any.whl (94 kB)
+#9 4.254 Downloading googleapis_common_protos-1.76.0-py3-none-any.whl (307 kB)
+#9 4.269 Downloading h11-0.16.0-py3-none-any.whl (37 kB)
+#9 4.282 Downloading httpcore-1.0.9-py3-none-any.whl (78 kB)
+#9 4.294 Downloading httpcore2-2.16.0-py3-none-any.whl (85 kB)
+#9 4.307 Downloading httpx-0.28.1-py3-none-any.whl (73 kB)
+#9 4.319 Downloading httpx2-2.16.0-py3-none-any.whl (97 kB)
+#9 4.332 Downloading idna-3.20-py3-none-any.whl (69 kB)
+#9 4.345 Downloading jiter-0.19.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (338 kB)
+#9 4.360 Downloading jsonschema-4.25.1-py3-none-any.whl (90 kB)
+#9 4.373 Downloading jsonschema_specifications-2025.9.1-py3-none-any.whl (18 kB)
+#9 4.386 Downloading langfuse-4.0.0-py3-none-any.whl (462 kB)
+#9 4.401 Downloading openai-3.46.0-py3-none-any.whl (2.4 MB)
+#9 4.420    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.4/2.4 MB 134.7 MB/s eta 0:00:00
+#9 4.433 Downloading opentelemetry_api-1.45.2-py3-none-any.whl (60 kB)
+#9 4.445 Downloading opentelemetry_exporter_http_transport-0.66b2-py3-none-any.whl (12 kB)
+#9 4.458 Downloading opentelemetry_exporter_otlp_common-0.66b2-py3-none-any.whl (12 kB)
+#9 4.471 Downloading opentelemetry_exporter_otlp_proto_common-1.45.2-py3-none-any.whl (15 kB)
+#9 4.483 Downloading opentelemetry_exporter_otlp_proto_http-1.45.2-py3-none-any.whl (22 kB)
+#9 4.496 Downloading opentelemetry_proto-1.45.2-py3-none-any.whl (72 kB)
+#9 4.509 Downloading opentelemetry_sdk-1.45.2-py3-none-any.whl (141 kB)
+#9 4.522 Downloading opentelemetry_semantic_conventions-0.66b2-py3-none-any.whl (206 kB)
+#9 4.535 Downloading packaging-25.0-py3-none-any.whl (66 kB)
+#9 4.547 Downloading protobuf-7.36.2-cp310-abi3-manylinux2014_x86_64.whl (343 kB)
+#9 4.561 Downloading psycopg-3.2.13-py3-none-any.whl (206 kB)
+#9 4.574 Downloading psycopg_binary-3.2.13-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (4.4 MB)
+#9 4.589    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.4/4.4 MB 329.1 MB/s eta 0:00:00
+#9 4.602 Downloading pydantic-2.14.3-py3-none-any.whl (494 kB)
+#9 4.619 Downloading pydantic_core-2.50.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (2.3 MB)
+#9 4.622    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.3/2.3 MB 1.3 GB/s eta 0:00:00
+#9 4.636 Downloading PyYAML-6.0.2-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (767 kB)
+#9 4.637    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 767.5/767.5 kB 1.3 GB/s eta 0:00:00
+#9 4.650 Downloading referencing-0.37.0-py3-none-any.whl (26 kB)
+#9 4.663 Downloading requests-2.34.2-py3-none-any.whl (73 kB)
+#9 4.676 Downloading rpds_py-2026.9.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (371 kB)
+#9 4.688 Downloading sniffio-1.3.1-py3-none-any.whl (10 kB)
+#9 4.701 Downloading starlette-0.41.3-py3-none-any.whl (73 kB)
+#9 4.714 Downloading truststore-0.10.5-py3-none-any.whl (19 kB)
+#9 4.726 Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+#9 4.739 Downloading typing_inspection-0.4.5-py3-none-any.whl (14 kB)
+#9 4.752 Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+#9 4.765 Downloading urllib3-2.8.0-py3-none-any.whl (135 kB)
+#9 4.778 Downloading uvicorn-0.34.0-py3-none-any.whl (62 kB)
+#9 4.791 Downloading wrapt-1.17.3-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (88 kB)
+#9 4.883 Installing collected packages: wrapt, urllib3, tzdata, typing_extensions, truststore, sniffio, rpds-py, PyYAML, psycopg-binary, protobuf, packaging, jiter, idna, h11, click, charset-normalizer, certifi, backoff, attrs, annotated-types, uvicorn, typing-inspection, requests, referencing, pydantic_core, psycopg, opentelemetry-proto, opentelemetry-api, httpcore2, httpcore, googleapis-common-protos, anyio, starlette, pydantic, opentelemetry-semantic-conventions, opentelemetry-exporter-otlp-proto-common, opentelemetry-exporter-http-transport, jsonschema-specifications, httpx2, httpx, opentelemetry-sdk, openai, jsonschema, fastapi, opentelemetry-exporter-otlp-common, opentelemetry-exporter-otlp-proto-http, langfuse
+#9 8.102 Successfully installed PyYAML-6.0.2 annotated-types-0.8.0 anyio-4.16.0 attrs-26.1.0 backoff-2.2.1 certifi-2026.10.23 charset-normalizer-3.5.2 click-8.5.1 fastapi-0.115.6 googleapis-common-protos-1.76.0 h11-0.16.0 httpcore-1.0.9 httpcore2-2.16.0 httpx-0.28.1 httpx2-2.16.0 idna-3.20 jiter-0.19.0 jsonschema-4.25.1 jsonschema-specifications-2025.9.1 langfuse-4.0.0 openai-3.46.0 opentelemetry-api-1.45.2 opentelemetry-exporter-http-transport-0.66b2 opentelemetry-exporter-otlp-common-0.66b2 opentelemetry-exporter-otlp-proto-common-1.45.2 opentelemetry-exporter-otlp-proto-http-1.45.2 opentelemetry-proto-1.45.2 opentelemetry-sdk-1.45.2 opentelemetry-semantic-conventions-0.66b2 packaging-25.0 protobuf-7.36.2 psycopg-3.2.13 psycopg-binary-3.2.13 pydantic-2.14.3 pydantic_core-2.50.4 referencing-0.37.0 requests-2.34.2 rpds-py-2026.9.1 sniffio-1.3.1 starlette-0.41.3 truststore-0.10.5 typing-inspection-0.4.5 typing_extensions-4.16.0 tzdata-2026.6 urllib3-2.8.0 uvicorn-0.34.0 wrapt-1.17.3
+#9 8.102 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#9 8.179 
+#9 8.179 [notice] A new release of pip is available: 25.0.1 -> 26.3
+#9 8.179 [notice] To update, run: pip install --upgrade pip
+#9 DONE 8.9s
+
+#10 [ 5/10] COPY backend ./backend
+#10 DONE 0.1s
+
+#11 [ 6/10] COPY frontend ./frontend
+#11 DONE 0.0s
+
+#12 [ 7/10] COPY ml ./ml
+#12 DONE 0.0s
+
+#13 [ 8/10] COPY migrations ./migrations
+#13 DONE 0.0s
+
+#14 [ 9/10] COPY data ./data
+#14 DONE 0.0s
+
+#15 [10/10] RUN useradd --uid 10001 --create-home appuser && mkdir /data && chown appuser /data
+#15 DONE 0.1s
+
+#16 exporting to image
+#16 exporting layers
+#16 exporting layers 2.2s done
+#16 exporting manifest sha256:45bea5fcee6da5678a5dd4cd720b9824967a6eef001187ff27d9252c726b5a97 done
+#16 exporting config sha256:7b56f502b1a03e4a12832ec017784546b1eb1df7be6f14da945e765f495641bb done
+#16 exporting attestation manifest sha256:273d47a019120cd18fdcde0dae218e6626586b6741ebb4a4d01960e19ba6f144 done
+#16 exporting manifest list sha256:29b7fd091637111972559e2ce0116bb82366eba703ce57e030ea3f6c525c0857 done
+#16 naming to docker.io/library/support-triage:lab04 done
+#16 unpacking to docker.io/library/support-triage:lab04
+#16 unpacking to docker.io/library/support-triage:lab04 1.1s done
+#16 DONE 3.4s
+
+#17 resolving provenance for metadata file
+#17 DONE 0.0s
+ Image support-triage:lab04 Built 
+ Network peer_delivery_release_default Creating 
+ Network peer_delivery_release_default Created 
+ Volume peer_delivery_release_tempo-data Creating 
+ Volume peer_delivery_release_tempo-data Created 
+ Volume peer_delivery_release_alloy-data Creating 
+ Volume peer_delivery_release_alloy-data Created 
+ Volume peer_delivery_release_credentials Creating 
+ Volume peer_delivery_release_credentials Created 
+ Volume peer_delivery_release_traces Creating 
+ Volume peer_delivery_release_traces Created 
+ Volume peer_delivery_release_runtime-logs Creating 
+ Volume peer_delivery_release_runtime-logs Created 
+ Volume peer_delivery_release_database Creating 
+ Volume peer_delivery_release_database Created 
+ Volume peer_delivery_release_loki-data Creating 
+ Volume peer_delivery_release_loki-data Created 
+ Container peer_delivery_release-credentials-1 Creating 
+ Container peer_delivery_release-credentials-1 Created 
+ Container peer_delivery_release-db-1 Creating 
+ Container peer_delivery_release-db-1 Created 
+ Container peer_delivery_release-ai-1 Creating 
+ Container peer_delivery_release-app-1 Creating 
+ Container peer_delivery_release-ai-1 Created 
+ Container peer_delivery_release-app-1 Created 
+ Container peer_delivery_release-ingress-1 Creating 
+ Container peer_delivery_release-worker-1 Creating 
+ Container peer_delivery_release-ingress-1 Created 
+ Container peer_delivery_release-worker-1 Created 
+ Container peer_delivery_release-credentials-1 Starting 
+ Container peer_delivery_release-credentials-1 Started 
+ Container peer_delivery_release-credentials-1 Waiting 
+ Container peer_delivery_release-credentials-1 Exited 
+ Container peer_delivery_release-db-1 Starting 
+ Container peer_delivery_release-db-1 Started 
+ Container peer_delivery_release-db-1 Waiting 
+ Container peer_delivery_release-db-1 Waiting 
+ Container peer_delivery_release-db-1 Healthy 
+ Container peer_delivery_release-db-1 Healthy 
+ Container peer_delivery_release-ai-1 Starting 
+ Container peer_delivery_release-app-1 Starting 
+ Container peer_delivery_release-app-1 Started 
+ Container peer_delivery_release-app-1 Waiting 
+ Container peer_delivery_release-ai-1 Started 
+ Container peer_delivery_release-ai-1 Waiting 
+ Container peer_delivery_release-app-1 Waiting 
+ Container peer_delivery_release-app-1 Healthy 
+ Container peer_delivery_release-ingress-1 Starting 
+ Container peer_delivery_release-ai-1 Healthy 
+ Container peer_delivery_release-app-1 Healthy 
+ Container peer_delivery_release-worker-1 Starting 
+ Container peer_delivery_release-worker-1 Started 
+ Container peer_delivery_release-ingress-1 Started 
+ Container peer_delivery_release-credentials-1 Waiting 
+ Container peer_delivery_release-app-1 Waiting 
+ Container peer_delivery_release-ai-1 Waiting 
+ Container peer_delivery_release-worker-1 Waiting 
+ Container peer_delivery_release-ingress-1 Waiting 
+ Container peer_delivery_release-db-1 Waiting 
+ Container peer_delivery_release-ai-1 Healthy 
+ Container peer_delivery_release-credentials-1 Exited 
+ Container peer_delivery_release-db-1 Healthy 
+ Container peer_delivery_release-app-1 Healthy 
+ Container peer_delivery_release-ingress-1 Healthy 
+ Container peer_delivery_release-worker-1 Healthy 

@@ -4,16 +4,16 @@ Telegram-бот для подготовки к устному ответу. За
 
 ## Версии
 
-Локальный итоговый пакет Lab7 собирается в lab7-final-review, тег final. Ролевые материалы находятся в lab7-product-review, lab7-ai-review, lab7-delivery-review и lab7-quality-review. Их общий runtime основан на e2c808e6a8a032c198020c8e825f3a4f7654711a. Статус фактических проверок находится в docs/lab7-delivery-status.md.
+Итоговый пакет Lab7 опубликован в lab7-final-review; неизменяемый тег final указывает на a8021fcca932e54702bdd9e80db0dfdc879899af. Ролевые материалы находятся в lab7-product-review, lab7-ai-review, lab7-delivery-review и lab7-quality-review. Их общий runtime основан на e2c808e6a8a032c198020c8e825f3a4f7654711a. Статус фактических проверок находится в docs/lab7-delivery-status.md.
 
-Рецензируемый проект и сырые результаты — reviews/razbor-obrascheniy-v-podderzhku-rh5e/. Пакет для галереи — docs/gallery-submission.md после локальной сборки ролевых веток. Закрывающий отчёт — docs/quality/course-final.md.
+Рецензируемый проект и сырые результаты — reviews/razbor-obrascheniy-v-podderzhku-rh5e/. Пакет для галереи — docs/gallery-submission.md в опубликованной объединённой ветке lab7-final-review. Закрывающий отчёт — docs/quality/course-final.md.
 
 ## Поднять архив через год
 
-Требуются Git и Docker Engine с Compose v2. Для использования старого локального тега final после clone нужен доступ к его опубликованному архиву или bundle. На момент подготовки Lab7 он существует только локально у владельца.
+Требуются Git и Docker Engine с Compose v2. Тег final опубликован на GitHub. Клонирование ниже загружает его из репозитория; старые теги не перемещаются.
 
 ```powershell
-git clone <адрес-архива-или-репозитория-с-тегом-final> flashcards
+git clone https://github.com/vstu-sii/kartochki-dlya-povtoreniya-iz-konspekta-4rnb.git flashcards
 Set-Location flashcards
 git checkout --detach final
 Copy-Item .env.example .env
@@ -44,7 +44,7 @@ python -m venv .venv
 .\.venv\Scripts\python -m unittest discover -s tests -p 'test_*.py'
 ```
 
-Полный legacy gate запускается командой python tests/evals/run_full_suite.py. Ему нужна история Git для security-before. Он измеряет предыдущий Web/API baseline, для нового aiogram Gemini adapter нужен отдельный live golden. scripts/lab7/check-compose.ps1 сохраняет протокол контейнерного smoke. Подготовленный workflow .github/workflows/lab7-reproducibility.yml запускает тот же smoke на указанном ref после разрешённой публикации.
+Полный legacy gate запускается командой python tests/evals/run_full_suite.py. Ему нужна история Git для security-before. Он измеряет предыдущий Web/API baseline, для нового aiogram Gemini adapter нужен отдельный live golden. scripts/lab7/check-compose.ps1 сохраняет протокол контейнерного smoke. Workflow .github/workflows/lab7-reproducibility.yml опубликован и запускает изолированные контейнерные проверки точного final SHA и двух версий рецензируемого проекта. Результаты и границы проверки — docs/lab7-delivery-status.md.
 
 Публичный адрес — https://kartochki-dlya-povtoreniya-iz-konspekta.onrender.com/. Доступность на 29.11.2026 проверена в docs/lab7-delivery-status.md. Необходимы действующая БД и квоты модели. Зависимости Python зафиксированы, Docker base tags в старой конфигурации не закреплены digest, для побитового архива требуется отдельно сохранить образы и их digests.
 

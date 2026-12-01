@@ -1,0 +1,80 @@
+app-1  | INFO:     Started server process [7]
+app-1          | INFO:     Waiting for application startup.
+app-1          | INFO:     Application startup complete.
+app-1          | INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+app-1          | {"event": "http_request", "service": "app", "timestamp": 1796145294.0519948, "trace_id": "78f37ae29a10540612bd8768ef7f6054", "route": "/health", "status": 200, "duration_ms": 16.786}
+ingress-1      | INFO:     Started server process [7]
+credentials-1  | Local volumes initialized
+ingress-1      | INFO:     Waiting for application startup.
+ingress-1      | INFO:     Application startup complete.
+ingress-1      | INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+ai-1           | INFO:     Started server process [6]
+ingress-1      | {"event": "http_request", "service": "ingress", "timestamp": 1796145297.6910925, "trace_id": "5c864ec8aa82d9b6d1c394dda723bb35", "route": "/health", "status": 200, "duration_ms": 9.051}
+ai-1           | INFO:     Waiting for application startup.
+ai-1           | INFO:     Application startup complete.
+app-1          | {"event": "http_request", "service": "app", "timestamp": 1796145297.1429553, "trace_id": "9ceb785a4db4ed0ab35e81d333bc56bb", "route": "/health", "status": 200, "duration_ms": 6.821}
+app-1          | {"event": "http_request", "service": "app", "timestamp": 1796145300.2549012, "trace_id": "cf55bc071a498af2b1a293a9f5e6c31a", "route": "/health", "status": 200, "duration_ms": 8.785}
+app-1          | {"event": "http_request", "service": "app", "timestamp": 1796145300.3024516, "trace_id": "57b8e6e380c3a8b1a1b5ce59764e7d73", "route": "/health", "status": 200, "duration_ms": 6.328}
+app-1          | {"event": "http_request", "service": "app", "timestamp": 1796145300.3064148, "trace_id": "99e09eaf75fe7e78ba3e50becaaa5aa4", "route": "/", "status": 200, "duration_ms": 2.529}
+ai-1           | INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+ai-1           | {"event": "http_request", "service": "ai", "timestamp": 1796145294.0449092, "trace_id": "46c251c17fa8c1f716e9ac4ff92ffa64", "route": "/health", "status": 200, "duration_ms": 9.874}
+ai-1           | {"event": "http_request", "service": "ai", "timestamp": 1796145297.1339545, "trace_id": "132b3489737d44094bdcfeecdbaeb96a", "route": "/health", "status": 200, "duration_ms": 0.634}
+ai-1           | {"event": "http_request", "service": "ai", "timestamp": 1796145300.2394874, "trace_id": "40c7443aaab0743579369cceb2ec5b38", "route": "/health", "status": 200, "duration_ms": 0.667}
+db-1           | The files belonging to this database system will be owned by user "postgres".
+db-1           | This user must also own the server process.
+db-1           | 
+db-1           | The database cluster will be initialized with locale "en_US.utf8".
+db-1           | The default database encoding has accordingly been set to "UTF8".
+db-1           | The default text search configuration will be set to "english".
+db-1           | 
+db-1           | Data page checksums are disabled.
+db-1           | 
+db-1           | fixing permissions on existing directory /var/lib/postgresql/data ... ok
+db-1           | creating subdirectories ... ok
+db-1           | selecting dynamic shared memory implementation ... posix
+db-1           | selecting default max_connections ... 100
+db-1           | selecting default shared_buffers ... 128MB
+db-1           | selecting default time zone ... UTC
+db-1           | creating configuration files ... ok
+db-1           | running bootstrap script ... ok
+db-1           | sh: locale: not found
+db-1           | 2026-12-01 17:14:47.616 UTC [35] WARNING:  no usable system locales were found
+db-1           | performing post-bootstrap initialization ... ok
+db-1           | initdb: warning: enabling "trust" authentication for local connections
+db-1           | initdb: hint: You can change this by editing pg_hba.conf or using the option -A, or --auth-local and --auth-host, the next time you run initdb.
+db-1           | syncing data to disk ... ok
+db-1           | 
+db-1           | 
+db-1           | Success. You can now start the database server using:
+db-1           | 
+db-1           |     pg_ctl -D /var/lib/postgresql/data -l logfile start
+db-1           | 
+db-1           | waiting for server to start....2026-12-01 17:14:48.293 UTC [41] LOG:  starting PostgreSQL 16.16 on x86_64-pc-linux-musl, compiled by gcc (Alpine 15.2.0) 15.2.0, 64-bit
+db-1           | 2026-12-01 17:14:48.293 UTC [41] LOG:  listening on Unix socket "/run/postgresql/.s.PGSQL.5432"
+db-1           | 2026-12-01 17:14:48.295 UTC [44] LOG:  database system was shut down at 2026-12-01 17:14:47 UTC
+db-1           | 2026-12-01 17:14:48.298 UTC [41] LOG:  database system is ready to accept connections
+db-1           |  done
+db-1           | server started
+db-1           | CREATE DATABASE
+db-1           | 
+db-1           | 
+db-1           | /usr/local/bin/docker-entrypoint.sh: ignoring /docker-entrypoint-initdb.d/*
+db-1           | 
+db-1           | waiting for server to shut down....2026-12-01 17:14:48.441 UTC [41] LOG:  received fast shutdown request
+db-1           | 2026-12-01 17:14:48.441 UTC [41] LOG:  aborting any active transactions
+db-1           | 2026-12-01 17:14:48.444 UTC [41] LOG:  background worker "logical replication launcher" (PID 47) exited with exit code 1
+db-1           | 2026-12-01 17:14:48.445 UTC [42] LOG:  shutting down
+db-1           | 2026-12-01 17:14:48.445 UTC [42] LOG:  checkpoint starting: shutdown immediate
+db-1           | 2026-12-01 17:14:48.530 UTC [42] LOG:  checkpoint complete: wrote 935 buffers (5.7%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.079 s, sync=0.006 s, total=0.086 s; sync files=301, longest=0.005 s, average=0.001 s; distance=4355 kB, estimate=4355 kB; lsn=0/1949CE0, redo lsn=0/1949CE0
+db-1           | 2026-12-01 17:14:48.538 UTC [41] LOG:  database system is shut down
+db-1           |  done
+db-1           | server stopped
+db-1           | 
+db-1           | PostgreSQL init process complete; ready for start up.
+db-1           | 
+db-1           | 2026-12-01 17:14:48.558 UTC [1] LOG:  starting PostgreSQL 16.16 on x86_64-pc-linux-musl, compiled by gcc (Alpine 15.2.0) 15.2.0, 64-bit
+db-1           | 2026-12-01 17:14:48.558 UTC [1] LOG:  listening on IPv4 address "0.0.0.0", port 5432
+db-1           | 2026-12-01 17:14:48.558 UTC [1] LOG:  listening on IPv6 address "::", port 5432
+db-1           | 2026-12-01 17:14:48.559 UTC [1] LOG:  listening on Unix socket "/run/postgresql/.s.PGSQL.5432"
+db-1           | 2026-12-01 17:14:48.561 UTC [57] LOG:  database system was shut down at 2026-12-01 17:14:48 UTC
+db-1           | 2026-12-01 17:14:48.565 UTC [1] LOG:  database system is ready to accept connections

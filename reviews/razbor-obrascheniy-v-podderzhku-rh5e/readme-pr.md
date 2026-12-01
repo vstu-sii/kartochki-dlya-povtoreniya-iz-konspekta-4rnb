@@ -1,11 +1,9 @@
-# Подготовленное исправление README
+# README PR рецензируемой команде
 
-Статус — локальный патч, отправка отложена по указанию владельца. Ссылка на PR появится после разрешённой публикации.
+Отправлен 01.12.2026: https://github.com/vstu-sii/razbor-obrascheniy-v-podderzhku-rh5e/pull/24
 
-Предлагаемый заголовок — docs: distinguish LAB02 stubs from pinned LAB06 replay.
+Base: main. Head: ermakovamarona10102005-art:lab7-readme-navigation, SHA e5942a0. Изменён только README: разделены LAB02-заглушки, полный Delivery runtime и Quality replay; приведены точные теги и команды checkout. PR отправлен, его принятие зависит от команды.
 
-Описание для будущего PR. Корневая инструкция ведёт к LAB02-заглушкам. Добавлен маршрут по опубликованному LAB06-тегу с зависимостью LAB05, командами повторного прогона и ожидаемым красным semantic target. Указана граница тестового snapshot без frontend. Изменение ограничено README.
+Оба контейнерных запуска на чистых GitHub Actions runners прошли: https://github.com/vstu-sii/kartochki-dlya-povtoreniya-iz-konspekta-4rnb/actions/runs/46700759086 . Jobs peer-readme и peer-delivery-release, артефакты lab7-peer-readme и lab7-peer-delivery-release. UI и health — 200. Это offline/заглушки и extractive baseline, live-модели не измерялись.
 
-Проверка — независимый tagged replay завершился, строгий gate вернул EXIT=1 по mode 32/38. Полный Docker-запуск не проверен, Docker на машине отсутствует.
-
-`README-fix.patch` подготовлен для README из SHA c0d8e441bffdfc184f162d0fce6cb1ae0a3fe72e. Перед применением к другой ветке нужна проверка diff. Команда предварительной проверки в нужном checkout — `git apply --check <путь-к-патчу>`. В репозитории рецензируемой команды изменений сейчас нет.
+README-fix.patch и README.peer.proposed.md соответствуют отправленному diff. Для другого base проверяйте git apply --check.
