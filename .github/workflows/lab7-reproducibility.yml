@@ -24,7 +24,7 @@ jobs:
     - uses: actions/checkout@v4
     - uses: actions/checkout@v4
       with:
-        ref: a8021fcca932e54702bdd9e80db0dfdc879899af
+        ref: 415c46c51c253138b4077a7544aef4531e40ccaa
         path: runtime
         fetch-depth: 0
     - uses: actions/setup-python@v5
