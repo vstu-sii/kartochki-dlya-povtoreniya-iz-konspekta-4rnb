@@ -42,3 +42,7 @@
 Обновлённые ролевые документы объединены в lab7-final-review и выпускаются отдельным тегом final-lab7-20261201. Исходный final a8021fc не перемещается. Его контейнерное доказательство выше относится именно к исходному тегу; проверка нового архива выполняется отдельно тем же workflow.
 
 Повторный запуск нового архива final-lab7-20261201 (415c46c) также прошёл: https://github.com/vstu-sii/kartochki-dlya-povtoreniya-iz-konspekta-4rnb/actions/runs/46702395064 . После уточнения манифестов доказательств публикуется final-lab7-20261201-r2; ни один прежний тег не перемещается.
+
+## Окончательный архив r2 — проверка завершена
+
+Тег final-lab7-20261201-r2, полный SHA 2240d94d14f9c2091c7adea5f93aa0417f9582ab. [Успешный контейнерный прогон](https://github.com/vstu-sii/kartochki-dlya-povtoreniya-iz-konspekta-4rnb/actions/runs/46703122165): все три job зелёные, без skipped. own-final собрал и поднял именно этот SHA на чистом runner; UI и API health — 200. Сырые логи, checkout SHA и JSON — docs/evidence/lab7/docker-2026-12-01/r2-own/. Это подтверждает запуск архива без внешних API, а не live Telegram/Gemini.
