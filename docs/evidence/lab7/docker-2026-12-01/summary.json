@@ -1,0 +1,74 @@
+{
+  "run_id": 46700759086,
+  "run_url": "https://github.com/vstu-sii/kartochki-dlya-povtoreniya-iz-konspekta-4rnb/actions/runs/46700759086",
+  "conclusion": "success",
+  "date": "2026-12-01",
+  "stages": [
+    {
+      "job": "own-final",
+      "checked_sha": "a8021fcca932e54702bdd9e80db0dfdc879899af",
+      "compose_build_and_wait_seconds": 78,
+      "http": [
+        {
+          "method": "GET",
+          "path": "/health",
+          "status": 200,
+          "seconds": 0.007807881999994493,
+          "response": {
+            "service": "application-api",
+            "status": "ok",
+            "version": "lab5",
+            "commit_sha": "unknown",
+            "telegram_adapter": "aiogram",
+            "telegram": "local-polling-or-disabled"
+          }
+        }
+      ]
+    },
+    {
+      "job": "peer-delivery-release",
+      "checked_sha": "87129a05077a14f66f802a329eee4cfd7d060056",
+      "compose_build_and_wait_seconds": 36,
+      "http": [
+        {
+          "method": "GET",
+          "path": "/health",
+          "status": 200,
+          "seconds": 0.010795836999989206,
+          "response": {
+            "status": "ok",
+            "baseline_mode": "extractive",
+            "architecture": "event-queue-v1",
+            "infrastructure": "lab04",
+            "revision": "local"
+          }
+        },
+        {
+          "method": "GET",
+          "path": "/",
+          "status": 200,
+          "seconds": 0.0033142780000048333,
+          "response": "<!doctype html>\n<html lang=\"ru\"><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n<title>Р Р°Р·Р±РѕСЂ РѕР±СЂР°С‰РµРЅРёР№ РІ РїРѕРґРґРµСЂР¶РєСѓ</title>\n<style>body{font:16px system-ui;ba"
+        }
+      ]
+    },
+    {
+      "job": "peer-readme",
+      "checked_sha": "c0d8e441bffdfc184f162d0fce6cb1ae0a3fe72e",
+      "compose_build_and_wait_seconds": 24,
+      "http": [
+        {
+          "method": "GET",
+          "path": "/health",
+          "status": 200,
+          "seconds": 0.04146114000002399,
+          "response": {
+            "status": "ok",
+            "service": "backend",
+            "mode": "stub"
+          }
+        }
+      ]
+    }
+  ]
+}

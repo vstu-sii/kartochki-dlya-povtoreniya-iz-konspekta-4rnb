@@ -1,0 +1,13 @@
+[
+  {
+    "method": "GET",
+    "path": "/health",
+    "status": 200,
+    "seconds": 0.04146114000002399,
+    "response": {
+      "status": "ok",
+      "service": "backend",
+      "mode": "stub"
+    }
+  }
+]

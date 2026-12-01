@@ -1,6 +1,8 @@
+diff --git a/README.md b/README.md
+index 14892f4..0ff3ae4 100644
 --- a/README.md
 +++ b/README.md
-@@ -1,3 +1,38 @@
+@@ -1,3 +1,57 @@
 +# Навигация по опубликованным версиям
 +
 +Корневой compose.dev.yml ниже относится к LAB02 и запускает заглушки.
@@ -8,11 +10,30 @@
 +`lab6-quality-demo-2026-11-26-r1` (SHA `c0d8e441bffdfc184f162d0fce6cb1ae0a3fe72e`).
 +Это пакет проверок с отдельно закреплённой тестовой зависимостью LAB05.
 +
++## Полный Delivery runtime
++
++Для полного приложения опубликован отдельный пакет
++`lab5-delivery-submission-2026-11-30-r2` (SHA `87129a05077a14f66f802a329eee4cfd7d060056`).
++Это другая версия, чем Quality replay ниже. В новом checkout:
++
++```powershell
++git checkout --detach lab5-delivery-submission-2026-11-30-r2
++docker compose up --build -d --wait
++```
++
++Нужен Docker Compose 2.20+ с поддержкой include. UI: http://localhost:8000/,
++health: http://localhost:8000/health. Подробная инструкция и закреплённые входы —
++[Delivery release](https://github.com/vstu-sii/razbor-obrascheniy-v-podderzhku-rh5e/blob/lab5-delivery-submission-2026-11-30-r2/docs/lab05-delivery-release.md).
++Без провайдерских ключей этот запуск использует extractive baseline;
++для проверки живых моделей нужны секреты из инструкции команды.
++Удаление тестовых данных: `docker compose down -v` только в созданном для проверки проекте.
++
 +## Воспроизведение LAB06 на Windows
 +
 +Требуются Git и Python 3.13, как в quality-lab6.yml. Команды из корня checkout.
 +
 +```powershell
++git checkout --detach lab6-quality-demo-2026-11-26-r1
 +python -m venv .venv
 +.\.venv\Scripts\python -m pip install -r tests/evals/requirements.lock
 +git clone --no-checkout https://github.com/vstu-sii/razbor-obrascheniy-v-podderzhku-rh5e.git .lab6-runtime

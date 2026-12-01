@@ -20,3 +20,8 @@ Compose LAB02 разделяет frontend, application и сети хранен�
 Альтернатива — единый release bundle и общий smoke. Цена — поддержка Dockerfile и fixture-данных, несколько минут CI и периодическое обновление образов. Учебные заглушки сохраняются отдельным профилем, чтобы не подменять актуальный runtime.
 
 Источники — [compose.dev.yml](https://github.com/vstu-sii/razbor-obrascheniy-v-podderzhku-rh5e/blob/c0d8e441bffdfc184f162d0fce6cb1ae0a3fe72e/compose.dev.yml), [.github/workflows/ci.yml](https://github.com/vstu-sii/razbor-obrascheniy-v-podderzhku-rh5e/blob/c0d8e441bffdfc184f162d0fce6cb1ae0a3fe72e/.github/workflows/ci.yml), [.github/workflows/quality-lab6.yml](https://github.com/vstu-sii/razbor-obrascheniy-v-podderzhku-rh5e/blob/c0d8e441bffdfc184f162d0fce6cb1ae0a3fe72e/.github/workflows/quality-lab6.yml).
+
+
+## Актуализация 01.12.2026
+
+После исходной рецензии появился полный пакет lab5-delivery-submission-2026-11-30-r2 (87129a0). Независимый Docker build/up и UI/health smoke прошли; прежнее предложение выпустить bundle реализовано командой. Исходная таблица относится к Quality-тегу c0d8e44. Маршрут к новому пакету включён в README PR №24. Протокол — deploy-check.md, Actions 46700759086.

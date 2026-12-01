@@ -4,7 +4,7 @@
 
 ## Окружение и версия
 
-Windows, Python 3.11, отдельный свежий venv. Точный тег и SHA указаны выше. Docker CLI и `C:\Program Files\Docker\Docker\resources\bin\docker.exe` отсутствуют. Запуск `docker compose` на этой машине недоступен. Поэтому полный контейнерный прогон строго по корневому README остаётся открытым пунктом.
+Windows, Python 3.11, отдельный свежий venv. Точный тег и SHA указаны выше. Docker CLI и `C:\Program Files\Docker\Docker\resources\bin\docker.exe` отсутствуют. Запуск `docker compose` на этой машине недоступен. На 29.11 полный контейнерный прогон на этой машине был недоступен. Проверка завершена на чистых GitHub Actions runners 01.12, см. актуальный раздел ниже.
 
 ## Шаги и затыки
 
@@ -29,4 +29,13 @@ Windows, Python 3.11, отдельный свежий venv. Точный тег 
 | Существенное | snapshot backend/main.py index | health=200 при / =500, отсутствует UI | Опубликовать release bundle с frontend и общей командой запуска |
 | Мелочи | Верхний заголовок README LAB02 | Актуальная инструкция теряется среди исторических | Индекс версий в начале README |
 
-Локальный README-патч и заготовка PR находятся рядом. Сетевая отправка PR и веток отложена по указанию владельца.
+README-патч отправлен 01.12: [PR №24](https://github.com/vstu-sii/razbor-obrascheniy-v-podderzhku-rh5e/pull/24). Ролевые ветки и тег опубликованы.
+
+## Повторная контейнерная проверка 01.12.2026
+
+[Успешный Actions run](https://github.com/vstu-sii/kartochki-dlya-povtoreniya-iz-konspekta-4rnb/actions/runs/46700759086), два независимых runner:
+
+1. peer-readme: c0d8e44, точная команда README docker compose -f compose.dev.yml up --build -d --wait. UI localhost:18086 — 200; /health localhost:18085 — 200. Это LAB02-заглушки, не оценка модели.
+2. peer-delivery-release: новый тег lab5-delivery-submission-2026-11-30-r2, SHA 87129a05077a14f66f802a329eee4cfd7d060056. verify-inputs.py прошёл. Корневой docker compose up --build -d --wait поднял полный package. UI и /health localhost:8000 — 200. Extractive baseline, без провайдерских ключей.
+
+Артефакты lab7-peer-readme и lab7-peer-delivery-release содержат SHA, секунды стадии Compose (сборка + ожидание готовности, без clone), состояния сервисов, HTTP и полные журналы. Старый вывод об отсутствии полного runtime относится к ранее выбранному Quality snapshot; новая Delivery-публикация устраняет это препятствие. Ссылка на неё добавлена в README PR. Тестовый проект остановлен с удалением только его одноразовых volumes.

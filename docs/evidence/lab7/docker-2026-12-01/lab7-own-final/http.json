@@ -1,0 +1,16 @@
+[
+  {
+    "method": "GET",
+    "path": "/health",
+    "status": 200,
+    "seconds": 0.007807881999994493,
+    "response": {
+      "service": "application-api",
+      "status": "ok",
+      "version": "lab5",
+      "commit_sha": "unknown",
+      "telegram_adapter": "aiogram",
+      "telegram": "local-polling-or-disabled"
+    }
+  }
+]
