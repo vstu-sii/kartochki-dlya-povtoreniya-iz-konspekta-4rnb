@@ -10,12 +10,12 @@ Telegram-бот для подготовки к устному ответу. За
 
 ## Поднять архив через год
 
-Требуются Git и Docker Engine с Compose v2. Тег final опубликован на GitHub. Клонирование ниже загружает его из репозитория; старые теги не перемещаются.
+Требуются Git и Docker Engine с Compose v2. Тег final опубликован на GitHub. Обновлённый архив документов и проверок выпускается новым тегом final-lab7-20261201; старый final сохраняется. Клонирование ниже загружает его из репозитория; старые теги не перемещаются.
 
 ```powershell
 git clone https://github.com/vstu-sii/kartochki-dlya-povtoreniya-iz-konspekta-4rnb.git flashcards
 Set-Location flashcards
-git checkout --detach final
+git checkout --detach final-lab7-20261201
 Copy-Item .env.example .env
 ```
 
