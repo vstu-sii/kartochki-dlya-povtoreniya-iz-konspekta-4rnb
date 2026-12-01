@@ -8,3 +8,7 @@ artifacts/quality/lab5-handoff-v5-2026-10-27/** -text whitespace=cr-at-eol
 
 # Raw Lab7 Docker evidence: preserve bytes and original log spacing.
 docs/evidence/lab7/docker-2026-12-01/** -text -whitespace
+
+reviews/razbor-obrascheniy-v-podderzhku-rh5e/evidence/** -text -whitespace
+
+docs/evidence/lab7/** -text -whitespace
