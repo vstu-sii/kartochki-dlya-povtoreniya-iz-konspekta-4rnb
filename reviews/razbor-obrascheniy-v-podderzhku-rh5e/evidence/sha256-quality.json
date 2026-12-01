@@ -12,5 +12,6 @@
   "peer-evals/runtime.json": "5cc7d063b36d76009295cbed402c0454455f773c15b3593a2d5c81b9b0a9dcfb",
   "peer-evals/summary.json": "884a528513504994a0bc4c040ce957da506fbcebf50abe7183ad915abfb40f32",
   "peer-evals/full-quality/replayed-results.jsonl": "867b03b1d685cbd50b80493ea91824fc2e764baaea7d3a9eb573f52555302ea7",
-  "peer-evals/full-quality/report.json": "c9ca9c078f08d78c3e20c2b761a07fd3f600299ba1ce69def70aae3739f08df7"
+  "peer-evals/full-quality/report.json": "c9ca9c078f08d78c3e20c2b761a07fd3f600299ba1ce69def70aae3739f08df7",
+  "quality-metrics-comparison.json": "2b5dced84b4bf3afffc53a0be6ebac3455307bbe7a70172e78ea79102c4deee5"
 }
