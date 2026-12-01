@@ -1,0 +1,2198 @@
+ Image postgres:16-alpine Pulling 
+ Image prom/prometheus:v2.55.1 Pulling 
+ Image grafana/loki:3.2.1 Pulling 
+ Image grafana/promtail:3.2.1 Pulling 
+ Image willfarrell/autoheal:1.1.0 Pulling 
+ Image grafana/grafana:11.3.1 Pulling 
+ 7fe0eaedb807 Pulling fs layer 0B
+ 3c29837805ac Pulling fs layer 0B
+ 2cc3ae149d28 Pulling fs layer 0B
+ c3636ea4bb67 Pulling fs layer 0B
+ 23133967bfe3 Pulling fs layer 0B
+ 67c7af41f1ac Pulling fs layer 0B
+ 25011dfbfdeb Pulling fs layer 0B
+ e2015cdcb081 Pulling fs layer 0B
+ f6c7e1c85066 Pulling fs layer 0B
+ d0079b8baf74 Pulling fs layer 0B
+ 9fa9226be034 Pulling fs layer 0B
+ f925e29e3973 Pulling fs layer 0B
+ ba920d0bcda2 Pulling fs layer 0B
+ 8b2021cd7028 Pulling fs layer 0B
+ 04d7bae2d3ad Pulling fs layer 0B
+ 1617e25568b2 Pulling fs layer 0B
+ 98e9a0326760 Pulling fs layer 0B
+ 47714f1b82c2 Pulling fs layer 0B
+ 881fc932939e Pulling fs layer 0B
+ 8e5860b895ab Pulling fs layer 0B
+ 576cb8ef4643 Pulling fs layer 0B
+ b9f6a8f632b2 Pulling fs layer 0B
+ 6cedc56424d1 Pulling fs layer 0B
+ cc382d912eb7 Pulling fs layer 0B
+ 59b353deb50e Pulling fs layer 0B
+ 7a36a4ed4172 Pulling fs layer 0B
+ bb940b9d120f Pulling fs layer 0B
+ e95f33c60a64 Pulling fs layer 0B
+ 06b5d282d2bb Pulling fs layer 0B
+ 23133967bfe3 Downloading 722B
+ 7fe0eaedb807 Download complete 0B
+ 7c12895b777b Pulling fs layer 0B
+ c6b97f964990 Pulling fs layer 0B
+ 10e1e52a6e80 Pulling fs layer 0B
+ 8ffb3c3cf71a Pulling fs layer 0B
+ f3d0ed3b32e0 Pulling fs layer 0B
+ 93ca1dc021bd Pulling fs layer 0B
+ 0bab15eea81d Pulling fs layer 0B
+ d813301e1f3c Pulling fs layer 0B
+ cbf1c9cb61d9 Pulling fs layer 0B
+ 4aa0ea1413d3 Pulling fs layer 0B
+ 5664b15f108b Pulling fs layer 0B
+ 33e068de2649 Pulling fs layer 0B
+ da7816fa955e Pulling fs layer 0B
+ bfb59b82a9b6 Pulling fs layer 0B
+ 9aee425378d2 Pulling fs layer 0B
+ 06e8c7084bea Pulling fs layer 0B
+ a62778643d56 Pulling fs layer 0B
+ 915f3104e60f Pulling fs layer 0B
+ da9db072f522 Pulling fs layer 0B
+ eb724a2c4954 Pulling fs layer 0B
+ 082ff8086b23 Pulling fs layer 0B
+ 5d14cfaa511e Pulling fs layer 0B
+ c05f5007886b Pulling fs layer 0B
+ 16819baaa32d Pulling fs layer 0B
+ 557cb0193fc4 Pulling fs layer 0B
+ 8821fea706d0 Pulling fs layer 0B
+ dfa49a55d740 Pulling fs layer 0B
+ 1617e25568b2 Downloading 480.9kB
+ 8b2021cd7028 Downloading 100B
+ 3c29837805ac Downloading 1.049MB
+ c3636ea4bb67 Downloading 9.437MB
+ 23133967bfe3 Download complete 0B
+ e2015cdcb081 Downloading 3.088kB
+ d0079b8baf74 Downloading 4.023kB
+ f925e29e3973 Downloading 604B
+ 8e5860b895ab Download complete 0B
+ ba920d0bcda2 Download complete 0B
+ 67c7af41f1ac Download complete 0B
+ 98e9a0326760 Download complete 0B
+ 47714f1b82c2 Downloading 9.673kB
+ 6cedc56424d1 Downloading 994B
+ 7c12895b777b Already exists 0B
+ 881fc932939e Downloading 1.049MB
+ b9f6a8f632b2 Download complete 0B
+ 3c29837805ac Downloading 4.194MB
+ 2cc3ae149d28 Downloading 3.146MB
+ 04d7bae2d3ad Download complete 0B
+ 33e068de2649 Download complete 0B
+ 6cedc56424d1 Download complete 0B
+ c3636ea4bb67 Downloading 12.58MB
+ 5664b15f108b Download complete 0B
+ e2015cdcb081 Download complete 0B
+ 576cb8ef4643 Downloading 1.049MB
+ da7816fa955e Download complete 0B
+ 10e1e52a6e80 Downloading 2.097MB
+ cbf1c9cb61d9 Downloading 390B
+ 0bab15eea81d Downloading 93B
+ d0079b8baf74 Download complete 0B
+ 7a36a4ed4172 Download complete 0B
+ 06b5d282d2bb Download complete 0B
+ 9fa9226be034 Download complete 0B
+ f925e29e3973 Download complete 0B
+ f6c7e1c85066 Downloading 1.049MB
+ 4aa0ea1413d3 Download complete 0B
+ bfb59b82a9b6 Downloading 13.36kB
+ a62778643d56 Downloading 67B
+ 93ca1dc021bd Downloading 785B
+ 1617e25568b2 Download complete 0B
+ bb940b9d120f Download complete 0B
+ cc382d912eb7 Download complete 0B
+ d813301e1f3c Download complete 0B
+ 8b2021cd7028 Download complete 0B
+ 47714f1b82c2 Download complete 0B
+ 9fa9226be034 Extracting 1B
+ 881fc932939e Downloading 3.146MB
+ 02682a6b40e8 Downloading 42.3kB
+ 576cb8ef4643 Downloading 3.146MB
+ eb724a2c4954 Download complete 0B
+ 082ff8086b23 Downloading 1.049MB
+ 16819baaa32d Downloading 26.42kB
+ 2cc3ae149d28 Downloading 5.243MB
+ c3636ea4bb67 Downloading 14.68MB
+ e95f33c60a64 Downloading 1.049MB
+ 10e1e52a6e80 Downloading 3.146MB
+ 59b353deb50e Download complete 0B
+ dfa49a55d740 Download complete 0B
+ 915f3104e60f Downloading 1.227kB
+ c05f5007886b Downloading 52.7kB
+ 3c29837805ac Download complete 0B
+ 25011dfbfdeb Downloading 2.097MB
+ f6c7e1c85066 Downloading 3.146MB
+ cbf1c9cb61d9 Download complete 0B
+ 0bab15eea81d Download complete 0B
+ bfb59b82a9b6 Download complete 0B
+ f3d0ed3b32e0 Download complete 0B
+ a62778643d56 Download complete 0B
+ 9aee425378d2 Download complete 0B
+ 06e8c7084bea Downloading 1.049MB
+ 8ffb3c3cf71a Download complete 0B
+ 93ca1dc021bd Download complete 0B
+ c6b97f964990 Download complete 0B
+ 9fa9226be034 Pull complete 0B
+ bfb59b82a9b6 Extracting 1B
+ 557cb0193fc4 Downloading 1.049MB
+ 25011dfbfdeb Downloading 4.194MB
+ f6c7e1c85066 Downloading 5.243MB
+ 2cc3ae149d28 Downloading 7.34MB
+ c3636ea4bb67 Downloading 16.78MB
+ 8ffb3c3cf71a Extracting 1B
+ 02682a6b40e8 Download complete 0B
+ 576cb8ef4643 Downloading 5.243MB
+ 915f3104e60f Download complete 0B
+ 5d14cfaa511e Downloading 1.049MB
+ c05f5007886b Download complete 0B
+ 8821fea706d0 Downloading 1.049MB
+ da9db072f522 Downloading 2.097MB
+ 082ff8086b23 Downloading 3.492MB
+ dada3b93fb98 Download complete 0B
+ c6b97f964990 Pull complete 0B
+ 16819baaa32d Download complete 0B
+ 881fc932939e Download complete 0B
+ e95f33c60a64 Download complete 0B
+ 10e1e52a6e80 Downloading 6.291MB
+ 06e8c7084bea Downloading 3.146MB
+ e95f33c60a64 Extracting 1B
+ 1617e25568b2 Extracting 1B
+ 881fc932939e Extracting 1B
+ bfb59b82a9b6 Pull complete 0B
+ 576cb8ef4643 Downloading 6.291MB
+ 25011dfbfdeb Downloading 6.291MB
+ f6c7e1c85066 Downloading 6.291MB
+ 8ffb3c3cf71a Extracting 1B
+ 2cc3ae149d28 Downloading 8.389MB
+ c3636ea4bb67 Downloading 18.87MB
+ da9db072f522 Download complete 0B
+ 082ff8086b23 Download complete 0B
+ 06e8c7084bea Downloading 5.243MB
+ 10e1e52a6e80 Downloading 8.389MB
+ 557cb0193fc4 Downloading 3.146MB
+ 5d14cfaa511e Downloading 2.097MB
+ 8821fea706d0 Downloading 3.146MB
+ e95f33c60a64 Extracting 1B
+ 1617e25568b2 Extracting 1B
+ da9db072f522 Extracting 1B
+ 881fc932939e Extracting 1B
+ 557cb0193fc4 Downloading 5.243MB
+ 576cb8ef4643 Downloading 8.389MB
+ 5d14cfaa511e Download complete 0B
+ 8821fea706d0 Downloading 5.243MB
+ 2cc3ae149d28 Downloading 10.49MB
+ c3636ea4bb67 Downloading 19.92MB
+ 8ffb3c3cf71a Extracting 1B
+ 25011dfbfdeb Downloading 8.389MB
+ f6c7e1c85066 Downloading 8.389MB
+ 10e1e52a6e80 Downloading 10.49MB
+ 06e8c7084bea Download complete 0B
+ e95f33c60a64 Extracting 1B
+ da9db072f522 Extracting 1B
+ 881fc932939e Extracting 1B
+ 1617e25568b2 Extracting 1B
+ 557cb0193fc4 Downloading 7.34MB
+ 8821fea706d0 Downloading 7.34MB
+ 576cb8ef4643 Downloading 10.49MB
+ 2cc3ae149d28 Downloading 12.58MB
+ c3636ea4bb67 Downloading 22.02MB
+ 25011dfbfdeb Downloading 10.49MB
+ f6c7e1c85066 Downloading 10.49MB
+ 06b5d282d2bb Extracting 1B
+ e95f33c60a64 Pull complete 0B
+ 8ffb3c3cf71a Extracting 1B
+ da9db072f522 Extracting 1B
+ 1617e25568b2 Extracting 1B
+ 10e1e52a6e80 Downloading 12.58MB
+ 881fc932939e Pull complete 0B
+ 557cb0193fc4 Downloading 9.437MB
+ 576cb8ef4643 Downloading 12.58MB
+ 8821fea706d0 Downloading 9.437MB
+ 2cc3ae149d28 Downloading 14.68MB
+ c3636ea4bb67 Downloading 24.12MB
+ 25011dfbfdeb Downloading 12.58MB
+ f6c7e1c85066 Downloading 12.58MB
+ 06b5d282d2bb Extracting 1B
+ 6cedc56424d1 Pull complete 0B
+ da9db072f522 Extracting 1B
+ 8ffb3c3cf71a Pull complete 0B
+ 59b353deb50e Extracting 1B
+ 1617e25568b2 Pull complete 0B
+ 10e1e52a6e80 Downloading 14.68MB
+ 7c12895b777b Extracting 1B
+ 25011dfbfdeb Downloading 15.73MB
+ f6c7e1c85066 Downloading 15.73MB
+ 557cb0193fc4 Downloading 12.58MB
+ 8821fea706d0 Downloading 12.58MB
+ 2cc3ae149d28 Downloading 17.83MB
+ c3636ea4bb67 Downloading 28.31MB
+ 576cb8ef4643 Downloading 15.73MB
+ a62778643d56 Pull complete 0B
+ 06b5d282d2bb Pull complete 0B
+ 7a36a4ed4172 Pull complete 0B
+ 10e1e52a6e80 Downloading 17.83MB
+ cc382d912eb7 Extracting 1B
+ da9db072f522 Pull complete 0B
+ 7c12895b777b Pull complete 0B
+ 59b353deb50e Pull complete 0B
+ 33e068de2649 Pull complete 0B
+ 576cb8ef4643 Downloading 19.92MB
+ 8821fea706d0 Downloading 15.73MB
+ f6c7e1c85066 Downloading 19.92MB
+ 25011dfbfdeb Downloading 19.92MB
+ 2cc3ae149d28 Downloading 24.12MB
+ 557cb0193fc4 Downloading 16.78MB
+ 10e1e52a6e80 Downloading 20.97MB
+ c3636ea4bb67 Download complete 0B
+ eb724a2c4954 Pull complete 0B
+ bb940b9d120f Pull complete 0B
+ 5664b15f108b Pull complete 0B
+ 4aa0ea1413d3 Extracting 1B
+ cc382d912eb7 Pull complete 0B
+ 082ff8086b23 Extracting 1B
+ Image willfarrell/autoheal:1.1.0 Pulled 
+ 0bab15eea81d Pull complete 0B
+ 8821fea706d0 Downloading 20.97MB
+ 557cb0193fc4 Downloading 19.92MB
+ 2cc3ae149d28 Downloading 28.31MB
+ 10e1e52a6e80 Downloading 24.12MB
+ 25011dfbfdeb Downloading 24.12MB
+ f6c7e1c85066 Downloading 23.07MB
+ 576cb8ef4643 Downloading 25.17MB
+ da7816fa955e Pull complete 0B
+ 4aa0ea1413d3 Pull complete 0B
+ 082ff8086b23 Extracting 1B
+ 9aee425378d2 Pull complete 0B
+ 06e8c7084bea Extracting 1B
+ 557cb0193fc4 Downloading 24.12MB
+ 8821fea706d0 Downloading 25.17MB
+ 2cc3ae149d28 Download complete 0B
+ 25011dfbfdeb Downloading 29.36MB
+ f6c7e1c85066 Downloading 28.31MB
+ 10e1e52a6e80 Downloading 29.36MB
+ 576cb8ef4643 Downloading 30.41MB
+ 2cc3ae149d28 Extracting 1B
+ 06e8c7084bea Extracting 1B
+ 082ff8086b23 Extracting 1B
+ 8821fea706d0 Downloading 31.46MB
+ 557cb0193fc4 Downloading 29.36MB
+ 576cb8ef4643 Downloading 35.65MB
+ 25011dfbfdeb Downloading 35.65MB
+ f6c7e1c85066 Downloading 33.55MB
+ 10e1e52a6e80 Download complete 0B
+ 082ff8086b23 Extracting 1B
+ 2cc3ae149d28 Extracting 1B
+ 06e8c7084bea Extracting 1B
+ 8821fea706d0 Downloading 37.75MB
+ 557cb0193fc4 Downloading 35.65MB
+ f6c7e1c85066 Downloading 39.85MB
+ 25011dfbfdeb Downloading 41.94MB
+ 576cb8ef4643 Downloading 41.94MB
+ 2cc3ae149d28 Extracting 1B
+ 06e8c7084bea Extracting 1B
+ 082ff8086b23 Pull complete 0B
+ 5d14cfaa511e Extracting 1B
+ 25011dfbfdeb Downloading 49.28MB
+ f6c7e1c85066 Downloading 46.14MB
+ 576cb8ef4643 Downloading 49.28MB
+ 8821fea706d0 Downloading 45.09MB
+ 557cb0193fc4 Downloading 41.94MB
+ 2cc3ae149d28 Extracting 1B
+ f3d0ed3b32e0 Extracting 1B
+ 5d14cfaa511e Extracting 1B
+ 06e8c7084bea Pull complete 0B
+ 8821fea706d0 Downloading 51.38MB
+ 557cb0193fc4 Downloading 49.28MB
+ 576cb8ef4643 Downloading 57.67MB
+ 25011dfbfdeb Downloading 55.57MB
+ f6c7e1c85066 Downloading 53.89MB
+ f3d0ed3b32e0 Pull complete 0B
+ 10e1e52a6e80 Extracting 1B
+ 2cc3ae149d28 Extracting 1B
+ 557cb0193fc4 Downloading 59.77MB
+ 8821fea706d0 Downloading 55.51MB
+ 576cb8ef4643 Downloading 67.11MB
+ f6c7e1c85066 Download complete 0B
+ c05f5007886b Extracting 1B
+ 2cc3ae149d28 Extracting 1B
+ 5d14cfaa511e Pull complete 0B
+ 10e1e52a6e80 Extracting 1B
+ 576cb8ef4643 Downloading 83.89MB
+ 8821fea706d0 Download complete 0B
+ 557cb0193fc4 Downloading 65.67MB
+ 25011dfbfdeb Download complete 0B
+ c05f5007886b Pull complete 0B
+ 16819baaa32d Pull complete 0B
+ 2cc3ae149d28 Extracting 1B
+ 10e1e52a6e80 Extracting 1B
+ 25011dfbfdeb Extracting 1B
+ 576cb8ef4643 Downloading 100.7MB
+ 557cb0193fc4 Download complete 0B
+ 2cc3ae149d28 Extracting 1B
+ 557cb0193fc4 Extracting 1B
+ 10e1e52a6e80 Extracting 1B
+ 25011dfbfdeb Extracting 1B
+ 576cb8ef4643 Downloading 111.5MB
+ 2cc3ae149d28 Extracting 1B
+ 10e1e52a6e80 Extracting 1B
+ 557cb0193fc4 Extracting 1B
+ 25011dfbfdeb Extracting 1B
+ 576cb8ef4643 Downloading 111.5MB
+ 557cb0193fc4 Extracting 1B
+ 2cc3ae149d28 Extracting 1B
+ 10e1e52a6e80 Extracting 1B
+ 25011dfbfdeb Extracting 1B
+ 576cb8ef4643 Download complete 0B
+ 2cc3ae149d28 Extracting 1B
+ 557cb0193fc4 Extracting 1B
+ 576cb8ef4643 Extracting 1B
+ 10e1e52a6e80 Extracting 1B
+ 25011dfbfdeb Extracting 1B
+ 2cc3ae149d28 Extracting 2B
+ 576cb8ef4643 Extracting 1B
+ 10e1e52a6e80 Extracting 1B
+ 557cb0193fc4 Extracting 1B
+ 25011dfbfdeb Extracting 1B
+ 2cc3ae149d28 Extracting 2B
+ 576cb8ef4643 Extracting 1B
+ 10e1e52a6e80 Extracting 1B
+ 557cb0193fc4 Extracting 1B
+ 25011dfbfdeb Extracting 1B
+ 557cb0193fc4 Extracting 1B
+ 576cb8ef4643 Extracting 1B
+ 10e1e52a6e80 Extracting 1B
+ 2cc3ae149d28 Extracting 2B
+ 25011dfbfdeb Extracting 1B
+ 557cb0193fc4 Extracting 1B
+ 2cc3ae149d28 Extracting 2B
+ 10e1e52a6e80 Extracting 2B
+ 576cb8ef4643 Extracting 1B
+ 25011dfbfdeb Extracting 1B
+ 557cb0193fc4 Extracting 1B
+ 576cb8ef4643 Extracting 1B
+ 10e1e52a6e80 Extracting 2B
+ 2cc3ae149d28 Extracting 2B
+ 25011dfbfdeb Extracting 1B
+ 576cb8ef4643 Extracting 1B
+ 2cc3ae149d28 Extracting 2B
+ 557cb0193fc4 Extracting 1B
+ 10e1e52a6e80 Pull complete 0B
+ 25011dfbfdeb Extracting 1B
+ d813301e1f3c Pull complete 0B
+ cbf1c9cb61d9 Pull complete 0B
+ 93ca1dc021bd Pull complete 0B
+ Image grafana/loki:3.2.1 Pulled 
+ 2cc3ae149d28 Extracting 2B
+ 557cb0193fc4 Extracting 1B
+ 576cb8ef4643 Extracting 1B
+ 25011dfbfdeb Extracting 2B
+ 557cb0193fc4 Extracting 2B
+ 2cc3ae149d28 Extracting 2B
+ 576cb8ef4643 Extracting 1B
+ 25011dfbfdeb Extracting 2B
+ 2cc3ae149d28 Extracting 2B
+ 576cb8ef4643 Extracting 1B
+ 557cb0193fc4 Extracting 2B
+ 25011dfbfdeb Extracting 2B
+ 557cb0193fc4 Extracting 2B
+ 2cc3ae149d28 Extracting 2B
+ 576cb8ef4643 Extracting 1B
+ 25011dfbfdeb Extracting 2B
+ 3c29837805ac Extracting 1B
+ 557cb0193fc4 Extracting 2B
+ 576cb8ef4643 Extracting 2B
+ 2cc3ae149d28 Pull complete 0B
+ 25011dfbfdeb Extracting 2B
+ 3c29837805ac Extracting 1B
+ 557cb0193fc4 Extracting 2B
+ 576cb8ef4643 Extracting 2B
+ f6c7e1c85066 Extracting 1B
+ 25011dfbfdeb Pull complete 0B
+ 3c29837805ac Pull complete 0B
+ c3636ea4bb67 Extracting 1B
+ 557cb0193fc4 Extracting 2B
+ 576cb8ef4643 Extracting 2B
+ f6c7e1c85066 Extracting 1B
+ c3636ea4bb67 Extracting 1B
+ 557cb0193fc4 Extracting 2B
+ 576cb8ef4643 Extracting 2B
+ f6c7e1c85066 Extracting 1B
+ c3636ea4bb67 Extracting 1B
+ 557cb0193fc4 Extracting 2B
+ 576cb8ef4643 Extracting 2B
+ f6c7e1c85066 Extracting 1B
+ c3636ea4bb67 Extracting 1B
+ 557cb0193fc4 Extracting 2B
+ 576cb8ef4643 Extracting 2B
+ f6c7e1c85066 Extracting 1B
+ c3636ea4bb67 Extracting 1B
+ 557cb0193fc4 Extracting 2B
+ 576cb8ef4643 Extracting 2B
+ f6c7e1c85066 Extracting 1B
+ c3636ea4bb67 Extracting 1B
+ 576cb8ef4643 Extracting 2B
+ 557cb0193fc4 Extracting 3B
+ f6c7e1c85066 Extracting 1B
+ c3636ea4bb67 Extracting 1B
+ 557cb0193fc4 Extracting 3B
+ 576cb8ef4643 Extracting 2B
+ f6c7e1c85066 Extracting 1B
+ c3636ea4bb67 Extracting 1B
+ 557cb0193fc4 Extracting 3B
+ 576cb8ef4643 Extracting 2B
+ f6c7e1c85066 Extracting 1B
+ c3636ea4bb67 Extracting 1B
+ 8821fea706d0 Extracting 1B
+ 557cb0193fc4 Pull complete 0B
+ 576cb8ef4643 Extracting 3B
+ f6c7e1c85066 Extracting 1B
+ c3636ea4bb67 Extracting 1B
+ 8821fea706d0 Extracting 1B
+ 576cb8ef4643 Extracting 3B
+ f6c7e1c85066 Extracting 2B
+ 7fe0eaedb807 Pull complete 0B
+ c3636ea4bb67 Pull complete 0B
+ Image grafana/promtail:3.2.1 Pulled 
+ 8821fea706d0 Extracting 1B
+ 576cb8ef4643 Extracting 3B
+ f6c7e1c85066 Extracting 2B
+ 67c7af41f1ac Pull complete 0B
+ 8821fea706d0 Extracting 1B
+ 576cb8ef4643 Extracting 3B
+ e2015cdcb081 Pull complete 0B
+ d0079b8baf74 Extracting 1B
+ f925e29e3973 Pull complete 0B
+ f6c7e1c85066 Pull complete 0B
+ 23133967bfe3 Pull complete 0B
+ ba920d0bcda2 Pull complete 0B
+ 04d7bae2d3ad Pull complete 0B
+ d0079b8baf74 Pull complete 0B
+ 8b2021cd7028 Pull complete 0B
+ Image prom/prometheus:v2.55.1 Pulled 
+ 8821fea706d0 Extracting 1B
+ 576cb8ef4643 Extracting 3B
+ 8821fea706d0 Extracting 1B
+ 576cb8ef4643 Extracting 3B
+ 8821fea706d0 Extracting 1B
+ 576cb8ef4643 Extracting 3B
+ 8821fea706d0 Extracting 1B
+ 576cb8ef4643 Extracting 3B
+ 8821fea706d0 Extracting 1B
+ 576cb8ef4643 Extracting 3B
+ 8821fea706d0 Extracting 1B
+ 576cb8ef4643 Extracting 3B
+ 8821fea706d0 Extracting 1B
+ 576cb8ef4643 Extracting 4B
+ 8e5860b895ab Pull complete 0B
+ 98e9a0326760 Pull complete 0B
+ b9f6a8f632b2 Pull complete 0B
+ 47714f1b82c2 Pull complete 0B
+ 576cb8ef4643 Pull complete 0B
+ Image postgres:16-alpine Pulled 
+ 8821fea706d0 Extracting 2B
+ 8821fea706d0 Extracting 2B
+ 8821fea706d0 Extracting 2B
+ 8821fea706d0 Extracting 2B
+ 8821fea706d0 Extracting 2B
+ 8821fea706d0 Extracting 2B
+ 8821fea706d0 Extracting 2B
+ 8821fea706d0 Extracting 2B
+ 8821fea706d0 Extracting 2B
+ 8821fea706d0 Extracting 2B
+ 8821fea706d0 Extracting 3B
+ 8821fea706d0 Extracting 3B
+ dfa49a55d740 Pull complete 0B
+ 915f3104e60f Pull complete 0B
+ 8821fea706d0 Pull complete 0B
+ Image grafana/grafana:11.3.1 Pulled 
+ Image own_final-ai-service Building 
+ Image own_final-backend Building 
+ Image own_final-frontend Building 
+ Image own_final-telegram-bot Building 
+ Image own_final-tracing Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 3.23kB done
+#1 DONE 0.0s
+
+#2 [backend internal] load build definition from Dockerfile
+#2 transferring dockerfile: 447B 0.0s done
+#2 DONE 0.0s
+
+#3 [frontend internal] load build definition from Dockerfile
+#3 transferring dockerfile: 172B 0.0s done
+#3 DONE 0.0s
+
+#4 [telegram-bot internal] load build definition from Dockerfile
+#4 transferring dockerfile: 617B 0.0s done
+#4 DONE 0.0s
+
+#5 [ai-service internal] load build definition from Dockerfile
+#5 transferring dockerfile: 289B 0.0s done
+#5 DONE 0.1s
+
+#6 [tracing internal] load build definition from Dockerfile
+#6 transferring dockerfile: 181B 0.0s done
+#6 DONE 0.1s
+
+#7 [auth] library/python:pull token for registry-1.docker.io
+#7 DONE 0.0s
+
+#8 [auth] library/nginx:pull token for registry-1.docker.io
+#8 DONE 0.0s
+
+#9 [tracing internal] load metadata for docker.io/library/python:3.11-slim
+#9 DONE 0.6s
+
+#10 [backend internal] load .dockerignore
+#10 transferring context: 2B done
+#10 DONE 0.0s
+
+#11 [ai-service internal] load .dockerignore
+#11 transferring context: 2B done
+#11 DONE 0.0s
+
+#12 [telegram-bot internal] load .dockerignore
+#12 transferring context: 80B done
+#12 DONE 0.0s
+
+#13 [tracing internal] load .dockerignore
+#13 transferring context: 2B done
+#13 DONE 0.0s
+
+#14 [tracing internal] load build context
+#14 transferring context: 2.50kB done
+#14 DONE 0.0s
+
+#15 [telegram-bot internal] load build context
+#15 transferring context: 122.52kB done
+#15 DONE 0.0s
+
+#16 [backend internal] load build context
+#16 transferring context: 58.08kB done
+#16 DONE 0.0s
+
+#17 [ai-service internal] load build context
+#17 transferring context: 88.92kB done
+#17 DONE 0.0s
+
+#18 [frontend internal] load metadata for docker.io/library/nginx:1.27-alpine
+#18 DONE 0.6s
+
+#19 [frontend internal] load .dockerignore
+#19 transferring context: 2B done
+#19 DONE 0.0s
+
+#20 [ai-service 1/5] FROM docker.io/library/python:3.11-slim@sha256:7032841967d07aa3353905945dc186901c89b6b319c61425f4439f677a4a8a34
+#20 resolve docker.io/library/python:3.11-slim@sha256:7032841967d07aa3353905945dc186901c89b6b319c61425f4439f677a4a8a34 0.0s done
+#20 ...
+
+#21 [frontend internal] load build context
+#21 transferring context: 9.17kB done
+#21 DONE 0.0s
+
+#20 [ai-service 1/5] FROM docker.io/library/python:3.11-slim@sha256:7032841967d07aa3353905945dc186901c89b6b319c61425f4439f677a4a8a34
+#20 sha256:7cb68d39cd284bb0f746ee037b6c487e5cb431f600487f124bca7f6b433851ea 248B / 248B 0.0s done
+#20 sha256:03bf319e97a9288588235831373f7e1eb9277b2b24375f84d97bd3c6192ba808 2.10MB / 14.47MB 0.2s
+#20 sha256:03bf319e97a9288588235831373f7e1eb9277b2b24375f84d97bd3c6192ba808 14.47MB / 14.47MB 0.2s done
+#20 sha256:ac4f3e55c8492b4403bd1889a560387dc9a1fadff3bfc48a7b085e0738a5fcb4 1.29MB / 1.29MB 0.2s done
+#20 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 0B / 29.84MB 0.2s
+#20 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 16.78MB / 29.84MB 0.3s
+#20 ...
+
+#22 [frontend 1/3] FROM docker.io/library/nginx:1.27-alpine@sha256:65645c7bb6a0661892a8b03b89d0743208a18dd2f3f17a54ef4b76fb8e2f2a10
+#22 resolve docker.io/library/nginx:1.27-alpine@sha256:65645c7bb6a0661892a8b03b89d0743208a18dd2f3f17a54ef4b76fb8e2f2a10 0.0s done
+#22 sha256:39c2ddfd6010082a4a646e7ca44e95aca9bf3eaebc00f17f7ccc2954004f2a7d 15.52MB / 15.52MB 0.2s done
+#22 sha256:34a64644b756511a2e217f0508e11d1a572085d66cd6dc9a555a082ad49a3102 1.40kB / 1.40kB 0.1s done
+#22 sha256:197eb75867ef4fcecd4724f17b0972ab0489436860a594a9445f8eaff8155053 1.21kB / 1.21kB 0.1s done
+#22 sha256:81bd8ed7ec6789b0cb7f1b47ee731c522f6dba83201ec73cd6bca1350f582948 402B / 402B 0.1s done
+#22 sha256:d7e5070240863957ebb0b5a44a5729963c3462666baa2947d00628cb5f2d5773 955B / 955B 0.1s done
+#22 sha256:b464cfdf2a6319875aeb27359ec549790ce14d8214fcb16ef915e4530e5ed235 629B / 629B 0.0s done
+#22 sha256:61ca4f733c802afd9e05a32f0de0361b6d713b8b53292dc15fb093229f648674 1.79MB / 1.79MB 0.1s done
+#22 sha256:f18232174bc91741fdf3da96d85011092101a032a93a388b79e99e69c2d5c870 3.64MB / 3.64MB 0.1s done
+#22 extracting sha256:f18232174bc91741fdf3da96d85011092101a032a93a388b79e99e69c2d5c870 0.1s done
+#22 DONE 0.5s
+
+#20 [tracing 1/5] FROM docker.io/library/python:3.11-slim@sha256:7032841967d07aa3353905945dc186901c89b6b319c61425f4439f677a4a8a34
+#20 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 29.84MB / 29.84MB 0.4s done
+#20 extracting sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861
+#20 ...
+
+#22 [frontend 1/3] FROM docker.io/library/nginx:1.27-alpine@sha256:65645c7bb6a0661892a8b03b89d0743208a18dd2f3f17a54ef4b76fb8e2f2a10
+#22 extracting sha256:61ca4f733c802afd9e05a32f0de0361b6d713b8b53292dc15fb093229f648674 0.1s done
+#22 DONE 0.6s
+
+#22 [frontend 1/3] FROM docker.io/library/nginx:1.27-alpine@sha256:65645c7bb6a0661892a8b03b89d0743208a18dd2f3f17a54ef4b76fb8e2f2a10
+#22 extracting sha256:b464cfdf2a6319875aeb27359ec549790ce14d8214fcb16ef915e4530e5ed235 done
+#22 extracting sha256:d7e5070240863957ebb0b5a44a5729963c3462666baa2947d00628cb5f2d5773 done
+#22 extracting sha256:81bd8ed7ec6789b0cb7f1b47ee731c522f6dba83201ec73cd6bca1350f582948 done
+#22 extracting sha256:197eb75867ef4fcecd4724f17b0972ab0489436860a594a9445f8eaff8155053 done
+#22 extracting sha256:34a64644b756511a2e217f0508e11d1a572085d66cd6dc9a555a082ad49a3102 done
+#22 extracting sha256:39c2ddfd6010082a4a646e7ca44e95aca9bf3eaebc00f17f7ccc2954004f2a7d
+#22 extracting sha256:39c2ddfd6010082a4a646e7ca44e95aca9bf3eaebc00f17f7ccc2954004f2a7d 0.3s done
+#22 DONE 1.0s
+
+#20 [tracing 1/5] FROM docker.io/library/python:3.11-slim@sha256:7032841967d07aa3353905945dc186901c89b6b319c61425f4439f677a4a8a34
+#20 extracting sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 0.8s done
+#20 extracting sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 0.8s done
+#20 extracting sha256:ac4f3e55c8492b4403bd1889a560387dc9a1fadff3bfc48a7b085e0738a5fcb4
+#20 extracting sha256:ac4f3e55c8492b4403bd1889a560387dc9a1fadff3bfc48a7b085e0738a5fcb4 0.2s done
+#20 extracting sha256:03bf319e97a9288588235831373f7e1eb9277b2b24375f84d97bd3c6192ba808
+#20 extracting sha256:ac4f3e55c8492b4403bd1889a560387dc9a1fadff3bfc48a7b085e0738a5fcb4 0.2s done
+#20 extracting sha256:03bf319e97a9288588235831373f7e1eb9277b2b24375f84d97bd3c6192ba808 0.6s done
+#20 extracting sha256:03bf319e97a9288588235831373f7e1eb9277b2b24375f84d97bd3c6192ba808 0.6s done
+#20 extracting sha256:7cb68d39cd284bb0f746ee037b6c487e5cb431f600487f124bca7f6b433851ea 0.0s done
+#20 DONE 2.0s
+
+#23 [telegram-bot 2/5] WORKDIR /app
+#23 ...
+
+#24 [frontend 2/3] COPY index.html /usr/share/nginx/html/index.html
+#24 DONE 3.3s
+
+#23 [telegram-bot 2/5] WORKDIR /app
+#23 DONE 2.5s
+
+#25 [frontend 3/3] COPY nginx.conf /etc/nginx/conf.d/default.conf
+#25 DONE 0.1s
+
+#26 [tracing 3/3] COPY dashboard.py .
+#26 DONE 0.0s
+
+#27 [frontend] exporting to image
+#27 exporting layers
+#27 ...
+
+#28 [ai-service 3/5] COPY requirements.txt .
+#28 DONE 0.0s
+
+#29 [telegram-bot 3/9] COPY telegram_bot/requirements.txt ./requirements.txt
+#29 DONE 0.0s
+
+#30 [telegram-bot 4/9] COPY backend/requirements.txt ./backend-requirements.txt
+#30 DONE 0.1s
+
+#27 [frontend] exporting to image
+#27 exporting layers 0.1s done
+#27 exporting manifest sha256:34b83ad51fd45db8163e85924d62b347f399997d04e22249b48c59fea502a147 done
+#27 exporting config sha256:6f6ce7226f925a15f66311a9da0c6a1b23c97fc29952f21e5d98d8e4274472f5 0.0s done
+#27 exporting attestation manifest sha256:493bac36531b54d5c8c64a47e9a03291c90abc05d0555d7951f5caf377796e04 0.0s done
+#27 exporting manifest list sha256:9bed92b5dfe3d8c47f6ed3d084b0edd120ec964bb1657ce593d21cfbb3f1bd7e done
+#27 naming to docker.io/library/own_final-frontend:latest 0.0s done
+#27 unpacking to docker.io/library/own_final-frontend:latest
+#27 unpacking to docker.io/library/own_final-frontend:latest 0.1s done
+#27 DONE 0.3s
+
+#31 [tracing] exporting to image
+#31 exporting layers 0.1s done
+#31 exporting manifest sha256:4882e8f8b8a05934862794fe021112fdf547ea1a0298a3c691cf9101e55b60fe 0.0s done
+#31 exporting config sha256:ee2cf948887a2e5435444aee41e89bf4594bd9d58534e1cc92b055ea70932379 0.0s done
+#31 exporting attestation manifest sha256:2ac96322dd1da4fe99138d8fcb2848be39698c492fc0c02069f53330e1206d22 0.0s done
+#31 exporting manifest list sha256:3d1a91f44596b9b384419d3ff5e6cabe3f543d4fca0814ba3752f1d164e60786 0.0s done
+#31 naming to docker.io/library/own_final-tracing:latest done
+#31 unpacking to docker.io/library/own_final-tracing:latest 0.0s done
+#31 DONE 0.3s
+
+#32 [backend 3/6] RUN apt-get update && apt-get install -y --no-install-recommends tesseract-ocr tesseract-ocr-rus tesseract-ocr-eng && rm -rf /var/lib/apt/lists/*
+#32 0.394 Hit:1 http://deb.debian.org/debian trixie InRelease
+#32 0.394 Get:2 http://deb.debian.org/debian trixie-updates InRelease [47.3 kB]
+#32 ...
+
+#33 [tracing] resolving provenance for metadata file
+#33 DONE 0.0s
+
+#34 [frontend] resolving provenance for metadata file
+#34 DONE 0.0s
+
+#32 [backend 3/6] RUN apt-get update && apt-get install -y --no-install-recommends tesseract-ocr tesseract-ocr-rus tesseract-ocr-eng && rm -rf /var/lib/apt/lists/*
+#32 0.415 Get:3 http://deb.debian.org/debian-security trixie-security InRelease [43.4 kB]
+#32 0.427 Get:4 http://deb.debian.org/debian trixie/main amd64 Packages [9679 kB]
+#32 0.539 Get:5 http://deb.debian.org/debian trixie-updates/main amd64 Packages [1108 B]
+#32 0.541 Get:6 http://deb.debian.org/debian-security trixie-security/main amd64 Packages [313 kB]
+#32 1.364 Fetched 10.1 MB in 1s (9730 kB/s)
+#32 1.364 Reading package lists...
+#32 2.088 Reading package lists...
+#32 2.614 Building dependency tree...
+#32 2.741 Reading state information...
+#32 2.895 The following additional packages will be installed:
+#32 2.895   fontconfig fontconfig-config fonts-dejavu-core fonts-dejavu-mono
+#32 2.895   libarchive13t64 libatomic1 libbrotli1 libcairo2 libcom-err2 libcurl4t64
+#32 2.895   libdatrie1 libdeflate0 libexpat1 libfontconfig1 libfreetype6 libfribidi0
+#32 2.895   libgif7 libglib2.0-0t64 libgnutls30t64 libgomp1 libgraphite2-3
+#32 2.895   libgssapi-krb5-2 libharfbuzz0b libicu76 libidn2-0 libjbig0 libjpeg62-turbo
+#32 2.895   libk5crypto3 libkeyutils1 libkrb5-3 libkrb5support0 libldap2 libleptonica6
+#32 2.896   liblerc4 libnghttp2-14 libnghttp3-9 libopenjp2-7 libp11-kit0 libpango-1.0-0
+#32 2.896   libpangocairo-1.0-0 libpangoft2-1.0-0 libpixman-1-0 libpng16-16t64
+#32 2.896   libpsl5t64 librtmp1 libsasl2-2 libsasl2-modules-db libsharpyuv0 libssh2-1t64
+#32 2.896   libtasn1-6 libtesseract5 libthai-data libthai0 libtiff6 libunistring5
+#32 2.896   libwebp7 libwebpmux3 libx11-6 libx11-data libxau6 libxcb-render0 libxcb-shm0
+#32 2.896   libxcb1 libxdmcp6 libxext6 libxml2 libxrender1 tesseract-ocr-osd
+#32 2.897 Suggested packages:
+#32 2.897   lrzip low-memory-monitor gnutls-bin krb5-doc krb5-user
+#32 2.897 Recommended packages:
+#32 2.897   libglib2.0-data shared-mime-info xdg-user-dirs krb5-locales libldap-common
+#32 2.897   publicsuffix libsasl2-modules
+#32 3.158 The following NEW packages will be installed:
+#32 3.158   fontconfig fontconfig-config fonts-dejavu-core fonts-dejavu-mono
+#32 3.158   libarchive13t64 libatomic1 libbrotli1 libcairo2 libcom-err2 libcurl4t64
+#32 3.158   libdatrie1 libdeflate0 libexpat1 libfontconfig1 libfreetype6 libfribidi0
+#32 3.158   libgif7 libglib2.0-0t64 libgnutls30t64 libgomp1 libgraphite2-3
+#32 3.158   libgssapi-krb5-2 libharfbuzz0b libicu76 libidn2-0 libjbig0 libjpeg62-turbo
+#32 3.158   libk5crypto3 libkeyutils1 libkrb5-3 libkrb5support0 libldap2 libleptonica6
+#32 3.158   liblerc4 libnghttp2-14 libnghttp3-9 libopenjp2-7 libp11-kit0 libpango-1.0-0
+#32 3.158   libpangocairo-1.0-0 libpangoft2-1.0-0 libpixman-1-0 libpng16-16t64
+#32 3.159   libpsl5t64 librtmp1 libsasl2-2 libsasl2-modules-db libsharpyuv0 libssh2-1t64
+#32 3.159   libtasn1-6 libtesseract5 libthai-data libthai0 libtiff6 libunistring5
+#32 3.159   libwebp7 libwebpmux3 libx11-6 libx11-data libxau6 libxcb-render0 libxcb-shm0
+#32 3.159   libxcb1 libxdmcp6 libxext6 libxml2 libxrender1 tesseract-ocr
+#32 3.159   tesseract-ocr-eng tesseract-ocr-osd tesseract-ocr-rus
+#32 3.206 0 upgraded, 71 newly installed, 0 to remove and 3 not upgraded.
+#32 3.206 Need to get 34.4 MB of archives.
+#32 3.206 After this operation, 109 MB of additional disk space will be used.
+#32 3.206 Get:1 http://deb.debian.org/debian trixie/main amd64 libexpat1 amd64 2.9.0-1~deb13u1 [126 kB]
+#32 3.228 Get:2 http://deb.debian.org/debian trixie/main amd64 libbrotli1 amd64 1.1.0-2+deb13u1 [304 kB]
+#32 3.238 Get:3 http://deb.debian.org/debian trixie/main amd64 libpng16-16t64 amd64 1.6.48-1+deb13u6 [283 kB]
+#32 3.246 Get:4 http://deb.debian.org/debian trixie/main amd64 libfreetype6 amd64 2.13.3+dfsg-1+deb13u2 [452 kB]
+#32 3.249 Get:5 http://deb.debian.org/debian trixie/main amd64 fonts-dejavu-mono all 2.37-8 [489 kB]
+#32 3.256 Get:6 http://deb.debian.org/debian trixie/main amd64 fonts-dejavu-core all 2.37-8 [840 kB]
+#32 3.259 Get:7 http://deb.debian.org/debian trixie/main amd64 fontconfig-config amd64 2.15.0-2.3 [318 kB]
+#32 3.263 Get:8 http://deb.debian.org/debian trixie/main amd64 libfontconfig1 amd64 2.15.0-2.3 [392 kB]
+#32 3.264 Get:9 http://deb.debian.org/debian trixie/main amd64 fontconfig amd64 2.15.0-2.3 [463 kB]
+#32 3.266 Get:10 http://deb.debian.org/debian trixie/main amd64 libxml2 amd64 2.12.7+dfsg+really2.9.14-2.1+deb13u3 [700 kB]
+#32 3.269 Get:11 http://deb.debian.org/debian trixie/main amd64 libarchive13t64 amd64 3.7.4-4+deb13u1 [350 kB]
+#32 3.270 Get:12 http://deb.debian.org/debian trixie/main amd64 libatomic1 amd64 14.2.0-19 [9308 B]
+#32 3.271 Get:13 http://deb.debian.org/debian trixie/main amd64 libpixman-1-0 amd64 0.44.0-3 [248 kB]
+#32 3.272 Get:14 http://deb.debian.org/debian trixie/main amd64 libxau6 amd64 1:1.0.11-1 [20.4 kB]
+#32 3.274 Get:15 http://deb.debian.org/debian trixie/main amd64 libxdmcp6 amd64 1:1.1.5-1 [27.8 kB]
+#32 3.274 Get:16 http://deb.debian.org/debian trixie/main amd64 libxcb1 amd64 1.17.0-2+b1 [144 kB]
+#32 3.275 Get:17 http://deb.debian.org/debian trixie/main amd64 libx11-data all 2:1.8.12-1 [343 kB]
+#32 3.282 Get:18 http://deb.debian.org/debian trixie/main amd64 libx11-6 amd64 2:1.8.12-1 [815 kB]
+#32 3.287 Get:19 http://deb.debian.org/debian trixie/main amd64 libxcb-render0 amd64 1.17.0-2+b1 [115 kB]
+#32 3.287 Get:20 http://deb.debian.org/debian trixie/main amd64 libxcb-shm0 amd64 1.17.0-2+b1 [105 kB]
+#32 3.288 Get:21 http://deb.debian.org/debian trixie/main amd64 libxext6 amd64 2:1.3.4-1+b3 [50.4 kB]
+#32 3.289 Get:22 http://deb.debian.org/debian trixie/main amd64 libxrender1 amd64 1:0.9.12-1 [27.9 kB]
+#32 3.289 Get:23 http://deb.debian.org/debian trixie/main amd64 libcairo2 amd64 1.18.4-1+b1 [538 kB]
+#32 3.291 Get:24 http://deb.debian.org/debian trixie/main amd64 libcom-err2 amd64 1.47.2-3+b12 [25.0 kB]
+#32 3.292 Get:25 http://deb.debian.org/debian-security trixie-security/main amd64 libkrb5support0 amd64 1.21.3-5+deb13u2 [34.0 kB]
+#32 3.293 Get:26 http://deb.debian.org/debian-security trixie-security/main amd64 libk5crypto3 amd64 1.21.3-5+deb13u2 [82.0 kB]
+#32 3.293 Get:27 http://deb.debian.org/debian trixie/main amd64 libkeyutils1 amd64 1.6.3-6 [9456 B]
+#32 3.299 Get:28 http://deb.debian.org/debian-security trixie-security/main amd64 libkrb5-3 amd64 1.21.3-5+deb13u2 [328 kB]
+#32 3.301 Get:29 http://deb.debian.org/debian-security trixie-security/main amd64 libgssapi-krb5-2 amd64 1.21.3-5+deb13u2 [139 kB]
+#32 3.303 Get:30 http://deb.debian.org/debian trixie/main amd64 libunistring5 amd64 1.3-2 [477 kB]
+#32 3.303 Get:31 http://deb.debian.org/debian trixie/main amd64 libidn2-0 amd64 2.3.8-2 [109 kB]
+#32 3.304 Get:32 http://deb.debian.org/debian trixie/main amd64 libsasl2-modules-db amd64 2.1.28+dfsg1-9 [19.8 kB]
+#32 3.308 Get:33 http://deb.debian.org/debian trixie/main amd64 libsasl2-2 amd64 2.1.28+dfsg1-9 [57.5 kB]
+#32 3.310 Get:34 http://deb.debian.org/debian trixie/main amd64 libldap2 amd64 2.6.10+dfsg-1 [194 kB]
+#32 3.310 Get:35 http://deb.debian.org/debian trixie/main amd64 libnghttp2-14 amd64 1.64.0-1.1+deb13u2 [75.4 kB]
+#32 3.310 Get:36 http://deb.debian.org/debian trixie/main amd64 libnghttp3-9 amd64 1.8.0-1 [67.7 kB]
+#32 3.311 Get:37 http://deb.debian.org/debian trixie/main amd64 libpsl5t64 amd64 0.21.2-1.1+b1 [57.2 kB]
+#32 3.316 Get:38 http://deb.debian.org/debian trixie/main amd64 libp11-kit0 amd64 0.25.5-3 [425 kB]
+#32 3.318 Get:39 http://deb.debian.org/debian trixie/main amd64 libtasn1-6 amd64 4.20.0-2+deb13u1 [50.1 kB]
+#32 3.319 Get:40 http://deb.debian.org/debian trixie/main amd64 libgnutls30t64 amd64 3.8.9-3+deb13u4 [1469 kB]
+#32 3.324 Get:41 http://deb.debian.org/debian trixie/main amd64 librtmp1 amd64 2.4+20151223.gitfa8646d.1-2+b5 [58.8 kB]
+#32 3.325 Get:42 http://deb.debian.org/debian trixie/main amd64 libssh2-1t64 amd64 1.11.1-1+deb13u2 [245 kB]
+#32 3.328 Get:43 http://deb.debian.org/debian trixie/main amd64 libcurl4t64 amd64 8.14.1-2+deb13u7 [392 kB]
+#32 3.328 Get:44 http://deb.debian.org/debian trixie/main amd64 libdatrie1 amd64 0.2.13-3+b1 [38.1 kB]
+#32 3.329 Get:45 http://deb.debian.org/debian trixie/main amd64 libdeflate0 amd64 1.23-2 [47.3 kB]
+#32 3.330 Get:46 http://deb.debian.org/debian trixie/main amd64 libfribidi0 amd64 1.0.16-1 [26.5 kB]
+#32 3.330 Get:47 http://deb.debian.org/debian trixie/main amd64 libgif7 amd64 5.2.2-1+deb13u1 [44.1 kB]
+#32 3.334 Get:48 http://deb.debian.org/debian trixie/main amd64 libglib2.0-0t64 amd64 2.84.4-3~deb13u5 [1521 kB]
+#32 3.340 Get:49 http://deb.debian.org/debian trixie/main amd64 libgomp1 amd64 14.2.0-19 [137 kB]
+#32 3.342 Get:50 http://deb.debian.org/debian trixie/main amd64 libgraphite2-3 amd64 1.3.14-2+deb13u1 [75.2 kB]
+#32 3.343 Get:51 http://deb.debian.org/debian trixie/main amd64 libharfbuzz0b amd64 10.2.0-1+deb13u1 [479 kB]
+#32 3.345 Get:52 http://deb.debian.org/debian trixie/main amd64 libicu76 amd64 76.1-4 [9722 kB]
+#32 3.381 Get:53 http://deb.debian.org/debian trixie/main amd64 libjbig0 amd64 2.1-6.1+b2 [32.1 kB]
+#32 3.384 Get:54 http://deb.debian.org/debian trixie/main amd64 libjpeg62-turbo amd64 1:2.1.5-4 [168 kB]
+#32 3.384 Get:55 http://deb.debian.org/debian trixie/main amd64 libopenjp2-7 amd64 2.5.3-2.1~deb13u2 [205 kB]
+#32 3.384 Get:56 http://deb.debian.org/debian trixie/main amd64 liblerc4 amd64 4.0.0+ds-5 [183 kB]
+#32 3.387 Get:57 http://deb.debian.org/debian trixie/main amd64 libsharpyuv0 amd64 1.5.0-0.1 [116 kB]
+#32 3.387 Get:58 http://deb.debian.org/debian trixie/main amd64 libwebp7 amd64 1.5.0-0.1 [318 kB]
+#32 3.389 Get:59 http://deb.debian.org/debian trixie/main amd64 libtiff6 amd64 4.7.0-3+deb13u3 [345 kB]
+#32 3.394 Get:60 http://deb.debian.org/debian trixie/main amd64 libwebpmux3 amd64 1.5.0-0.1 [126 kB]
+#32 3.395 Get:61 http://deb.debian.org/debian trixie/main amd64 libleptonica6 amd64 1.84.1-4 [1066 kB]
+#32 3.398 Get:62 http://deb.debian.org/debian trixie/main amd64 libthai-data all 0.1.29-2 [168 kB]
+#32 3.401 Get:63 http://deb.debian.org/debian trixie/main amd64 libthai0 amd64 0.1.29-2+b1 [49.4 kB]
+#32 3.404 Get:64 http://deb.debian.org/debian trixie/main amd64 libpango-1.0-0 amd64 1.56.3-1 [226 kB]
+#32 3.406 Get:65 http://deb.debian.org/debian trixie/main amd64 libpangoft2-1.0-0 amd64 1.56.3-1 [55.6 kB]
+#32 3.409 Get:66 http://deb.debian.org/debian trixie/main amd64 libpangocairo-1.0-0 amd64 1.56.3-1 [35.7 kB]
+#32 3.412 Get:67 http://deb.debian.org/debian trixie/main amd64 libtesseract5 amd64 5.5.0-1+b1 [1417 kB]
+#32 3.418 Get:68 http://deb.debian.org/debian trixie/main amd64 tesseract-ocr-eng all 1:4.1.0-2 [1594 kB]
+#32 3.427 Get:69 http://deb.debian.org/debian trixie/main amd64 tesseract-ocr-osd all 1:4.1.0-2 [2992 kB]
+#32 3.440 Get:70 http://deb.debian.org/debian trixie/main amd64 tesseract-ocr amd64 5.5.0-1+b1 [439 kB]
+#32 3.442 Get:71 http://deb.debian.org/debian trixie/main amd64 tesseract-ocr-rus all 1:4.1.0-2 [1274 kB]
+#32 3.674 debconf: unable to initialize frontend: Dialog
+#32 3.676 debconf: (TERM is not set, so the dialog frontend is not usable.)
+#32 3.676 debconf: falling back to frontend: Readline
+#32 3.676 debconf: unable to initialize frontend: Readline
+#32 3.676 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8, <STDIN> line 71.)
+#32 3.676 debconf: falling back to frontend: Teletype
+#32 3.682 debconf: unable to initialize frontend: Teletype
+#32 3.682 debconf: (This frontend requires a controlling tty.)
+#32 3.682 debconf: falling back to frontend: Noninteractive
+#32 5.743 Preconfiguring packages ...
+#32 5.798 Fetched 34.4 MB in 0s (126 MB/s)
+#32 5.814 Selecting previously unselected package libexpat1:amd64.
+#32 5.814 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 5657 files and directories currently installed.)
+#32 5.821 Preparing to unpack .../00-libexpat1_2.9.0-1~deb13u1_amd64.deb ...
+#32 5.823 Unpacking libexpat1:amd64 (2.9.0-1~deb13u1) ...
+#32 5.843 Selecting previously unselected package libbrotli1:amd64.
+#32 5.844 Preparing to unpack .../01-libbrotli1_1.1.0-2+deb13u1_amd64.deb ...
+#32 5.845 Unpacking libbrotli1:amd64 (1.1.0-2+deb13u1) ...
+#32 5.873 Selecting previously unselected package libpng16-16t64:amd64.
+#32 5.875 Preparing to unpack .../02-libpng16-16t64_1.6.48-1+deb13u6_amd64.deb ...
+#32 5.876 Unpacking libpng16-16t64:amd64 (1.6.48-1+deb13u6) ...
+#32 5.898 Selecting previously unselected package libfreetype6:amd64.
+#32 5.900 Preparing to unpack .../03-libfreetype6_2.13.3+dfsg-1+deb13u2_amd64.deb ...
+#32 5.901 Unpacking libfreetype6:amd64 (2.13.3+dfsg-1+deb13u2) ...
+#32 5.931 Selecting previously unselected package fonts-dejavu-mono.
+#32 5.932 Preparing to unpack .../04-fonts-dejavu-mono_2.37-8_all.deb ...
+#32 5.933 Unpacking fonts-dejavu-mono (2.37-8) ...
+#32 5.972 Selecting previously unselected package fonts-dejavu-core.
+#32 5.972 Preparing to unpack .../05-fonts-dejavu-core_2.37-8_all.deb ...
+#32 5.989 Unpacking fonts-dejavu-core (2.37-8) ...
+#32 6.045 Selecting previously unselected package fontconfig-config.
+#32 6.046 Preparing to unpack .../06-fontconfig-config_2.15.0-2.3_amd64.deb ...
+#32 6.047 Unpacking fontconfig-config (2.15.0-2.3) ...
+#32 6.075 Selecting previously unselected package libfontconfig1:amd64.
+#32 6.076 Preparing to unpack .../07-libfontconfig1_2.15.0-2.3_amd64.deb ...
+#32 6.078 Unpacking libfontconfig1:amd64 (2.15.0-2.3) ...
+#32 6.103 Selecting previously unselected package fontconfig.
+#32 6.104 Preparing to unpack .../08-fontconfig_2.15.0-2.3_amd64.deb ...
+#32 6.105 Unpacking fontconfig (2.15.0-2.3) ...
+#32 6.129 Selecting previously unselected package libxml2:amd64.
+#32 6.131 Preparing to unpack .../09-libxml2_2.12.7+dfsg+really2.9.14-2.1+deb13u3_amd64.deb ...
+#32 6.132 Unpacking libxml2:amd64 (2.12.7+dfsg+really2.9.14-2.1+deb13u3) ...
+#32 6.179 Selecting previously unselected package libarchive13t64:amd64.
+#32 6.180 Preparing to unpack .../10-libarchive13t64_3.7.4-4+deb13u1_amd64.deb ...
+#32 6.181 Unpacking libarchive13t64:amd64 (3.7.4-4+deb13u1) ...
+#32 6.216 Selecting previously unselected package libatomic1:amd64.
+#32 6.217 Preparing to unpack .../11-libatomic1_14.2.0-19_amd64.deb ...
+#32 6.218 Unpacking libatomic1:amd64 (14.2.0-19) ...
+#32 6.234 Selecting previously unselected package libpixman-1-0:amd64.
+#32 6.235 Preparing to unpack .../12-libpixman-1-0_0.44.0-3_amd64.deb ...
+#32 6.236 Unpacking libpixman-1-0:amd64 (0.44.0-3) ...
+#32 6.263 Selecting previously unselected package libxau6:amd64.
+#32 6.265 Preparing to unpack .../13-libxau6_1%3a1.0.11-1_amd64.deb ...
+#32 6.266 Unpacking libxau6:amd64 (1:1.0.11-1) ...
+#32 6.283 Selecting previously unselected package libxdmcp6:amd64.
+#32 6.285 Preparing to unpack .../14-libxdmcp6_1%3a1.1.5-1_amd64.deb ...
+#32 6.286 Unpacking libxdmcp6:amd64 (1:1.1.5-1) ...
+#32 6.303 Selecting previously unselected package libxcb1:amd64.
+#32 6.307 Preparing to unpack .../15-libxcb1_1.17.0-2+b1_amd64.deb ...
+#32 6.308 Unpacking libxcb1:amd64 (1.17.0-2+b1) ...
+#32 6.329 Selecting previously unselected package libx11-data.
+#32 6.331 Preparing to unpack .../16-libx11-data_2%3a1.8.12-1_all.deb ...
+#32 6.332 Unpacking libx11-data (2:1.8.12-1) ...
+#32 6.386 Selecting previously unselected package libx11-6:amd64.
+#32 6.388 Preparing to unpack .../17-libx11-6_2%3a1.8.12-1_amd64.deb ...
+#32 6.390 Unpacking libx11-6:amd64 (2:1.8.12-1) ...
+#32 6.446 Selecting previously unselected package libxcb-render0:amd64.
+#32 6.448 Preparing to unpack .../18-libxcb-render0_1.17.0-2+b1_amd64.deb ...
+#32 6.450 Unpacking libxcb-render0:amd64 (1.17.0-2+b1) ...
+#32 6.473 Selecting previously unselected package libxcb-shm0:amd64.
+#32 6.475 Preparing to unpack .../19-libxcb-shm0_1.17.0-2+b1_amd64.deb ...
+#32 6.476 Unpacking libxcb-shm0:amd64 (1.17.0-2+b1) ...
+#32 6.499 Selecting previously unselected package libxext6:amd64.
+#32 6.501 Preparing to unpack .../20-libxext6_2%3a1.3.4-1+b3_amd64.deb ...
+#32 6.502 Unpacking libxext6:amd64 (2:1.3.4-1+b3) ...
+#32 6.523 Selecting previously unselected package libxrender1:amd64.
+#32 6.525 Preparing to unpack .../21-libxrender1_1%3a0.9.12-1_amd64.deb ...
+#32 6.527 Unpacking libxrender1:amd64 (1:0.9.12-1) ...
+#32 6.550 Selecting previously unselected package libcairo2:amd64.
+#32 6.552 Preparing to unpack .../22-libcairo2_1.18.4-1+b1_amd64.deb ...
+#32 6.553 Unpacking libcairo2:amd64 (1.18.4-1+b1) ...
+#32 6.601 Selecting previously unselected package libcom-err2:amd64.
+#32 6.602 Preparing to unpack .../23-libcom-err2_1.47.2-3+b12_amd64.deb ...
+#32 6.604 Unpacking libcom-err2:amd64 (1.47.2-3+b12) ...
+#32 6.623 Selecting previously unselected package libkrb5support0:amd64.
+#32 6.625 Preparing to unpack .../24-libkrb5support0_1.21.3-5+deb13u2_amd64.deb ...
+#32 6.625 Unpacking libkrb5support0:amd64 (1.21.3-5+deb13u2) ...
+#32 6.647 Selecting previously unselected package libk5crypto3:amd64.
+#32 6.649 Preparing to unpack .../25-libk5crypto3_1.21.3-5+deb13u2_amd64.deb ...
+#32 6.651 Unpacking libk5crypto3:amd64 (1.21.3-5+deb13u2) ...
+#32 6.674 Selecting previously unselected package libkeyutils1:amd64.
+#32 6.675 Preparing to unpack .../26-libkeyutils1_1.6.3-6_amd64.deb ...
+#32 6.676 Unpacking libkeyutils1:amd64 (1.6.3-6) ...
+#32 6.695 Selecting previously unselected package libkrb5-3:amd64.
+#32 6.695 Preparing to unpack .../27-libkrb5-3_1.21.3-5+deb13u2_amd64.deb ...
+#32 6.697 Unpacking libkrb5-3:amd64 (1.21.3-5+deb13u2) ...
+#32 6.735 Selecting previously unselected package libgssapi-krb5-2:amd64.
+#32 6.736 Preparing to unpack .../28-libgssapi-krb5-2_1.21.3-5+deb13u2_amd64.deb ...
+#32 6.738 Unpacking libgssapi-krb5-2:amd64 (1.21.3-5+deb13u2) ...
+#32 6.765 Selecting previously unselected package libunistring5:amd64.
+#32 6.766 Preparing to unpack .../29-libunistring5_1.3-2_amd64.deb ...
+#32 6.768 Unpacking libunistring5:amd64 (1.3-2) ...
+#32 6.815 Selecting previously unselected package libidn2-0:amd64.
+#32 6.816 Preparing to unpack .../30-libidn2-0_2.3.8-2_amd64.deb ...
+#32 6.818 Unpacking libidn2-0:amd64 (2.3.8-2) ...
+#32 6.843 Selecting previously unselected package libsasl2-modules-db:amd64.
+#32 6.844 Preparing to unpack .../31-libsasl2-modules-db_2.1.28+dfsg1-9_amd64.deb ...
+#32 6.846 Unpacking libsasl2-modules-db:amd64 (2.1.28+dfsg1-9) ...
+#32 6.866 Selecting previously unselected package libsasl2-2:amd64.
+#32 6.868 Preparing to unpack .../32-libsasl2-2_2.1.28+dfsg1-9_amd64.deb ...
+#32 6.869 Unpacking libsasl2-2:amd64 (2.1.28+dfsg1-9) ...
+#32 6.893 Selecting previously unselected package libldap2:amd64.
+#32 6.895 Preparing to unpack .../33-libldap2_2.6.10+dfsg-1_amd64.deb ...
+#32 6.897 Unpacking libldap2:amd64 (2.6.10+dfsg-1) ...
+#32 6.928 Selecting previously unselected package libnghttp2-14:amd64.
+#32 6.928 Preparing to unpack .../34-libnghttp2-14_1.64.0-1.1+deb13u2_amd64.deb ...
+#32 6.929 Unpacking libnghttp2-14:amd64 (1.64.0-1.1+deb13u2) ...
+#32 6.952 Selecting previously unselected package libnghttp3-9:amd64.
+#32 6.953 Preparing to unpack .../35-libnghttp3-9_1.8.0-1_amd64.deb ...
+#32 6.954 Unpacking libnghttp3-9:amd64 (1.8.0-1) ...
+#32 6.981 Selecting previously unselected package libpsl5t64:amd64.
+#32 6.981 Preparing to unpack .../36-libpsl5t64_0.21.2-1.1+b1_amd64.deb ...
+#32 6.982 Unpacking libpsl5t64:amd64 (0.21.2-1.1+b1) ...
+#32 7.005 Selecting previously unselected package libp11-kit0:amd64.
+#32 7.007 Preparing to unpack .../37-libp11-kit0_0.25.5-3_amd64.deb ...
+#32 7.008 Unpacking libp11-kit0:amd64 (0.25.5-3) ...
+#32 7.048 Selecting previously unselected package libtasn1-6:amd64.
+#32 7.050 Preparing to unpack .../38-libtasn1-6_4.20.0-2+deb13u1_amd64.deb ...
+#32 7.051 Unpacking libtasn1-6:amd64 (4.20.0-2+deb13u1) ...
+#32 7.072 Selecting previously unselected package libgnutls30t64:amd64.
+#32 7.074 Preparing to unpack .../39-libgnutls30t64_3.8.9-3+deb13u4_amd64.deb ...
+#32 7.075 Unpacking libgnutls30t64:amd64 (3.8.9-3+deb13u4) ...
+#32 7.145 Selecting previously unselected package librtmp1:amd64.
+#32 7.147 Preparing to unpack .../40-librtmp1_2.4+20151223.gitfa8646d.1-2+b5_amd64.deb ...
+#32 7.148 Unpacking librtmp1:amd64 (2.4+20151223.gitfa8646d.1-2+b5) ...
+#32 7.175 Selecting previously unselected package libssh2-1t64:amd64.
+#32 7.175 Preparing to unpack .../41-libssh2-1t64_1.11.1-1+deb13u2_amd64.deb ...
+#32 7.175 Unpacking libssh2-1t64:amd64 (1.11.1-1+deb13u2) ...
+#32 7.205 Selecting previously unselected package libcurl4t64:amd64.
+#32 7.207 Preparing to unpack .../42-libcurl4t64_8.14.1-2+deb13u7_amd64.deb ...
+#32 7.208 Unpacking libcurl4t64:amd64 (8.14.1-2+deb13u7) ...
+#32 7.245 Selecting previously unselected package libdatrie1:amd64.
+#32 7.247 Preparing to unpack .../43-libdatrie1_0.2.13-3+b1_amd64.deb ...
+#32 7.248 Unpacking libdatrie1:amd64 (0.2.13-3+b1) ...
+#32 7.267 Selecting previously unselected package libdeflate0:amd64.
+#32 7.269 Preparing to unpack .../44-libdeflate0_1.23-2_amd64.deb ...
+#32 7.270 Unpacking libdeflate0:amd64 (1.23-2) ...
+#32 7.291 Selecting previously unselected package libfribidi0:amd64.
+#32 7.293 Preparing to unpack .../45-libfribidi0_1.0.16-1_amd64.deb ...
+#32 7.294 Unpacking libfribidi0:amd64 (1.0.16-1) ...
+#32 7.318 Selecting previously unselected package libgif7:amd64.
+#32 7.319 Preparing to unpack .../46-libgif7_5.2.2-1+deb13u1_amd64.deb ...
+#32 7.321 Unpacking libgif7:amd64 (5.2.2-1+deb13u1) ...
+#32 7.348 Selecting previously unselected package libglib2.0-0t64:amd64.
+#32 7.350 Preparing to unpack .../47-libglib2.0-0t64_2.84.4-3~deb13u5_amd64.deb ...
+#32 7.361 Unpacking libglib2.0-0t64:amd64 (2.84.4-3~deb13u5) ...
+#32 7.448 Selecting previously unselected package libgomp1:amd64.
+#32 7.450 Preparing to unpack .../48-libgomp1_14.2.0-19_amd64.deb ...
+#32 7.450 Unpacking libgomp1:amd64 (14.2.0-19) ...
+#32 7.476 Selecting previously unselected package libgraphite2-3:amd64.
+#32 7.478 Preparing to unpack .../49-libgraphite2-3_1.3.14-2+deb13u1_amd64.deb ...
+#32 7.479 Unpacking libgraphite2-3:amd64 (1.3.14-2+deb13u1) ...
+#32 7.500 Selecting previously unselected package libharfbuzz0b:amd64.
+#32 7.502 Preparing to unpack .../50-libharfbuzz0b_10.2.0-1+deb13u1_amd64.deb ...
+#32 7.504 Unpacking libharfbuzz0b:amd64 (10.2.0-1+deb13u1) ...
+#32 7.545 Selecting previously unselected package libicu76:amd64.
+#32 7.547 Preparing to unpack .../51-libicu76_76.1-4_amd64.deb ...
+#32 7.549 Unpacking libicu76:amd64 (76.1-4) ...
+#32 7.990 Selecting previously unselected package libjbig0:amd64.
+#32 7.991 Preparing to unpack .../52-libjbig0_2.1-6.1+b2_amd64.deb ...
+#32 7.992 Unpacking libjbig0:amd64 (2.1-6.1+b2) ...
+#32 8.013 Selecting previously unselected package libjpeg62-turbo:amd64.
+#32 8.015 Preparing to unpack .../53-libjpeg62-turbo_1%3a2.1.5-4_amd64.deb ...
+#32 8.016 Unpacking libjpeg62-turbo:amd64 (1:2.1.5-4) ...
+#32 8.046 Selecting previously unselected package libopenjp2-7:amd64.
+#32 8.047 Preparing to unpack .../54-libopenjp2-7_2.5.3-2.1~deb13u2_amd64.deb ...
+#32 8.049 Unpacking libopenjp2-7:amd64 (2.5.3-2.1~deb13u2) ...
+#32 8.079 Selecting previously unselected package liblerc4:amd64.
+#32 8.081 Preparing to unpack .../55-liblerc4_4.0.0+ds-5_amd64.deb ...
+#32 8.082 Unpacking liblerc4:amd64 (4.0.0+ds-5) ...
+#32 8.111 Selecting previously unselected package libsharpyuv0:amd64.
+#32 8.113 Preparing to unpack .../56-libsharpyuv0_1.5.0-0.1_amd64.deb ...
+#32 8.114 Unpacking libsharpyuv0:amd64 (1.5.0-0.1) ...
+#32 8.134 Selecting previously unselected package libwebp7:amd64.
+#32 8.135 Preparing to unpack .../57-libwebp7_1.5.0-0.1_amd64.deb ...
+#32 8.136 Unpacking libwebp7:amd64 (1.5.0-0.1) ...
+#32 8.162 Selecting previously unselected package libtiff6:amd64.
+#32 8.163 Preparing to unpack .../58-libtiff6_4.7.0-3+deb13u3_amd64.deb ...
+#32 8.164 Unpacking libtiff6:amd64 (4.7.0-3+deb13u3) ...
+#32 8.195 Selecting previously unselected package libwebpmux3:amd64.
+#32 8.196 Preparing to unpack .../59-libwebpmux3_1.5.0-0.1_amd64.deb ...
+#32 8.197 Unpacking libwebpmux3:amd64 (1.5.0-0.1) ...
+#32 8.226 Selecting previously unselected package libleptonica6:amd64.
+#32 8.229 Preparing to unpack .../60-libleptonica6_1.84.1-4_amd64.deb ...
+#32 8.231 Unpacking libleptonica6:amd64 (1.84.1-4) ...
+#32 8.302 Selecting previously unselected package libthai-data.
+#32 8.304 Preparing to unpack .../61-libthai-data_0.1.29-2_all.deb ...
+#32 8.305 Unpacking libthai-data (0.1.29-2) ...
+#32 8.337 Selecting previously unselected package libthai0:amd64.
+#32 8.340 Preparing to unpack .../62-libthai0_0.1.29-2+b1_amd64.deb ...
+#32 8.342 Unpacking libthai0:amd64 (0.1.29-2+b1) ...
+#32 8.366 Selecting previously unselected package libpango-1.0-0:amd64.
+#32 8.367 Preparing to unpack .../63-libpango-1.0-0_1.56.3-1_amd64.deb ...
+#32 8.368 Unpacking libpango-1.0-0:amd64 (1.56.3-1) ...
+#32 8.401 Selecting previously unselected package libpangoft2-1.0-0:amd64.
+#32 8.402 Preparing to unpack .../64-libpangoft2-1.0-0_1.56.3-1_amd64.deb ...
+#32 8.403 Unpacking libpangoft2-1.0-0:amd64 (1.56.3-1) ...
+#32 8.425 Selecting previously unselected package libpangocairo-1.0-0:amd64.
+#32 8.427 Preparing to unpack .../65-libpangocairo-1.0-0_1.56.3-1_amd64.deb ...
+#32 8.430 Unpacking libpangocairo-1.0-0:amd64 (1.56.3-1) ...
+#32 8.451 Selecting previously unselected package libtesseract5:amd64.
+#32 8.453 Preparing to unpack .../66-libtesseract5_5.5.0-1+b1_amd64.deb ...
+#32 8.456 Unpacking libtesseract5:amd64 (5.5.0-1+b1) ...
+#32 8.540 Selecting previously unselected package tesseract-ocr-eng.
+#32 8.542 Preparing to unpack .../67-tesseract-ocr-eng_1%3a4.1.0-2_all.deb ...
+#32 8.543 Unpacking tesseract-ocr-eng (1:4.1.0-2) ...
+#32 8.627 Selecting previously unselected package tesseract-ocr-osd.
+#32 8.629 Preparing to unpack .../68-tesseract-ocr-osd_1%3a4.1.0-2_all.deb ...
+#32 8.630 Unpacking tesseract-ocr-osd (1:4.1.0-2) ...
+#32 9.107 Selecting previously unselected package tesseract-ocr.
+#32 ...
+
+#35 [ai-service 4/5] RUN pip install --no-cache-dir -r requirements.txt
+#35 2.061 Collecting fastapi==0.115.6 (from -r requirements.txt (line 1))
+#35 2.117   Downloading fastapi-0.115.6-py3-none-any.whl.metadata (27 kB)
+#35 2.180 Collecting httpx==0.28.1 (from -r requirements.txt (line 2))
+#35 2.197   Downloading httpx-0.28.1-py3-none-any.whl.metadata (7.1 kB)
+#35 2.470 Collecting pydantic==2.10.4 (from -r requirements.txt (line 3))
+#35 2.486   Downloading pydantic-2.10.4-py3-none-any.whl.metadata (29 kB)
+#35 2.567 Collecting uvicorn==0.34.0 (from uvicorn[standard]==0.34.0->-r requirements.txt (line 4))
+#35 2.584   Downloading uvicorn-0.34.0-py3-none-any.whl.metadata (6.5 kB)
+#35 2.694 Collecting starlette<0.42.0,>=0.40.0 (from fastapi==0.115.6->-r requirements.txt (line 1))
+#35 2.711   Downloading starlette-0.41.3-py3-none-any.whl.metadata (6.0 kB)
+#35 2.774 Collecting typing-extensions>=4.8.0 (from fastapi==0.115.6->-r requirements.txt (line 1))
+#35 2.790   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+#35 2.856 Collecting anyio (from httpx==0.28.1->-r requirements.txt (line 2))
+#35 2.872   Downloading anyio-4.16.0-py3-none-any.whl.metadata (4.7 kB)
+#35 2.919 Collecting certifi (from httpx==0.28.1->-r requirements.txt (line 2))
+#35 2.935   Downloading certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+#35 3.010 Collecting httpcore==1.* (from httpx==0.28.1->-r requirements.txt (line 2))
+#35 3.026   Downloading httpcore-1.0.9-py3-none-any.whl.metadata (21 kB)
+#35 3.066 Collecting idna (from httpx==0.28.1->-r requirements.txt (line 2))
+#35 3.083   Downloading idna-3.20-py3-none-any.whl.metadata (7.2 kB)
+#35 3.121 Collecting annotated-types>=0.6.0 (from pydantic==2.10.4->-r requirements.txt (line 3))
+#35 3.137   Downloading annotated_types-0.8.0-py3-none-any.whl.metadata (15 kB)
+#35 4.626 Collecting pydantic-core==2.27.2 (from pydantic==2.10.4->-r requirements.txt (line 3))
+#35 4.644   Downloading pydantic_core-2.27.2-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (6.6 kB)
+#35 4.775 Collecting click>=7.0 (from uvicorn==0.34.0->uvicorn[standard]==0.34.0->-r requirements.txt (line 4))
+#35 4.792   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+#35 4.823 Collecting h11>=0.8 (from uvicorn==0.34.0->uvicorn[standard]==0.34.0->-r requirements.txt (line 4))
+#35 4.838   Downloading h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+#35 4.909 Collecting httptools>=0.6.3 (from uvicorn[standard]==0.34.0->-r requirements.txt (line 4))
+#35 4.925   Downloading httptools-0.9.0-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (3.5 kB)
+#35 4.971 Collecting python-dotenv>=0.13 (from uvicorn[standard]==0.34.0->-r requirements.txt (line 4))
+#35 4.988   Downloading python_dotenv-1.2.4-py3-none-any.whl.metadata (29 kB)
+#35 5.079 Collecting pyyaml>=5.1 (from uvicorn[standard]==0.34.0->-r requirements.txt (line 4))
+#35 5.095   Downloading pyyaml-6.0.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.3 kB)
+#35 5.188 Collecting uvloop!=0.15.0,!=0.15.1,>=0.14.0 (from uvicorn[standard]==0.34.0->-r requirements.txt (line 4))
+#35 5.204   Downloading uvloop-0.23.0-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (5.1 kB)
+#35 5.363 Collecting watchfiles>=0.13 (from uvicorn[standard]==0.34.0->-r requirements.txt (line 4))
+#35 5.380   Downloading watchfiles-1.3.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.9 kB)
+#35 5.641 Collecting websockets>=10.4 (from uvicorn[standard]==0.34.0->-r requirements.txt (line 4))
+#35 5.657   Downloading websockets-17.4-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (6.3 kB)
+#35 5.895 Downloading fastapi-0.115.6-py3-none-any.whl (94 kB)
+#35 5.911    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 94.8/94.8 kB 6.4 MB/s eta 0:00:00
+#35 5.928 Downloading httpx-0.28.1-py3-none-any.whl (73 kB)
+#35 5.931    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 73.5/73.5 kB 58.8 MB/s eta 0:00:00
+#35 5.948 Downloading pydantic-2.10.4-py3-none-any.whl (431 kB)
+#35 5.969    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 431.8/431.8 kB 22.1 MB/s eta 0:00:00
+#35 5.985 Downloading uvicorn-0.34.0-py3-none-any.whl (62 kB)
+#35 5.988    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 62.3/62.3 kB 213.3 MB/s eta 0:00:00
+#35 6.005 Downloading httpcore-1.0.9-py3-none-any.whl (78 kB)
+#35 6.007    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 78.8/78.8 kB 201.4 MB/s eta 0:00:00
+#35 6.024 Downloading pydantic_core-2.27.2-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (2.0 MB)
+#35 6.055    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.0/2.0 MB 68.7 MB/s eta 0:00:00
+#35 6.071 Downloading annotated_types-0.8.0-py3-none-any.whl (13 kB)
+#35 6.087 Downloading click-8.5.1-py3-none-any.whl (126 kB)
+#35 6.091    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 126.2/126.2 kB 213.6 MB/s eta 0:00:00
+#35 6.108 Downloading h11-0.16.0-py3-none-any.whl (37 kB)
+#35 6.124 Downloading httptools-0.9.0-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (499 kB)
+#35 6.128    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 499.1/499.1 kB 227.1 MB/s eta 0:00:00
+#35 6.144 Downloading python_dotenv-1.2.4-py3-none-any.whl (23 kB)
+#35 6.160 Downloading pyyaml-6.0.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (828 kB)
+#35 6.167    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 828.0/828.0 kB 213.3 MB/s eta 0:00:00
+#35 6.184 Downloading starlette-0.41.3-py3-none-any.whl (73 kB)
+#35 6.187    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 73.2/73.2 kB 194.3 MB/s eta 0:00:00
+#35 6.203 Downloading anyio-4.16.0-py3-none-any.whl (134 kB)
+#35 6.206    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 134.5/134.5 kB 221.3 MB/s eta 0:00:00
+#35 6.223 Downloading idna-3.20-py3-none-any.whl (69 kB)
+#35 6.225    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 69.6/69.6 kB 166.3 MB/s eta 0:00:00
+#35 6.241 Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+#35 6.244    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 45.6/45.6 kB 79.7 MB/s eta 0:00:00
+#35 6.260 Downloading uvloop-0.23.0-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (4.0 MB)
+#35 6.283    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.0/4.0 MB 198.8 MB/s eta 0:00:00
+#35 6.299 Downloading watchfiles-1.3.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (458 kB)
+#35 6.303    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 458.4/458.4 kB 225.0 MB/s eta 0:00:00
+#35 6.319 Downloading websockets-17.4-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (226 kB)
+#35 6.322    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 226.0/226.0 kB 204.7 MB/s eta 0:00:00
+#35 6.339 Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+#35 6.342    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 127.9/127.9 kB 157.0 MB/s eta 0:00:00
+#35 6.532 Installing collected packages: websockets, uvloop, typing-extensions, pyyaml, python-dotenv, idna, httptools, h11, click, certifi, annotated-types, uvicorn, pydantic-core, httpcore, anyio, watchfiles, starlette, pydantic, httpx, fastapi
+#35 8.060 Successfully installed annotated-types-0.8.0 anyio-4.16.0 certifi-2026.11.20 click-8.5.1 fastapi-0.115.6 h11-0.16.0 httpcore-1.0.9 httptools-0.9.0 httpx-0.28.1 idna-3.20 pydantic-2.10.4 pydantic-core-2.27.2 python-dotenv-1.2.4 pyyaml-6.0.4 starlette-0.41.3 typing-extensions-4.16.0 uvicorn-0.34.0 uvloop-0.23.0 watchfiles-1.3.0 websockets-17.4
+#35 8.061 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+#35 8.212 
+#35 8.212 [notice] A new release of pip is available: 24.0 -> 26.3
+#35 8.212 [notice] To update, run: pip install --upgrade pip
+#35 DONE 9.1s
+
+#36 [ai-service 5/5] COPY . /app/ml
+#36 DONE 0.0s
+
+#32 [backend 3/6] RUN apt-get update && apt-get install -y --no-install-recommends tesseract-ocr tesseract-ocr-rus tesseract-ocr-eng && rm -rf /var/lib/apt/lists/*
+#32 9.108 Preparing to unpack .../69-tesseract-ocr_5.5.0-1+b1_amd64.deb ...
+#32 9.153 Unpacking tesseract-ocr (5.5.0-1+b1) ...
+#32 9.205 Selecting previously unselected package tesseract-ocr-rus.
+#32 9.207 Preparing to unpack .../70-tesseract-ocr-rus_1%3a4.1.0-2_all.deb ...
+#32 ...
+
+#37 [ai-service] exporting to image
+#37 exporting layers
+#37 ...
+
+#38 [telegram-bot 5/9] RUN apt-get update && apt-get install -y --no-install-recommends tesseract-ocr tesseract-ocr-rus tesseract-ocr-eng && rm -rf /var/lib/apt/lists/*
+#38 0.331 Hit:1 http://deb.debian.org/debian trixie InRelease
+#38 0.331 Get:2 http://deb.debian.org/debian trixie-updates InRelease [47.3 kB]
+#38 0.345 Get:3 http://deb.debian.org/debian-security trixie-security InRelease [43.4 kB]
+#38 0.362 Get:4 http://deb.debian.org/debian trixie/main amd64 Packages [9679 kB]
+#38 0.450 Get:5 http://deb.debian.org/debian trixie-updates/main amd64 Packages [1108 B]
+#38 0.450 Get:6 http://deb.debian.org/debian-security trixie-security/main amd64 Packages [313 kB]
+#38 1.236 Fetched 10.1 MB in 1s (10.7 MB/s)
+#38 1.236 Reading package lists...
+#38 1.979 Reading package lists...
+#38 2.756 Building dependency tree...
+#38 2.944 Reading state information...
+#38 3.121 The following additional packages will be installed:
+#38 3.121   fontconfig fontconfig-config fonts-dejavu-core fonts-dejavu-mono
+#38 3.121   libarchive13t64 libatomic1 libbrotli1 libcairo2 libcom-err2 libcurl4t64
+#38 3.121   libdatrie1 libdeflate0 libexpat1 libfontconfig1 libfreetype6 libfribidi0
+#38 3.121   libgif7 libglib2.0-0t64 libgnutls30t64 libgomp1 libgraphite2-3
+#38 3.121   libgssapi-krb5-2 libharfbuzz0b libicu76 libidn2-0 libjbig0 libjpeg62-turbo
+#38 3.121   libk5crypto3 libkeyutils1 libkrb5-3 libkrb5support0 libldap2 libleptonica6
+#38 3.121   liblerc4 libnghttp2-14 libnghttp3-9 libopenjp2-7 libp11-kit0 libpango-1.0-0
+#38 3.121   libpangocairo-1.0-0 libpangoft2-1.0-0 libpixman-1-0 libpng16-16t64
+#38 3.122   libpsl5t64 librtmp1 libsasl2-2 libsasl2-modules-db libsharpyuv0 libssh2-1t64
+#38 3.122   libtasn1-6 libtesseract5 libthai-data libthai0 libtiff6 libunistring5
+#38 3.122   libwebp7 libwebpmux3 libx11-6 libx11-data libxau6 libxcb-render0 libxcb-shm0
+#38 3.122   libxcb1 libxdmcp6 libxext6 libxml2 libxrender1 tesseract-ocr-osd
+#38 3.123 Suggested packages:
+#38 3.123   lrzip low-memory-monitor gnutls-bin krb5-doc krb5-user
+#38 3.123 Recommended packages:
+#38 3.123   libglib2.0-data shared-mime-info xdg-user-dirs krb5-locales libldap-common
+#38 3.123   publicsuffix libsasl2-modules
+#38 3.493 The following NEW packages will be installed:
+#38 3.493   fontconfig fontconfig-config fonts-dejavu-core fonts-dejavu-mono
+#38 3.493   libarchive13t64 libatomic1 libbrotli1 libcairo2 libcom-err2 libcurl4t64
+#38 3.493   libdatrie1 libdeflate0 libexpat1 libfontconfig1 libfreetype6 libfribidi0
+#38 3.493   libgif7 libglib2.0-0t64 libgnutls30t64 libgomp1 libgraphite2-3
+#38 3.493   libgssapi-krb5-2 libharfbuzz0b libicu76 libidn2-0 libjbig0 libjpeg62-turbo
+#38 3.494   libk5crypto3 libkeyutils1 libkrb5-3 libkrb5support0 libldap2 libleptonica6
+#38 3.494   liblerc4 libnghttp2-14 libnghttp3-9 libopenjp2-7 libp11-kit0 libpango-1.0-0
+#38 3.494   libpangocairo-1.0-0 libpangoft2-1.0-0 libpixman-1-0 libpng16-16t64
+#38 3.494   libpsl5t64 librtmp1 libsasl2-2 libsasl2-modules-db libsharpyuv0 libssh2-1t64
+#38 3.494   libtasn1-6 libtesseract5 libthai-data libthai0 libtiff6 libunistring5
+#38 3.494   libwebp7 libwebpmux3 libx11-6 libx11-data libxau6 libxcb-render0 libxcb-shm0
+#38 3.496   libxcb1 libxdmcp6 libxext6 libxml2 libxrender1 tesseract-ocr
+#38 3.496   tesseract-ocr-eng tesseract-ocr-osd tesseract-ocr-rus
+#38 3.556 0 upgraded, 71 newly installed, 0 to remove and 3 not upgraded.
+#38 3.556 Need to get 34.4 MB of archives.
+#38 3.556 After this operation, 109 MB of additional disk space will be used.
+#38 3.556 Get:1 http://deb.debian.org/debian trixie/main amd64 libexpat1 amd64 2.9.0-1~deb13u1 [126 kB]
+#38 3.582 Get:2 http://deb.debian.org/debian trixie/main amd64 libbrotli1 amd64 1.1.0-2+deb13u1 [304 kB]
+#38 3.592 Get:3 http://deb.debian.org/debian trixie/main amd64 libpng16-16t64 amd64 1.6.48-1+deb13u6 [283 kB]
+#38 3.599 Get:4 http://deb.debian.org/debian trixie/main amd64 libfreetype6 amd64 2.13.3+dfsg-1+deb13u2 [452 kB]
+#38 3.612 Get:5 http://deb.debian.org/debian trixie/main amd64 fonts-dejavu-mono all 2.37-8 [489 kB]
+#38 3.616 Get:6 http://deb.debian.org/debian trixie/main amd64 fonts-dejavu-core all 2.37-8 [840 kB]
+#38 3.621 Get:7 http://deb.debian.org/debian trixie/main amd64 fontconfig-config amd64 2.15.0-2.3 [318 kB]
+#38 3.623 Get:8 http://deb.debian.org/debian trixie/main amd64 libfontconfig1 amd64 2.15.0-2.3 [392 kB]
+#38 3.625 Get:9 http://deb.debian.org/debian trixie/main amd64 fontconfig amd64 2.15.0-2.3 [463 kB]
+#38 3.629 Get:10 http://deb.debian.org/debian trixie/main amd64 libxml2 amd64 2.12.7+dfsg+really2.9.14-2.1+deb13u3 [700 kB]
+#38 3.632 Get:11 http://deb.debian.org/debian trixie/main amd64 libarchive13t64 amd64 3.7.4-4+deb13u1 [350 kB]
+#38 3.634 Get:12 http://deb.debian.org/debian trixie/main amd64 libatomic1 amd64 14.2.0-19 [9308 B]
+#38 3.635 Get:13 http://deb.debian.org/debian trixie/main amd64 libpixman-1-0 amd64 0.44.0-3 [248 kB]
+#38 3.636 Get:14 http://deb.debian.org/debian trixie/main amd64 libxau6 amd64 1:1.0.11-1 [20.4 kB]
+#38 3.639 Get:15 http://deb.debian.org/debian trixie/main amd64 libxdmcp6 amd64 1:1.1.5-1 [27.8 kB]
+#38 3.639 Get:16 http://deb.debian.org/debian trixie/main amd64 libxcb1 amd64 1.17.0-2+b1 [144 kB]
+#38 3.640 Get:17 http://deb.debian.org/debian trixie/main amd64 libx11-data all 2:1.8.12-1 [343 kB]
+#38 3.642 Get:18 http://deb.debian.org/debian trixie/main amd64 libx11-6 amd64 2:1.8.12-1 [815 kB]
+#38 3.647 Get:19 http://deb.debian.org/debian trixie/main amd64 libxcb-render0 amd64 1.17.0-2+b1 [115 kB]
+#38 3.647 Get:20 http://deb.debian.org/debian trixie/main amd64 libxcb-shm0 amd64 1.17.0-2+b1 [105 kB]
+#38 3.649 Get:21 http://deb.debian.org/debian trixie/main amd64 libxext6 amd64 2:1.3.4-1+b3 [50.4 kB]
+#38 3.650 Get:22 http://deb.debian.org/debian trixie/main amd64 libxrender1 amd64 1:0.9.12-1 [27.9 kB]
+#38 3.655 Get:23 http://deb.debian.org/debian trixie/main amd64 libcairo2 amd64 1.18.4-1+b1 [538 kB]
+#38 3.658 Get:24 http://deb.debian.org/debian trixie/main amd64 libcom-err2 amd64 1.47.2-3+b12 [25.0 kB]
+#38 3.659 Get:25 http://deb.debian.org/debian-security trixie-security/main amd64 libkrb5support0 amd64 1.21.3-5+deb13u2 [34.0 kB]
+#38 3.659 Get:26 http://deb.debian.org/debian-security trixie-security/main amd64 libk5crypto3 amd64 1.21.3-5+deb13u2 [82.0 kB]
+#38 3.660 Get:27 http://deb.debian.org/debian trixie/main amd64 libkeyutils1 amd64 1.6.3-6 [9456 B]
+#38 3.661 Get:28 http://deb.debian.org/debian-security trixie-security/main amd64 libkrb5-3 amd64 1.21.3-5+deb13u2 [328 kB]
+#38 3.669 Get:29 http://deb.debian.org/debian-security trixie-security/main amd64 libgssapi-krb5-2 amd64 1.21.3-5+deb13u2 [139 kB]
+#38 3.669 Get:30 http://deb.debian.org/debian trixie/main amd64 libunistring5 amd64 1.3-2 [477 kB]
+#38 3.669 Get:31 http://deb.debian.org/debian trixie/main amd64 libidn2-0 amd64 2.3.8-2 [109 kB]
+#38 3.669 Get:32 http://deb.debian.org/debian trixie/main amd64 libsasl2-modules-db amd64 2.1.28+dfsg1-9 [19.8 kB]
+#38 3.674 Get:33 http://deb.debian.org/debian trixie/main amd64 libsasl2-2 amd64 2.1.28+dfsg1-9 [57.5 kB]
+#38 3.674 Get:34 http://deb.debian.org/debian trixie/main amd64 libldap2 amd64 2.6.10+dfsg-1 [194 kB]
+#38 3.675 Get:35 http://deb.debian.org/debian trixie/main amd64 libnghttp2-14 amd64 1.64.0-1.1+deb13u2 [75.4 kB]
+#38 3.677 Get:36 http://deb.debian.org/debian trixie/main amd64 libnghttp3-9 amd64 1.8.0-1 [67.7 kB]
+#38 3.678 Get:37 http://deb.debian.org/debian trixie/main amd64 libpsl5t64 amd64 0.21.2-1.1+b1 [57.2 kB]
+#38 3.678 Get:38 http://deb.debian.org/debian trixie/main amd64 libp11-kit0 amd64 0.25.5-3 [425 kB]
+#38 3.682 Get:39 http://deb.debian.org/debian trixie/main amd64 libtasn1-6 amd64 4.20.0-2+deb13u1 [50.1 kB]
+#38 3.683 Get:40 http://deb.debian.org/debian trixie/main amd64 libgnutls30t64 amd64 3.8.9-3+deb13u4 [1469 kB]
+#38 3.691 Get:41 http://deb.debian.org/debian trixie/main amd64 librtmp1 amd64 2.4+20151223.gitfa8646d.1-2+b5 [58.8 kB]
+#38 3.692 Get:42 http://deb.debian.org/debian trixie/main amd64 libssh2-1t64 amd64 1.11.1-1+deb13u2 [245 kB]
+#38 3.694 Get:43 http://deb.debian.org/debian trixie/main amd64 libcurl4t64 amd64 8.14.1-2+deb13u7 [392 kB]
+#38 3.695 Get:44 http://deb.debian.org/debian trixie/main amd64 libdatrie1 amd64 0.2.13-3+b1 [38.1 kB]
+#38 3.696 Get:45 http://deb.debian.org/debian trixie/main amd64 libdeflate0 amd64 1.23-2 [47.3 kB]
+#38 3.697 Get:46 http://deb.debian.org/debian trixie/main amd64 libfribidi0 amd64 1.0.16-1 [26.5 kB]
+#38 3.698 Get:47 http://deb.debian.org/debian trixie/main amd64 libgif7 amd64 5.2.2-1+deb13u1 [44.1 kB]
+#38 3.700 Get:48 http://deb.debian.org/debian trixie/main amd64 libglib2.0-0t64 amd64 2.84.4-3~deb13u5 [1521 kB]
+#38 3.704 Get:49 http://deb.debian.org/debian trixie/main amd64 libgomp1 amd64 14.2.0-19 [137 kB]
+#38 3.706 Get:50 http://deb.debian.org/debian trixie/main amd64 libgraphite2-3 amd64 1.3.14-2+deb13u1 [75.2 kB]
+#38 3.707 Get:51 http://deb.debian.org/debian trixie/main amd64 libharfbuzz0b amd64 10.2.0-1+deb13u1 [479 kB]
+#38 3.711 Get:52 http://deb.debian.org/debian trixie/main amd64 libicu76 amd64 76.1-4 [9722 kB]
+#38 3.744 Get:53 http://deb.debian.org/debian trixie/main amd64 libjbig0 amd64 2.1-6.1+b2 [32.1 kB]
+#38 3.745 Get:54 http://deb.debian.org/debian trixie/main amd64 libjpeg62-turbo amd64 1:2.1.5-4 [168 kB]
+#38 3.748 Get:55 http://deb.debian.org/debian trixie/main amd64 libopenjp2-7 amd64 2.5.3-2.1~deb13u2 [205 kB]
+#38 3.748 Get:56 http://deb.debian.org/debian trixie/main amd64 liblerc4 amd64 4.0.0+ds-5 [183 kB]
+#38 3.748 Get:57 http://deb.debian.org/debian trixie/main amd64 libsharpyuv0 amd64 1.5.0-0.1 [116 kB]
+#38 3.749 Get:58 http://deb.debian.org/debian trixie/main amd64 libwebp7 amd64 1.5.0-0.1 [318 kB]
+#38 3.752 Get:59 http://deb.debian.org/debian trixie/main amd64 libtiff6 amd64 4.7.0-3+deb13u3 [345 kB]
+#38 3.753 Get:60 http://deb.debian.org/debian trixie/main amd64 libwebpmux3 amd64 1.5.0-0.1 [126 kB]
+#38 3.755 Get:61 http://deb.debian.org/debian trixie/main amd64 libleptonica6 amd64 1.84.1-4 [1066 kB]
+#38 3.760 Get:62 http://deb.debian.org/debian trixie/main amd64 libthai-data all 0.1.29-2 [168 kB]
+#38 3.760 Get:63 http://deb.debian.org/debian trixie/main amd64 libthai0 amd64 0.1.29-2+b1 [49.4 kB]
+#38 3.764 Get:64 http://deb.debian.org/debian trixie/main amd64 libpango-1.0-0 amd64 1.56.3-1 [226 kB]
+#38 3.768 Get:65 http://deb.debian.org/debian trixie/main amd64 libpangoft2-1.0-0 amd64 1.56.3-1 [55.6 kB]
+#38 3.768 Get:66 http://deb.debian.org/debian trixie/main amd64 libpangocairo-1.0-0 amd64 1.56.3-1 [35.7 kB]
+#38 3.768 Get:67 http://deb.debian.org/debian trixie/main amd64 libtesseract5 amd64 5.5.0-1+b1 [1417 kB]
+#38 3.777 Get:68 http://deb.debian.org/debian trixie/main amd64 tesseract-ocr-eng all 1:4.1.0-2 [1594 kB]
+#38 3.783 Get:69 http://deb.debian.org/debian trixie/main amd64 tesseract-ocr-osd all 1:4.1.0-2 [2992 kB]
+#38 3.794 Get:70 http://deb.debian.org/debian trixie/main amd64 tesseract-ocr amd64 5.5.0-1+b1 [439 kB]
+#38 3.796 Get:71 http://deb.debian.org/debian trixie/main amd64 tesseract-ocr-rus all 1:4.1.0-2 [1274 kB]
+#38 3.981 debconf: unable to initialize frontend: Dialog
+#38 3.983 debconf: (TERM is not set, so the dialog frontend is not usable.)
+#38 3.983 debconf: falling back to frontend: Readline
+#38 3.983 debconf: unable to initialize frontend: Readline
+#38 3.983 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8, <STDIN> line 71.)
+#38 3.983 debconf: falling back to frontend: Teletype
+#38 3.990 debconf: unable to initialize frontend: Teletype
+#38 3.990 debconf: (This frontend requires a controlling tty.)
+#38 3.990 debconf: falling back to frontend: Noninteractive
+#38 6.192 Preconfiguring packages ...
+#38 6.255 Fetched 34.4 MB in 0s (122 MB/s)
+#38 6.273 Selecting previously unselected package libexpat1:amd64.
+#38 6.273 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 5657 files and directories currently installed.)
+#38 6.282 Preparing to unpack .../00-libexpat1_2.9.0-1~deb13u1_amd64.deb ...
+#38 6.284 Unpacking libexpat1:amd64 (2.9.0-1~deb13u1) ...
+#38 6.304 Selecting previously unselected package libbrotli1:amd64.
+#38 6.306 Preparing to unpack .../01-libbrotli1_1.1.0-2+deb13u1_amd64.deb ...
+#38 6.306 Unpacking libbrotli1:amd64 (1.1.0-2+deb13u1) ...
+#38 6.341 Selecting previously unselected package libpng16-16t64:amd64.
+#38 6.342 Preparing to unpack .../02-libpng16-16t64_1.6.48-1+deb13u6_amd64.deb ...
+#38 6.343 Unpacking libpng16-16t64:amd64 (1.6.48-1+deb13u6) ...
+#38 6.371 Selecting previously unselected package libfreetype6:amd64.
+#38 6.372 Preparing to unpack .../03-libfreetype6_2.13.3+dfsg-1+deb13u2_amd64.deb ...
+#38 6.373 Unpacking libfreetype6:amd64 (2.13.3+dfsg-1+deb13u2) ...
+#38 6.407 Selecting previously unselected package fonts-dejavu-mono.
+#38 6.408 Preparing to unpack .../04-fonts-dejavu-mono_2.37-8_all.deb ...
+#38 6.409 Unpacking fonts-dejavu-mono (2.37-8) ...
+#38 6.452 Selecting previously unselected package fonts-dejavu-core.
+#38 6.453 Preparing to unpack .../05-fonts-dejavu-core_2.37-8_all.deb ...
+#38 6.471 Unpacking fonts-dejavu-core (2.37-8) ...
+#38 6.530 Selecting previously unselected package fontconfig-config.
+#38 6.532 Preparing to unpack .../06-fontconfig-config_2.15.0-2.3_amd64.deb ...
+#38 6.533 Unpacking fontconfig-config (2.15.0-2.3) ...
+#38 6.567 Selecting previously unselected package libfontconfig1:amd64.
+#38 6.569 Preparing to unpack .../07-libfontconfig1_2.15.0-2.3_amd64.deb ...
+#38 6.569 Unpacking libfontconfig1:amd64 (2.15.0-2.3) ...
+#38 6.597 Selecting previously unselected package fontconfig.
+#38 6.599 Preparing to unpack .../08-fontconfig_2.15.0-2.3_amd64.deb ...
+#38 6.600 Unpacking fontconfig (2.15.0-2.3) ...
+#38 6.626 Selecting previously unselected package libxml2:amd64.
+#38 6.629 Preparing to unpack .../09-libxml2_2.12.7+dfsg+really2.9.14-2.1+deb13u3_amd64.deb ...
+#38 6.629 Unpacking libxml2:amd64 (2.12.7+dfsg+really2.9.14-2.1+deb13u3) ...
+#38 6.682 Selecting previously unselected package libarchive13t64:amd64.
+#38 6.682 Preparing to unpack .../10-libarchive13t64_3.7.4-4+deb13u1_amd64.deb ...
+#38 6.682 Unpacking libarchive13t64:amd64 (3.7.4-4+deb13u1) ...
+#38 6.719 Selecting previously unselected package libatomic1:amd64.
+#38 6.721 Preparing to unpack .../11-libatomic1_14.2.0-19_amd64.deb ...
+#38 6.721 Unpacking libatomic1:amd64 (14.2.0-19) ...
+#38 6.740 Selecting previously unselected package libpixman-1-0:amd64.
+#38 6.741 Preparing to unpack .../12-libpixman-1-0_0.44.0-3_amd64.deb ...
+#38 6.742 Unpacking libpixman-1-0:amd64 (0.44.0-3) ...
+#38 6.774 Selecting previously unselected package libxau6:amd64.
+#38 6.775 Preparing to unpack .../13-libxau6_1%3a1.0.11-1_amd64.deb ...
+#38 6.776 Unpacking libxau6:amd64 (1:1.0.11-1) ...
+#38 6.796 Selecting previously unselected package libxdmcp6:amd64.
+#38 6.798 Preparing to unpack .../14-libxdmcp6_1%3a1.1.5-1_amd64.deb ...
+#38 6.799 Unpacking libxdmcp6:amd64 (1:1.1.5-1) ...
+#38 6.822 Selecting previously unselected package libxcb1:amd64.
+#38 6.824 Preparing to unpack .../15-libxcb1_1.17.0-2+b1_amd64.deb ...
+#38 6.826 Unpacking libxcb1:amd64 (1.17.0-2+b1) ...
+#38 6.845 Selecting previously unselected package libx11-data.
+#38 6.847 Preparing to unpack .../16-libx11-data_2%3a1.8.12-1_all.deb ...
+#38 6.848 Unpacking libx11-data (2:1.8.12-1) ...
+#38 6.915 Selecting previously unselected package libx11-6:amd64.
+#38 6.917 Preparing to unpack .../17-libx11-6_2%3a1.8.12-1_amd64.deb ...
+#38 6.918 Unpacking libx11-6:amd64 (2:1.8.12-1) ...
+#38 6.962 Selecting previously unselected package libxcb-render0:amd64.
+#38 6.964 Preparing to unpack .../18-libxcb-render0_1.17.0-2+b1_amd64.deb ...
+#38 6.965 Unpacking libxcb-render0:amd64 (1.17.0-2+b1) ...
+#38 6.990 Selecting previously unselected package libxcb-shm0:amd64.
+#38 6.993 Preparing to unpack .../19-libxcb-shm0_1.17.0-2+b1_amd64.deb ...
+#38 6.993 Unpacking libxcb-shm0:amd64 (1.17.0-2+b1) ...
+#38 7.012 Selecting previously unselected package libxext6:amd64.
+#38 7.013 Preparing to unpack .../20-libxext6_2%3a1.3.4-1+b3_amd64.deb ...
+#38 7.014 Unpacking libxext6:amd64 (2:1.3.4-1+b3) ...
+#38 7.033 Selecting previously unselected package libxrender1:amd64.
+#38 7.035 Preparing to unpack .../21-libxrender1_1%3a0.9.12-1_amd64.deb ...
+#38 7.036 Unpacking libxrender1:amd64 (1:0.9.12-1) ...
+#38 7.054 Selecting previously unselected package libcairo2:amd64.
+#38 7.055 Preparing to unpack .../22-libcairo2_1.18.4-1+b1_amd64.deb ...
+#38 7.056 Unpacking libcairo2:amd64 (1.18.4-1+b1) ...
+#38 7.105 Selecting previously unselected package libcom-err2:amd64.
+#38 7.107 Preparing to unpack .../23-libcom-err2_1.47.2-3+b12_amd64.deb ...
+#38 7.108 Unpacking libcom-err2:amd64 (1.47.2-3+b12) ...
+#38 7.128 Selecting previously unselected package libkrb5support0:amd64.
+#38 7.129 Preparing to unpack .../24-libkrb5support0_1.21.3-5+deb13u2_amd64.deb ...
+#38 7.131 Unpacking libkrb5support0:amd64 (1.21.3-5+deb13u2) ...
+#38 7.152 Selecting previously unselected package libk5crypto3:amd64.
+#38 7.154 Preparing to unpack .../25-libk5crypto3_1.21.3-5+deb13u2_amd64.deb ...
+#38 7.155 Unpacking libk5crypto3:amd64 (1.21.3-5+deb13u2) ...
+#38 7.182 Selecting previously unselected package libkeyutils1:amd64.
+#38 7.183 Preparing to unpack .../26-libkeyutils1_1.6.3-6_amd64.deb ...
+#38 7.184 Unpacking libkeyutils1:amd64 (1.6.3-6) ...
+#38 7.203 Selecting previously unselected package libkrb5-3:amd64.
+#38 7.205 Preparing to unpack .../27-libkrb5-3_1.21.3-5+deb13u2_amd64.deb ...
+#38 7.211 Unpacking libkrb5-3:amd64 (1.21.3-5+deb13u2) ...
+#38 7.247 Selecting previously unselected package libgssapi-krb5-2:amd64.
+#38 7.249 Preparing to unpack .../28-libgssapi-krb5-2_1.21.3-5+deb13u2_amd64.deb ...
+#38 7.251 Unpacking libgssapi-krb5-2:amd64 (1.21.3-5+deb13u2) ...
+#38 7.280 Selecting previously unselected package libunistring5:amd64.
+#38 7.281 Preparing to unpack .../29-libunistring5_1.3-2_amd64.deb ...
+#38 7.282 Unpacking libunistring5:amd64 (1.3-2) ...
+#38 7.333 Selecting previously unselected package libidn2-0:amd64.
+#38 7.334 Preparing to unpack .../30-libidn2-0_2.3.8-2_amd64.deb ...
+#38 7.336 Unpacking libidn2-0:amd64 (2.3.8-2) ...
+#38 7.359 Selecting previously unselected package libsasl2-modules-db:amd64.
+#38 7.361 Preparing to unpack .../31-libsasl2-modules-db_2.1.28+dfsg1-9_amd64.deb ...
+#38 7.362 Unpacking libsasl2-modules-db:amd64 (2.1.28+dfsg1-9) ...
+#38 7.383 Selecting previously unselected package libsasl2-2:amd64.
+#38 7.385 Preparing to unpack .../32-libsasl2-2_2.1.28+dfsg1-9_amd64.deb ...
+#38 7.386 Unpacking libsasl2-2:amd64 (2.1.28+dfsg1-9) ...
+#38 7.409 Selecting previously unselected package libldap2:amd64.
+#38 7.410 Preparing to unpack .../33-libldap2_2.6.10+dfsg-1_amd64.deb ...
+#38 7.412 Unpacking libldap2:amd64 (2.6.10+dfsg-1) ...
+#38 7.445 Selecting previously unselected package libnghttp2-14:amd64.
+#38 7.447 Preparing to unpack .../34-libnghttp2-14_1.64.0-1.1+deb13u2_amd64.deb ...
+#38 7.448 Unpacking libnghttp2-14:amd64 (1.64.0-1.1+deb13u2) ...
+#38 7.478 Selecting previously unselected package libnghttp3-9:amd64.
+#38 7.480 Preparing to unpack .../35-libnghttp3-9_1.8.0-1_amd64.deb ...
+#38 7.481 Unpacking libnghttp3-9:amd64 (1.8.0-1) ...
+#38 7.509 Selecting previously unselected package libpsl5t64:amd64.
+#38 7.509 Preparing to unpack .../36-libpsl5t64_0.21.2-1.1+b1_amd64.deb ...
+#38 7.510 Unpacking libpsl5t64:amd64 (0.21.2-1.1+b1) ...
+#38 7.536 Selecting previously unselected package libp11-kit0:amd64.
+#38 7.538 Preparing to unpack .../37-libp11-kit0_0.25.5-3_amd64.deb ...
+#38 7.539 Unpacking libp11-kit0:amd64 (0.25.5-3) ...
+#38 7.580 Selecting previously unselected package libtasn1-6:amd64.
+#38 7.582 Preparing to unpack .../38-libtasn1-6_4.20.0-2+deb13u1_amd64.deb ...
+#38 7.583 Unpacking libtasn1-6:amd64 (4.20.0-2+deb13u1) ...
+#38 7.606 Selecting previously unselected package libgnutls30t64:amd64.
+#38 7.608 Preparing to unpack .../39-libgnutls30t64_3.8.9-3+deb13u4_amd64.deb ...
+#38 7.609 Unpacking libgnutls30t64:amd64 (3.8.9-3+deb13u4) ...
+#38 7.681 Selecting previously unselected package librtmp1:amd64.
+#38 7.683 Preparing to unpack .../40-librtmp1_2.4+20151223.gitfa8646d.1-2+b5_amd64.deb ...
+#38 7.685 Unpacking librtmp1:amd64 (2.4+20151223.gitfa8646d.1-2+b5) ...
+#38 7.710 Selecting previously unselected package libssh2-1t64:amd64.
+#38 7.710 Preparing to unpack .../41-libssh2-1t64_1.11.1-1+deb13u2_amd64.deb ...
+#38 7.712 Unpacking libssh2-1t64:amd64 (1.11.1-1+deb13u2) ...
+#38 7.741 Selecting previously unselected package libcurl4t64:amd64.
+#38 7.742 Preparing to unpack .../42-libcurl4t64_8.14.1-2+deb13u7_amd64.deb ...
+#38 7.743 Unpacking libcurl4t64:amd64 (8.14.1-2+deb13u7) ...
+#38 7.784 Selecting previously unselected package libdatrie1:amd64.
+#38 7.786 Preparing to unpack .../43-libdatrie1_0.2.13-3+b1_amd64.deb ...
+#38 7.787 Unpacking libdatrie1:amd64 (0.2.13-3+b1) ...
+#38 7.808 Selecting previously unselected package libdeflate0:amd64.
+#38 7.811 Preparing to unpack .../44-libdeflate0_1.23-2_amd64.deb ...
+#38 7.811 Unpacking libdeflate0:amd64 (1.23-2) ...
+#38 7.835 Selecting previously unselected package libfribidi0:amd64.
+#38 7.835 Preparing to unpack .../45-libfribidi0_1.0.16-1_amd64.deb ...
+#38 7.836 Unpacking libfribidi0:amd64 (1.0.16-1) ...
+#38 7.857 Selecting previously unselected package libgif7:amd64.
+#38 7.859 Preparing to unpack .../46-libgif7_5.2.2-1+deb13u1_amd64.deb ...
+#38 7.861 Unpacking libgif7:amd64 (5.2.2-1+deb13u1) ...
+#38 7.887 Selecting previously unselected package libglib2.0-0t64:amd64.
+#38 7.888 Preparing to unpack .../47-libglib2.0-0t64_2.84.4-3~deb13u5_amd64.deb ...
+#38 7.899 Unpacking libglib2.0-0t64:amd64 (2.84.4-3~deb13u5) ...
+#38 7.984 Selecting previously unselected package libgomp1:amd64.
+#38 7.985 Preparing to unpack .../48-libgomp1_14.2.0-19_amd64.deb ...
+#38 7.986 Unpacking libgomp1:amd64 (14.2.0-19) ...
+#38 8.009 Selecting previously unselected package libgraphite2-3:amd64.
+#38 8.011 Preparing to unpack .../49-libgraphite2-3_1.3.14-2+deb13u1_amd64.deb ...
+#38 8.012 Unpacking libgraphite2-3:amd64 (1.3.14-2+deb13u1) ...
+#38 8.033 Selecting previously unselected package libharfbuzz0b:amd64.
+#38 8.034 Preparing to unpack .../50-libharfbuzz0b_10.2.0-1+deb13u1_amd64.deb ...
+#38 8.035 Unpacking libharfbuzz0b:amd64 (10.2.0-1+deb13u1) ...
+#38 8.075 Selecting previously unselected package libicu76:amd64.
+#38 8.075 Preparing to unpack .../51-libicu76_76.1-4_amd64.deb ...
+#38 8.077 Unpacking libicu76:amd64 (76.1-4) ...
+#38 8.510 Selecting previously unselected package libjbig0:amd64.
+#38 8.512 Preparing to unpack .../52-libjbig0_2.1-6.1+b2_amd64.deb ...
+#38 8.513 Unpacking libjbig0:amd64 (2.1-6.1+b2) ...
+#38 8.536 Selecting previously unselected package libjpeg62-turbo:amd64.
+#38 8.538 Preparing to unpack .../53-libjpeg62-turbo_1%3a2.1.5-4_amd64.deb ...
+#38 8.539 Unpacking libjpeg62-turbo:amd64 (1:2.1.5-4) ...
+#38 8.566 Selecting previously unselected package libopenjp2-7:amd64.
+#38 8.566 Preparing to unpack .../54-libopenjp2-7_2.5.3-2.1~deb13u2_amd64.deb ...
+#38 8.568 Unpacking libopenjp2-7:amd64 (2.5.3-2.1~deb13u2) ...
+#38 8.595 Selecting previously unselected package liblerc4:amd64.
+#38 8.597 Preparing to unpack .../55-liblerc4_4.0.0+ds-5_amd64.deb ...
+#38 8.599 Unpacking liblerc4:amd64 (4.0.0+ds-5) ...
+#38 8.656 Selecting previously unselected package libsharpyuv0:amd64.
+#38 8.658 Preparing to unpack .../56-libsharpyuv0_1.5.0-0.1_amd64.deb ...
+#38 8.671 Unpacking libsharpyuv0:amd64 (1.5.0-0.1) ...
+#38 8.720 Selecting previously unselected package libwebp7:amd64.
+#38 8.722 Preparing to unpack .../57-libwebp7_1.5.0-0.1_amd64.deb ...
+#38 8.724 Unpacking libwebp7:amd64 (1.5.0-0.1) ...
+#38 9.049 Selecting previously unselected package libtiff6:amd64.
+#38 9.051 Preparing to unpack .../58-libtiff6_4.7.0-3+deb13u3_amd64.deb ...
+#38 9.053 Unpacking libtiff6:amd64 (4.7.0-3+deb13u3) ...
+#38 9.092 Selecting previously unselected package libwebpmux3:amd64.
+#38 9.094 Preparing to unpack .../59-libwebpmux3_1.5.0-0.1_amd64.deb ...
+#38 9.095 Unpacking libwebpmux3:amd64 (1.5.0-0.1) ...
+#38 9.129 Selecting previously unselected package libleptonica6:amd64.
+#38 9.129 Preparing to unpack .../60-libleptonica6_1.84.1-4_amd64.deb ...
+#38 9.133 Unpacking libleptonica6:amd64 (1.84.1-4) ...
+#38 9.206 Selecting previously unselected package libthai-data.
+#38 9.208 Preparing to unpack .../61-libthai-data_0.1.29-2_all.deb ...
+#38 9.209 Unpacking libthai-data (0.1.29-2) ...
+#38 9.238 Selecting previously unselected package libthai0:amd64.
+#38 9.239 Preparing to unpack .../62-libthai0_0.1.29-2+b1_amd64.deb ...
+#38 9.241 Unpacking libthai0:amd64 (0.1.29-2+b1) ...
+#38 9.262 Selecting previously unselected package libpango-1.0-0:amd64.
+#38 9.264 Preparing to unpack .../63-libpango-1.0-0_1.56.3-1_amd64.deb ...
+#38 9.265 Unpacking libpango-1.0-0:amd64 (1.56.3-1) ...
+#38 9.295 Selecting previously unselected package libpangoft2-1.0-0:amd64.
+#38 9.296 Preparing to unpack .../64-libpangoft2-1.0-0_1.56.3-1_amd64.deb ...
+#38 9.297 Unpacking libpangoft2-1.0-0:amd64 (1.56.3-1) ...
+#38 9.321 Selecting previously unselected package libpangocairo-1.0-0:amd64.
+#38 9.321 Preparing to unpack .../65-libpangocairo-1.0-0_1.56.3-1_amd64.deb ...
+#38 9.322 Unpacking libpangocairo-1.0-0:amd64 (1.56.3-1) ...
+#38 9.342 Selecting previously unselected package libtesseract5:amd64.
+#38 9.344 Preparing to unpack .../66-libtesseract5_5.5.0-1+b1_amd64.deb ...
+#38 9.345 Unpacking libtesseract5:amd64 (5.5.0-1+b1) ...
+#38 9.441 Selecting previously unselected package tesseract-ocr-eng.
+#38 9.443 Preparing to unpack .../67-tesseract-ocr-eng_1%3a4.1.0-2_all.deb ...
+#38 9.444 Unpacking tesseract-ocr-eng (1:4.1.0-2) ...
+#38 9.536 Selecting previously unselected package tesseract-ocr-osd.
+#38 9.538 Preparing to unpack .../68-tesseract-ocr-osd_1%3a4.1.0-2_all.deb ...
+#38 9.539 Unpacking tesseract-ocr-osd (1:4.1.0-2) ...
+#38 9.718 Selecting previously unselected package tesseract-ocr.
+#38 9.719 Preparing to unpack .../69-tesseract-ocr_5.5.0-1+b1_amd64.deb ...
+#38 9.720 Unpacking tesseract-ocr (5.5.0-1+b1) ...
+#38 9.754 Selecting previously unselected package tesseract-ocr-rus.
+#38 9.755 Preparing to unpack .../70-tesseract-ocr-rus_1%3a4.1.0-2_all.deb ...
+#38 9.756 Unpacking tesseract-ocr-rus (1:4.1.0-2) ...
+#38 9.848 Setting up libexpat1:amd64 (2.9.0-1~deb13u1) ...
+#38 9.850 Setting up libgraphite2-3:amd64 (1.3.14-2+deb13u1) ...
+#38 9.852 Setting up libpixman-1-0:amd64 (0.44.0-3) ...
+#38 9.854 Setting up libsharpyuv0:amd64 (1.5.0-0.1) ...
+#38 9.859 Setting up libxau6:amd64 (1:1.0.11-1) ...
+#38 9.861 Setting up libxdmcp6:amd64 (1:1.1.5-1) ...
+#38 9.863 Setting up libkeyutils1:amd64 (1.6.3-6) ...
+#38 9.865 Setting up libxcb1:amd64 (1.17.0-2+b1) ...
+#38 9.867 Setting up liblerc4:amd64 (4.0.0+ds-5) ...
+#38 9.869 Setting up libdatrie1:amd64 (0.2.13-3+b1) ...
+#38 9.872 Setting up libxcb-render0:amd64 (1.17.0-2+b1) ...
+#38 9.874 Setting up libbrotli1:amd64 (1.1.0-2+deb13u1) ...
+#38 9.876 Setting up libnghttp2-14:amd64 (1.64.0-1.1+deb13u2) ...
+#38 9.878 Setting up libdeflate0:amd64 (1.23-2) ...
+#38 9.880 Setting up tesseract-ocr-eng (1:4.1.0-2) ...
+#38 9.882 Setting up libxcb-shm0:amd64 (1.17.0-2+b1) ...
+#38 9.884 Setting up libcom-err2:amd64 (1.47.2-3+b12) ...
+#38 9.886 Setting up libgomp1:amd64 (14.2.0-19) ...
+#38 9.888 Setting up libjbig0:amd64 (2.1-6.1+b2) ...
+#38 9.890 Setting up libkrb5support0:amd64 (1.21.3-5+deb13u2) ...
+#38 9.893 Setting up libsasl2-modules-db:amd64 (2.1.28+dfsg1-9) ...
+#38 9.895 Setting up libjpeg62-turbo:amd64 (1:2.1.5-4) ...
+#38 9.897 Setting up libx11-data (2:1.8.12-1) ...
+#38 9.899 Setting up libfribidi0:amd64 (1.0.16-1) ...
+#38 9.901 Setting up libp11-kit0:amd64 (0.25.5-3) ...
+#38 9.903 Setting up libunistring5:amd64 (1.3-2) ...
+#38 9.906 Setting up fonts-dejavu-mono (2.37-8) ...
+#38 9.911 Setting up libpng16-16t64:amd64 (1.6.48-1+deb13u6) ...
+#38 9.913 Setting up libatomic1:amd64 (14.2.0-19) ...
+#38 9.915 Setting up fonts-dejavu-core (2.37-8) ...
+#38 9.939 Setting up libk5crypto3:amd64 (1.21.3-5+deb13u2) ...
+#38 9.941 Setting up libsasl2-2:amd64 (2.1.28+dfsg1-9) ...
+#38 9.943 Setting up libnghttp3-9:amd64 (1.8.0-1) ...
+#38 9.945 Setting up libwebp7:amd64 (1.5.0-0.1) ...
+#38 9.948 Setting up libgif7:amd64 (5.2.2-1+deb13u1) ...
+#38 9.950 Setting up libtiff6:amd64 (4.7.0-3+deb13u3) ...
+#38 9.952 Setting up libtasn1-6:amd64 (4.20.0-2+deb13u1) ...
+#38 9.954 Setting up libopenjp2-7:amd64 (2.5.3-2.1~deb13u2) ...
+#38 9.956 Setting up libx11-6:amd64 (2:1.8.12-1) ...
+#38 9.958 Setting up libthai-data (0.1.29-2) ...
+#38 9.960 Setting up libkrb5-3:amd64 (1.21.3-5+deb13u2) ...
+#38 9.962 Setting up libicu76:amd64 (76.1-4) ...
+#38 9.964 Setting up tesseract-ocr-osd (1:4.1.0-2) ...
+#38 9.966 Setting up libssh2-1t64:amd64 (1.11.1-1+deb13u2) ...
+#38 9.969 Setting up libwebpmux3:amd64 (1.5.0-0.1) ...
+#38 9.973 Setting up libxml2:amd64 (2.12.7+dfsg+really2.9.14-2.1+deb13u3) ...
+#38 9.975 Setting up tesseract-ocr-rus (1:4.1.0-2) ...
+#38 9.978 Setting up libldap2:amd64 (2.6.10+dfsg-1) ...
+#38 9.980 Setting up libxrender1:amd64 (1:0.9.12-1) ...
+#38 9.982 Setting up fontconfig-config (2.15.0-2.3) ...
+#38 10.06 debconf: unable to initialize frontend: Dialog
+#38 10.06 debconf: (TERM is not set, so the dialog frontend is not usable.)
+#38 10.06 debconf: falling back to frontend: Readline
+#38 10.06 debconf: unable to initialize frontend: Readline
+#38 10.06 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8.)
+#38 10.06 debconf: falling back to frontend: Teletype
+#38 10.07 debconf: unable to initialize frontend: Teletype
+#38 10.07 debconf: (This frontend requires a controlling tty.)
+#38 10.07 debconf: falling back to frontend: Noninteractive
+#38 10.11 Setting up libxext6:amd64 (2:1.3.4-1+b3) ...
+#38 10.11 Setting up libleptonica6:amd64 (1.84.1-4) ...
+#38 10.11 Setting up libidn2-0:amd64 (2.3.8-2) ...
+#38 10.11 Setting up libthai0:amd64 (0.1.29-2+b1) ...
+#38 10.12 Setting up libglib2.0-0t64:amd64 (2.84.4-3~deb13u5) ...
+#38 10.12 No schema files found: doing nothing.
+#38 10.12 Setting up libfreetype6:amd64 (2.13.3+dfsg-1+deb13u2) ...
+#38 10.13 Setting up libgssapi-krb5-2:amd64 (1.21.3-5+deb13u2) ...
+#38 10.13 Setting up libharfbuzz0b:amd64 (10.2.0-1+deb13u1) ...
+#38 10.13 Setting up libfontconfig1:amd64 (2.15.0-2.3) ...
+#38 10.13 Setting up libarchive13t64:amd64 (3.7.4-4+deb13u1) ...
+#38 10.14 Setting up libgnutls30t64:amd64 (3.8.9-3+deb13u4) ...
+#38 10.14 Setting up fontconfig (2.15.0-2.3) ...
+#38 10.14 Regenerating fonts cache... 
+#38 ...
+
+#32 [backend 3/6] RUN apt-get update && apt-get install -y --no-install-recommends tesseract-ocr tesseract-ocr-rus tesseract-ocr-eng && rm -rf /var/lib/apt/lists/*
+#32 9.208 Unpacking tesseract-ocr-rus (1:4.1.0-2) ...
+#32 9.327 Setting up libexpat1:amd64 (2.9.0-1~deb13u1) ...
+#32 9.330 Setting up libgraphite2-3:amd64 (1.3.14-2+deb13u1) ...
+#32 9.333 Setting up libpixman-1-0:amd64 (0.44.0-3) ...
+#32 9.335 Setting up libsharpyuv0:amd64 (1.5.0-0.1) ...
+#32 9.337 Setting up libxau6:amd64 (1:1.0.11-1) ...
+#32 9.340 Setting up libxdmcp6:amd64 (1:1.1.5-1) ...
+#32 9.344 Setting up libkeyutils1:amd64 (1.6.3-6) ...
+#32 9.347 Setting up libxcb1:amd64 (1.17.0-2+b1) ...
+#32 9.349 Setting up liblerc4:amd64 (4.0.0+ds-5) ...
+#32 9.351 Setting up libdatrie1:amd64 (0.2.13-3+b1) ...
+#32 9.353 Setting up libxcb-render0:amd64 (1.17.0-2+b1) ...
+#32 9.355 Setting up libbrotli1:amd64 (1.1.0-2+deb13u1) ...
+#32 9.358 Setting up libnghttp2-14:amd64 (1.64.0-1.1+deb13u2) ...
+#32 9.361 Setting up libdeflate0:amd64 (1.23-2) ...
+#32 9.364 Setting up tesseract-ocr-eng (1:4.1.0-2) ...
+#32 9.367 Setting up libxcb-shm0:amd64 (1.17.0-2+b1) ...
+#32 9.369 Setting up libcom-err2:amd64 (1.47.2-3+b12) ...
+#32 9.371 Setting up libgomp1:amd64 (14.2.0-19) ...
+#32 9.374 Setting up libjbig0:amd64 (2.1-6.1+b2) ...
+#32 9.376 Setting up libkrb5support0:amd64 (1.21.3-5+deb13u2) ...
+#32 9.379 Setting up libsasl2-modules-db:amd64 (2.1.28+dfsg1-9) ...
+#32 9.382 Setting up libjpeg62-turbo:amd64 (1:2.1.5-4) ...
+#32 9.384 Setting up libx11-data (2:1.8.12-1) ...
+#32 9.386 Setting up libfribidi0:amd64 (1.0.16-1) ...
+#32 9.388 Setting up libp11-kit0:amd64 (0.25.5-3) ...
+#32 9.390 Setting up libunistring5:amd64 (1.3-2) ...
+#32 9.392 Setting up fonts-dejavu-mono (2.37-8) ...
+#32 9.399 Setting up libpng16-16t64:amd64 (1.6.48-1+deb13u6) ...
+#32 9.401 Setting up libatomic1:amd64 (14.2.0-19) ...
+#32 9.403 Setting up fonts-dejavu-core (2.37-8) ...
+#32 9.432 Setting up libk5crypto3:amd64 (1.21.3-5+deb13u2) ...
+#32 9.436 Setting up libsasl2-2:amd64 (2.1.28+dfsg1-9) ...
+#32 9.439 Setting up libnghttp3-9:amd64 (1.8.0-1) ...
+#32 9.442 Setting up libwebp7:amd64 (1.5.0-0.1) ...
+#32 9.445 Setting up libgif7:amd64 (5.2.2-1+deb13u1) ...
+#32 9.448 Setting up libtiff6:amd64 (4.7.0-3+deb13u3) ...
+#32 9.453 Setting up libtasn1-6:amd64 (4.20.0-2+deb13u1) ...
+#32 9.456 Setting up libopenjp2-7:amd64 (2.5.3-2.1~deb13u2) ...
+#32 9.459 Setting up libx11-6:amd64 (2:1.8.12-1) ...
+#32 9.463 Setting up libthai-data (0.1.29-2) ...
+#32 9.466 Setting up libkrb5-3:amd64 (1.21.3-5+deb13u2) ...
+#32 9.468 Setting up libicu76:amd64 (76.1-4) ...
+#32 9.471 Setting up tesseract-ocr-osd (1:4.1.0-2) ...
+#32 9.473 Setting up libssh2-1t64:amd64 (1.11.1-1+deb13u2) ...
+#32 9.475 Setting up libwebpmux3:amd64 (1.5.0-0.1) ...
+#32 9.478 Setting up libxml2:amd64 (2.12.7+dfsg+really2.9.14-2.1+deb13u3) ...
+#32 9.480 Setting up tesseract-ocr-rus (1:4.1.0-2) ...
+#32 9.482 Setting up libldap2:amd64 (2.6.10+dfsg-1) ...
+#32 9.484 Setting up libxrender1:amd64 (1:0.9.12-1) ...
+#32 9.486 Setting up fontconfig-config (2.15.0-2.3) ...
+#32 9.574 debconf: unable to initialize frontend: Dialog
+#32 9.574 debconf: (TERM is not set, so the dialog frontend is not usable.)
+#32 9.574 debconf: falling back to frontend: Readline
+#32 9.575 debconf: unable to initialize frontend: Readline
+#32 9.575 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8.)
+#32 9.575 debconf: falling back to frontend: Teletype
+#32 9.582 debconf: unable to initialize frontend: Teletype
+#32 9.582 debconf: (This frontend requires a controlling tty.)
+#32 9.582 debconf: falling back to frontend: Noninteractive
+#32 9.625 Setting up libxext6:amd64 (2:1.3.4-1+b3) ...
+#32 9.627 Setting up libleptonica6:amd64 (1.84.1-4) ...
+#32 9.630 Setting up libidn2-0:amd64 (2.3.8-2) ...
+#32 9.632 Setting up libthai0:amd64 (0.1.29-2+b1) ...
+#32 9.634 Setting up libglib2.0-0t64:amd64 (2.84.4-3~deb13u5) ...
+#32 9.641 No schema files found: doing nothing.
+#32 9.646 Setting up libfreetype6:amd64 (2.13.3+dfsg-1+deb13u2) ...
+#32 9.649 Setting up libgssapi-krb5-2:amd64 (1.21.3-5+deb13u2) ...
+#32 9.654 Setting up libharfbuzz0b:amd64 (10.2.0-1+deb13u1) ...
+#32 9.658 Setting up libfontconfig1:amd64 (2.15.0-2.3) ...
+#32 9.661 Setting up libarchive13t64:amd64 (3.7.4-4+deb13u1) ...
+#32 9.663 Setting up libgnutls30t64:amd64 (3.8.9-3+deb13u4) ...
+#32 9.665 Setting up fontconfig (2.15.0-2.3) ...
+#32 9.671 Regenerating fonts cache... done.
+#32 11.69 Setting up libpango-1.0-0:amd64 (1.56.3-1) ...
+#32 11.69 Setting up libpsl5t64:amd64 (0.21.2-1.1+b1) ...
+#32 11.70 Setting up libcairo2:amd64 (1.18.4-1+b1) ...
+#32 11.70 Setting up librtmp1:amd64 (2.4+20151223.gitfa8646d.1-2+b5) ...
+#32 11.70 Setting up libpangoft2-1.0-0:amd64 (1.56.3-1) ...
+#32 11.70 Setting up libpangocairo-1.0-0:amd64 (1.56.3-1) ...
+#32 11.71 Setting up libcurl4t64:amd64 (8.14.1-2+deb13u7) ...
+#32 11.71 Setting up libtesseract5:amd64 (5.5.0-1+b1) ...
+#32 11.71 Setting up tesseract-ocr (5.5.0-1+b1) ...
+#32 11.72 Processing triggers for libc-bin (2.41-12+deb13u5) ...
+#32 DONE 11.9s
+
+#37 [ai-service] exporting to image
+#37 exporting layers 2.0s done
+#37 exporting manifest sha256:afbff1c938a61625bfba7326be44e4611b833973afd01cbf30045555fa2c5d33 done
+#37 exporting config sha256:caec86b75279cc9b1bf220ae94de545a008cc850d90e4e2502097580cc5e044a done
+#37 exporting attestation manifest sha256:b43e77758b1c02a0745908b1967d6866f14d3567f28fd9fec65fa41473133d01 done
+#37 exporting manifest list sha256:cdbd731dff1c5c61cb5165a921757e731c1d3921a6a329ca1cea89c86d0bb513 done
+#37 naming to docker.io/library/own_final-ai-service:latest done
+#37 unpacking to docker.io/library/own_final-ai-service:latest 0.4s done
+#37 DONE 2.5s
+
+#39 [ai-service] resolving provenance for metadata file
+#39 DONE 0.0s
+
+#38 [telegram-bot 5/9] RUN apt-get update && apt-get install -y --no-install-recommends tesseract-ocr tesseract-ocr-rus tesseract-ocr-eng && rm -rf /var/lib/apt/lists/*
+#38 10.14 Regenerating fonts cache... 
+#38 ...
+
+#40 [backend 4/6] COPY requirements.txt .
+#40 DONE 0.0s
+
+#41 [backend 5/6] RUN pip install --no-cache-dir -r requirements.txt
+#41 ...
+
+#38 [telegram-bot 5/9] RUN apt-get update && apt-get install -y --no-install-recommends tesseract-ocr tesseract-ocr-rus tesseract-ocr-eng && rm -rf /var/lib/apt/lists/*
+#38 10.14 Regenerating fonts cache... done.
+#38 12.16 Setting up libpango-1.0-0:amd64 (1.56.3-1) ...
+#38 12.16 Setting up libpsl5t64:amd64 (0.21.2-1.1+b1) ...
+#38 12.16 Setting up libcairo2:amd64 (1.18.4-1+b1) ...
+#38 12.16 Setting up librtmp1:amd64 (2.4+20151223.gitfa8646d.1-2+b5) ...
+#38 12.17 Setting up libpangoft2-1.0-0:amd64 (1.56.3-1) ...
+#38 12.17 Setting up libpangocairo-1.0-0:amd64 (1.56.3-1) ...
+#38 12.17 Setting up libcurl4t64:amd64 (8.14.1-2+deb13u7) ...
+#38 12.17 Setting up libtesseract5:amd64 (5.5.0-1+b1) ...
+#38 12.17 Setting up tesseract-ocr (5.5.0-1+b1) ...
+#38 12.18 Processing triggers for libc-bin (2.41-12+deb13u5) ...
+#38 DONE 12.3s
+
+#42 [telegram-bot 6/9] RUN pip install --no-cache-dir -r requirements.txt -r backend-requirements.txt
+#42 1.636 Collecting aiogram==3.31.0 (from -r requirements.txt (line 1))
+#42 1.690   Downloading aiogram-3.31.0-py3-none-any.whl.metadata (6.8 kB)
+#42 1.734 Collecting httpx==0.28.1 (from -r requirements.txt (line 2))
+#42 1.750   Downloading httpx-0.28.1-py3-none-any.whl.metadata (7.1 kB)
+#42 2.233 Collecting SQLAlchemy==2.0.36 (from -r requirements.txt (line 3))
+#42 2.249   Downloading SQLAlchemy-2.0.36-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (9.7 kB)
+#42 2.278 Collecting aiosqlite==0.20.0 (from -r requirements.txt (line 4))
+#42 2.294   Downloading aiosqlite-0.20.0-py3-none-any.whl.metadata (4.3 kB)
+#42 2.360 Collecting asyncpg==0.30.0 (from -r requirements.txt (line 5))
+#42 2.377   Downloading asyncpg-0.30.0-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (5.0 kB)
+#42 2.461 Collecting pypdf==5.1.0 (from -r requirements.txt (line 6))
+#42 2.477   Downloading pypdf-5.1.0-py3-none-any.whl.metadata (7.2 kB)
+#42 2.516 Collecting tzdata==2026.1 (from -r requirements.txt (line 7))
+#42 2.532   Downloading tzdata-2026.1-py2.py3-none-any.whl.metadata (1.4 kB)
+#42 2.607 Collecting pytest==8.3.4 (from -r requirements.txt (line 8))
+#42 2.622   Downloading pytest-8.3.4-py3-none-any.whl.metadata (7.5 kB)
+#42 2.667 Collecting pytest-asyncio==0.25.0 (from -r requirements.txt (line 9))
+#42 2.682   Downloading pytest_asyncio-0.25.0-py3-none-any.whl.metadata (3.9 kB)
+#42 2.715 Collecting prometheus-client==0.21.1 (from -r requirements.txt (line 10))
+#42 2.730   Downloading prometheus_client-0.21.1-py3-none-any.whl.metadata (1.8 kB)
+#42 2.774 Collecting opentelemetry-sdk==1.38.0 (from -r requirements.txt (line 11))
+#42 2.790   Downloading opentelemetry_sdk-1.38.0-py3-none-any.whl.metadata (1.5 kB)
+#42 2.829 Collecting opentelemetry-exporter-otlp-proto-http==1.38.0 (from -r requirements.txt (line 12))
+#42 2.845   Downloading opentelemetry_exporter_otlp_proto_http-1.38.0-py3-none-any.whl.metadata (2.3 kB)
+#42 2.958 Collecting fastapi==0.115.6 (from -r requirements.txt (line 14))
+#42 2.974   Downloading fastapi-0.115.6-py3-none-any.whl.metadata (27 kB)
+#42 3.032 Collecting uvicorn==0.34.0 (from uvicorn[standard]==0.34.0->-r requirements.txt (line 15))
+#42 3.047   Downloading uvicorn-0.34.0-py3-none-any.whl.metadata (6.5 kB)
+#42 3.089 Collecting psycopg==3.2.3 (from psycopg[binary]==3.2.3->-r backend-requirements.txt (line 3))
+#42 3.110   Downloading psycopg-3.2.3-py3-none-any.whl.metadata (4.3 kB)
+#42 3.317 Collecting pydantic==2.10.4 (from -r backend-requirements.txt (line 4))
+#42 3.333   Downloading pydantic-2.10.4-py3-none-any.whl.metadata (29 kB)
+#42 3.529 Collecting PyMuPDF==1.24.14 (from -r backend-requirements.txt (line 8))
+#42 3.547   Downloading PyMuPDF-1.24.14-cp39-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (3.4 kB)
+#42 3.574 Collecting pytesseract==0.3.13 (from -r backend-requirements.txt (line 9))
+#42 3.590   Downloading pytesseract-0.3.13-py3-none-any.whl.metadata (11 kB)
+#42 3.811 Collecting Pillow==11.0.0 (from -r backend-requirements.txt (line 10))
+#42 3.827   Downloading pillow-11.0.0-cp311-cp311-manylinux_2_28_x86_64.whl.metadata (9.1 kB)
+#42 3.858 Collecting python-multipart==0.0.20 (from -r backend-requirements.txt (line 11))
+#42 3.874   Downloading python_multipart-0.0.20-py3-none-any.whl.metadata (1.8 kB)
+#42 3.968 Collecting aiofiles<26.0,>=23.2.1 (from aiogram==3.31.0->-r requirements.txt (line 1))
+#42 3.983   Downloading aiofiles-25.1.0-py3-none-any.whl.metadata (6.3 kB)
+#42 4.667 Collecting aiohttp<3.15,>=3.9.0 (from aiogram==3.31.0->-r requirements.txt (line 1))
+#42 4.682   Downloading aiohttp-3.14.5-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (8.3 kB)
+#42 4.721 Collecting certifi>=2023.7.22 (from aiogram==3.31.0->-r requirements.txt (line 1))
+#42 4.736   Downloading certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+#42 4.768 Collecting magic-filter<1.1,>=1.0.12 (from aiogram==3.31.0->-r requirements.txt (line 1))
+#42 4.784   Downloading magic_filter-1.0.12-py3-none-any.whl.metadata (1.5 kB)
+#42 4.834 Collecting typing-extensions<=5.0,>=4.7.0 (from aiogram==3.31.0->-r requirements.txt (line 1))
+#42 4.849   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+#42 4.898 Collecting anyio (from httpx==0.28.1->-r requirements.txt (line 2))
+#42 4.913   Downloading anyio-4.16.0-py3-none-any.whl.metadata (4.7 kB)
+#42 4.952 Collecting httpcore==1.* (from httpx==0.28.1->-r requirements.txt (line 2))
+#42 4.967   Downloading httpcore-1.0.9-py3-none-any.whl.metadata (21 kB)
+#42 5.000 Collecting idna (from httpx==0.28.1->-r requirements.txt (line 2))
+#42 5.016   Downloading idna-3.20-py3-none-any.whl.metadata (7.2 kB)
+#42 5.241 Collecting greenlet!=0.4.17 (from SQLAlchemy==2.0.36->-r requirements.txt (line 3))
+#42 5.258   Downloading greenlet-3.5.6-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (3.8 kB)
+#42 5.328 Collecting iniconfig (from pytest==8.3.4->-r requirements.txt (line 8))
+#42 5.343   Downloading iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+#42 5.346 Requirement already satisfied: packaging in /usr/local/lib/python3.11/site-packages (from pytest==8.3.4->-r requirements.txt (line 8)) (26.4)
+#42 5.376 Collecting pluggy<2,>=1.5 (from pytest==8.3.4->-r requirements.txt (line 8))
+#42 5.391   Downloading pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+#42 5.534 Collecting opentelemetry-api==1.38.0 (from opentelemetry-sdk==1.38.0->-r requirements.txt (line 11))
+#42 5.551   Downloading opentelemetry_api-1.38.0-py3-none-any.whl.metadata (1.5 kB)
+#42 5.592 Collecting opentelemetry-semantic-conventions==0.59b0 (from opentelemetry-sdk==1.38.0->-r requirements.txt (line 11))
+#42 5.607   Downloading opentelemetry_semantic_conventions-0.59b0-py3-none-any.whl.metadata (2.4 kB)
+#42 5.663 Collecting googleapis-common-protos~=1.52 (from opentelemetry-exporter-otlp-proto-http==1.38.0->-r requirements.txt (line 12))
+#42 5.679   Downloading googleapis_common_protos-1.76.0-py3-none-any.whl.metadata (8.5 kB)
+#42 5.721 Collecting opentelemetry-exporter-otlp-proto-common==1.38.0 (from opentelemetry-exporter-otlp-proto-http==1.38.0->-r requirements.txt (line 12))
+#42 5.737   Downloading opentelemetry_exporter_otlp_proto_common-1.38.0-py3-none-any.whl.metadata (1.8 kB)
+#42 5.796 Collecting opentelemetry-proto==1.38.0 (from opentelemetry-exporter-otlp-proto-http==1.38.0->-r requirements.txt (line 12))
+#42 5.812   Downloading opentelemetry_proto-1.38.0-py3-none-any.whl.metadata (2.3 kB)
+#42 5.872 Collecting requests~=2.7 (from opentelemetry-exporter-otlp-proto-http==1.38.0->-r requirements.txt (line 12))
+#42 5.887   Downloading requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
+#42 5.967 Collecting starlette<0.42.0,>=0.40.0 (from fastapi==0.115.6->-r requirements.txt (line 14))
+#42 5.982   Downloading starlette-0.41.3-py3-none-any.whl.metadata (6.0 kB)
+#42 6.067 Collecting click>=7.0 (from uvicorn==0.34.0->uvicorn[standard]==0.34.0->-r requirements.txt (line 15))
+#42 6.083   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+#42 6.109 Collecting h11>=0.8 (from uvicorn==0.34.0->uvicorn[standard]==0.34.0->-r requirements.txt (line 15))
+#42 6.124   Downloading h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+#42 6.181 Collecting annotated-types>=0.6.0 (from pydantic==2.10.4->-r backend-requirements.txt (line 4))
+#42 6.196   Downloading annotated_types-0.8.0-py3-none-any.whl.metadata (15 kB)
+#42 7.151 Collecting pydantic-core==2.27.2 (from pydantic==2.10.4->-r backend-requirements.txt (line 4))
+#42 7.166   Downloading pydantic_core-2.27.2-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (6.6 kB)
+#42 7.425 Collecting psycopg-binary==3.2.3 (from psycopg[binary]==3.2.3->-r backend-requirements.txt (line 3))
+#42 7.440   Downloading psycopg_binary-3.2.3-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (2.8 kB)
+#42 7.513 Collecting httptools>=0.6.3 (from uvicorn[standard]==0.34.0->-r requirements.txt (line 15))
+#42 7.529   Downloading httptools-0.9.0-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (3.5 kB)
+#42 7.563 Collecting python-dotenv>=0.13 (from uvicorn[standard]==0.34.0->-r requirements.txt (line 15))
+#42 7.579   Downloading python_dotenv-1.2.4-py3-none-any.whl.metadata (29 kB)
+#42 7.640 Collecting pyyaml>=5.1 (from uvicorn[standard]==0.34.0->-r requirements.txt (line 15))
+#42 7.656   Downloading pyyaml-6.0.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.3 kB)
+#42 7.834 Collecting uvloop!=0.15.0,!=0.15.1,>=0.14.0 (from uvicorn[standard]==0.34.0->-r requirements.txt (line 15))
+#42 7.850   Downloading uvloop-0.23.0-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (5.1 kB)
+#42 7.954 Collecting watchfiles>=0.13 (from uvicorn[standard]==0.34.0->-r requirements.txt (line 15))
+#42 7.969   Downloading watchfiles-1.3.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.9 kB)
+#42 ...
+
+#41 [backend 5/6] RUN pip install --no-cache-dir -r requirements.txt
+#41 1.709 Collecting fastapi==0.115.6 (from -r requirements.txt (line 1))
+#41 1.757   Downloading fastapi-0.115.6-py3-none-any.whl.metadata (27 kB)
+#41 1.803 Collecting httpx==0.28.1 (from -r requirements.txt (line 2))
+#41 1.817   Downloading httpx-0.28.1-py3-none-any.whl.metadata (7.1 kB)
+#41 1.857 Collecting psycopg==3.2.3 (from psycopg[binary]==3.2.3->-r requirements.txt (line 3))
+#41 1.871   Downloading psycopg-3.2.3-py3-none-any.whl.metadata (4.3 kB)
+#41 2.050 Collecting pydantic==2.10.4 (from -r requirements.txt (line 4))
+#41 2.063   Downloading pydantic-2.10.4-py3-none-any.whl.metadata (29 kB)
+#41 2.513 Collecting sqlalchemy==2.0.36 (from -r requirements.txt (line 5))
+#41 2.526   Downloading SQLAlchemy-2.0.36-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (9.7 kB)
+#41 2.579 Collecting uvicorn==0.34.0 (from uvicorn[standard]==0.34.0->-r requirements.txt (line 6))
+#41 2.593   Downloading uvicorn-0.34.0-py3-none-any.whl.metadata (6.5 kB)
+#41 2.645 Collecting pypdf==5.1.0 (from -r requirements.txt (line 7))
+#41 2.659   Downloading pypdf-5.1.0-py3-none-any.whl.metadata (7.2 kB)
+#41 2.875 Collecting PyMuPDF==1.24.14 (from -r requirements.txt (line 8))
+#41 2.889   Downloading PyMuPDF-1.24.14-cp39-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (3.4 kB)
+#41 2.923 Collecting pytesseract==0.3.13 (from -r requirements.txt (line 9))
+#41 2.937   Downloading pytesseract-0.3.13-py3-none-any.whl.metadata (11 kB)
+#41 3.167 Collecting Pillow==11.0.0 (from -r requirements.txt (line 10))
+#41 3.181   Downloading pillow-11.0.0-cp311-cp311-manylinux_2_28_x86_64.whl.metadata (9.1 kB)
+#41 3.212 Collecting python-multipart==0.0.20 (from -r requirements.txt (line 11))
+#41 3.226   Downloading python_multipart-0.0.20-py3-none-any.whl.metadata (1.8 kB)
+#41 3.299 Collecting starlette<0.42.0,>=0.40.0 (from fastapi==0.115.6->-r requirements.txt (line 1))
+#41 3.312   Downloading starlette-0.41.3-py3-none-any.whl.metadata (6.0 kB)
+#41 3.394 Collecting typing-extensions>=4.8.0 (from fastapi==0.115.6->-r requirements.txt (line 1))
+#41 3.407   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+#41 3.455 Collecting anyio (from httpx==0.28.1->-r requirements.txt (line 2))
+#41 3.468   Downloading anyio-4.16.0-py3-none-any.whl.metadata (4.7 kB)
+#41 3.506 Collecting certifi (from httpx==0.28.1->-r requirements.txt (line 2))
+#41 3.519   Downloading certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+#41 3.557 Collecting httpcore==1.* (from httpx==0.28.1->-r requirements.txt (line 2))
+#41 3.570   Downloading httpcore-1.0.9-py3-none-any.whl.metadata (21 kB)
+#41 3.606 Collecting idna (from httpx==0.28.1->-r requirements.txt (line 2))
+#41 3.620   Downloading idna-3.20-py3-none-any.whl.metadata (7.2 kB)
+#41 3.708 Collecting annotated-types>=0.6.0 (from pydantic==2.10.4->-r requirements.txt (line 4))
+#41 3.722   Downloading annotated_types-0.8.0-py3-none-any.whl.metadata (15 kB)
+#41 4.603 Collecting pydantic-core==2.27.2 (from pydantic==2.10.4->-r requirements.txt (line 4))
+#41 4.617   Downloading pydantic_core-2.27.2-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (6.6 kB)
+#41 4.900 Collecting greenlet!=0.4.17 (from sqlalchemy==2.0.36->-r requirements.txt (line 5))
+#41 4.913   Downloading greenlet-3.5.6-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (3.8 kB)
+#41 4.961 Collecting click>=7.0 (from uvicorn==0.34.0->uvicorn[standard]==0.34.0->-r requirements.txt (line 6))
+#41 4.975   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+#41 5.000 Collecting h11>=0.8 (from uvicorn==0.34.0->uvicorn[standard]==0.34.0->-r requirements.txt (line 6))
+#41 5.014   Downloading h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+#41 5.030 Requirement already satisfied: packaging>=21.3 in /usr/local/lib/python3.11/site-packages (from pytesseract==0.3.13->-r requirements.txt (line 9)) (26.4)
+#41 5.264 Collecting psycopg-binary==3.2.3 (from psycopg[binary]==3.2.3->-r requirements.txt (line 3))
+#41 5.278   Downloading psycopg_binary-3.2.3-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (2.8 kB)
+#41 5.346 Collecting httptools>=0.6.3 (from uvicorn[standard]==0.34.0->-r requirements.txt (line 6))
+#41 5.360   Downloading httptools-0.9.0-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (3.5 kB)
+#41 5.394 Collecting python-dotenv>=0.13 (from uvicorn[standard]==0.34.0->-r requirements.txt (line 6))
+#41 5.407   Downloading python_dotenv-1.2.4-py3-none-any.whl.metadata (29 kB)
+#41 5.468 Collecting pyyaml>=5.1 (from uvicorn[standard]==0.34.0->-r requirements.txt (line 6))
+#41 5.481   Downloading pyyaml-6.0.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.3 kB)
+#41 5.545 Collecting uvloop!=0.15.0,!=0.15.1,>=0.14.0 (from uvicorn[standard]==0.34.0->-r requirements.txt (line 6))
+#41 5.558   Downloading uvloop-0.23.0-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (5.1 kB)
+#41 5.751 Collecting watchfiles>=0.13 (from uvicorn[standard]==0.34.0->-r requirements.txt (line 6))
+#41 5.765   Downloading watchfiles-1.3.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.9 kB)
+#41 5.931 Collecting websockets>=10.4 (from uvicorn[standard]==0.34.0->-r requirements.txt (line 6))
+#41 5.945   Downloading websockets-17.4-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (6.3 kB)
+#41 6.070 Downloading fastapi-0.115.6-py3-none-any.whl (94 kB)
+#41 6.083    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 94.8/94.8 kB 8.1 MB/s eta 0:00:00
+#41 6.097 Downloading httpx-0.28.1-py3-none-any.whl (73 kB)
+#41 6.100    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 73.5/73.5 kB 55.5 MB/s eta 0:00:00
+#41 6.114 Downloading psycopg-3.2.3-py3-none-any.whl (197 kB)
+#41 6.126    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 197.9/197.9 kB 17.8 MB/s eta 0:00:00
+#41 6.140 Downloading pydantic-2.10.4-py3-none-any.whl (431 kB)
+#41 6.154    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 431.8/431.8 kB 35.8 MB/s eta 0:00:00
+#41 6.168 Downloading SQLAlchemy-2.0.36-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (3.2 MB)
+#41 6.196    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.2/3.2 MB 121.4 MB/s eta 0:00:00
+#41 6.210 Downloading uvicorn-0.34.0-py3-none-any.whl (62 kB)
+#41 6.213    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 62.3/62.3 kB 156.2 MB/s eta 0:00:00
+#41 6.226 Downloading pypdf-5.1.0-py3-none-any.whl (297 kB)
+#41 6.230    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 298.0/298.0 kB 216.5 MB/s eta 0:00:00
+#41 6.244 Downloading PyMuPDF-1.24.14-cp39-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (19.8 MB)
+#41 6.322    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 19.8/19.8 MB 330.8 MB/s eta 0:00:00
+#41 6.336 Downloading pytesseract-0.3.13-py3-none-any.whl (14 kB)
+#41 6.349 Downloading pillow-11.0.0-cp311-cp311-manylinux_2_28_x86_64.whl (4.4 MB)
+#41 6.364    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.4/4.4 MB 339.3 MB/s eta 0:00:00
+#41 6.378 Downloading python_multipart-0.0.20-py3-none-any.whl (24 kB)
+#41 6.392 Downloading httpcore-1.0.9-py3-none-any.whl (78 kB)
+#41 6.395    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 78.8/78.8 kB 188.8 MB/s eta 0:00:00
+#41 6.411 Downloading psycopg_binary-3.2.3-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (4.2 MB)
+#41 6.425    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.2/4.2 MB 322.8 MB/s eta 0:00:00
+#41 6.438 Downloading pydantic_core-2.27.2-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (2.0 MB)
+#41 6.447    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.0/2.0 MB 287.0 MB/s eta 0:00:00
+#41 6.461 Downloading annotated_types-0.8.0-py3-none-any.whl (13 kB)
+#41 6.474 Downloading click-8.5.1-py3-none-any.whl (126 kB)
+#41 6.476    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 126.2/126.2 kB 320.1 MB/s eta 0:00:00
+#41 6.490 Downloading greenlet-3.5.6-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (624 kB)
+#41 6.495    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 624.4/624.4 kB 190.0 MB/s eta 0:00:00
+#41 6.510 Downloading h11-0.16.0-py3-none-any.whl (37 kB)
+#41 6.524 Downloading httptools-0.9.0-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (499 kB)
+#41 6.527    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 499.1/499.1 kB 323.1 MB/s eta 0:00:00
+#41 6.541 Downloading python_dotenv-1.2.4-py3-none-any.whl (23 kB)
+#41 6.556 Downloading pyyaml-6.0.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (828 kB)
+#41 6.562    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 828.0/828.0 kB 207.6 MB/s eta 0:00:00
+#41 6.575 Downloading starlette-0.41.3-py3-none-any.whl (73 kB)
+#41 6.577    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 73.2/73.2 kB 282.6 MB/s eta 0:00:00
+#41 6.590 Downloading anyio-4.16.0-py3-none-any.whl (134 kB)
+#41 6.593    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 134.5/134.5 kB 317.2 MB/s eta 0:00:00
+#41 6.606 Downloading idna-3.20-py3-none-any.whl (69 kB)
+#41 6.608    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 69.6/69.6 kB 297.0 MB/s eta 0:00:00
+#41 6.622 Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+#41 6.623    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 45.6/45.6 kB 248.4 MB/s eta 0:00:00
+#41 6.637 Downloading uvloop-0.23.0-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (4.0 MB)
+#41 6.651    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.0/4.0 MB 320.4 MB/s eta 0:00:00
+#41 6.665 Downloading watchfiles-1.3.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (458 kB)
+#41 6.670    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 458.4/458.4 kB 201.0 MB/s eta 0:00:00
+#41 6.684 Downloading websockets-17.4-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (226 kB)
+#41 6.686    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 226.0/226.0 kB 309.2 MB/s eta 0:00:00
+#41 6.700 Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+#41 6.702    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 127.9/127.9 kB 293.0 MB/s eta 0:00:00
+#41 6.936 Installing collected packages: websockets, uvloop, typing-extensions, pyyaml, python-multipart, python-dotenv, pypdf, PyMuPDF, psycopg-binary, Pillow, idna, httptools, h11, greenlet, click, certifi, annotated-types, uvicorn, sqlalchemy, pytesseract, pydantic-core, psycopg, httpcore, anyio, watchfiles, starlette, pydantic, httpx, fastapi
+#41 ...
+
+#42 [telegram-bot 6/9] RUN pip install --no-cache-dir -r requirements.txt -r backend-requirements.txt
+#42 8.146 Collecting websockets>=10.4 (from uvicorn[standard]==0.34.0->-r requirements.txt (line 15))
+#42 8.162   Downloading websockets-17.4-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (6.3 kB)
+#42 8.243 Collecting importlib-metadata<8.8.0,>=6.0 (from opentelemetry-api==1.38.0->opentelemetry-sdk==1.38.0->-r requirements.txt (line 11))
+#42 8.260   Downloading importlib_metadata-8.7.1-py3-none-any.whl.metadata (4.7 kB)
+#42 8.480 Collecting protobuf<7.0,>=5.0 (from opentelemetry-proto==1.38.0->opentelemetry-exporter-otlp-proto-http==1.38.0->-r requirements.txt (line 12))
+#42 8.496   Downloading protobuf-6.33.6-cp39-abi3-manylinux2014_x86_64.whl.metadata (593 bytes)
+#42 8.572 Collecting aiohappyeyeballs>=2.5.0 (from aiohttp<3.15,>=3.9.0->aiogram==3.31.0->-r requirements.txt (line 1))
+#42 8.588   Downloading aiohappyeyeballs-2.7.1-py3-none-any.whl.metadata (5.9 kB)
+#42 8.614 Collecting aiosignal>=1.4.0 (from aiohttp<3.15,>=3.9.0->aiogram==3.31.0->-r requirements.txt (line 1))
+#42 8.629   Downloading aiosignal-1.4.0-py3-none-any.whl.metadata (3.7 kB)
+#42 8.662 Collecting attrs>=17.3.0 (from aiohttp<3.15,>=3.9.0->aiogram==3.31.0->-r requirements.txt (line 1))
+#42 8.678   Downloading attrs-26.1.0-py3-none-any.whl.metadata (8.8 kB)
+#42 8.767 Collecting frozenlist>=1.1.1 (from aiohttp<3.15,>=3.9.0->aiogram==3.31.0->-r requirements.txt (line 1))
+#42 8.783   Downloading frozenlist-1.8.0-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (20 kB)
+#42 9.270 Collecting multidict<8.0,>=4.5 (from aiohttp<3.15,>=3.9.0->aiogram==3.31.0->-r requirements.txt (line 1))
+#42 9.286   Downloading multidict-7.2.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (6.1 kB)
+#42 9.381 Collecting propcache>=0.2.0 (from aiohttp<3.15,>=3.9.0->aiogram==3.31.0->-r requirements.txt (line 1))
+#42 9.396   Downloading propcache-0.5.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (25 kB)
+#42 9.732 Collecting yarl<2.0,>=1.25.1 (from aiohttp<3.15,>=3.9.0->aiogram==3.31.0->-r requirements.txt (line 1))
+#42 9.748   Downloading yarl-1.25.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (111 kB)
+#42 9.765      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 111.6/111.6 kB 6.8 MB/s eta 0:00:00
+#42 10.05 Collecting charset_normalizer<4,>=2 (from requests~=2.7->opentelemetry-exporter-otlp-proto-http==1.38.0->-r requirements.txt (line 12))
+#42 10.06   Downloading charset_normalizer-3.5.3-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (43 kB)
+#42 10.06      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 43.3/43.3 kB 198.4 MB/s eta 0:00:00
+#42 10.13 Collecting urllib3<3,>=1.26 (from requests~=2.7->opentelemetry-exporter-otlp-proto-http==1.38.0->-r requirements.txt (line 12))
+#42 10.14   Downloading urllib3-2.8.0-py3-none-any.whl.metadata (7.4 kB)
+#42 10.35 Collecting zipp>=3.20 (from importlib-metadata<8.8.0,>=6.0->opentelemetry-api==1.38.0->opentelemetry-sdk==1.38.0->-r requirements.txt (line 11))
+#42 10.37   Downloading zipp-4.1.2-py3-none-any.whl.metadata (3.6 kB)
+#42 10.48 Downloading aiogram-3.31.0-py3-none-any.whl (859 kB)
+#42 10.51    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 859.1/859.1 kB 28.6 MB/s eta 0:00:00
+#42 10.53 Downloading httpx-0.28.1-py3-none-any.whl (73 kB)
+#42 10.53    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 73.5/73.5 kB 262.6 MB/s eta 0:00:00
+#42 10.54 Downloading SQLAlchemy-2.0.36-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (3.2 MB)
+#42 10.58    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.2/3.2 MB 113.8 MB/s eta 0:00:00
+#42 10.59 Downloading aiosqlite-0.20.0-py3-none-any.whl (15 kB)
+#42 10.61 Downloading asyncpg-0.30.0-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (3.1 MB)
+#42 10.64    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.1/3.1 MB 152.9 MB/s eta 0:00:00
+#42 10.66 Downloading pypdf-5.1.0-py3-none-any.whl (297 kB)
+#42 10.66    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 298.0/298.0 kB 315.5 MB/s eta 0:00:00
+#42 10.67 Downloading tzdata-2026.1-py2.py3-none-any.whl (348 kB)
+#42 10.68    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 349.0/349.0 kB 234.5 MB/s eta 0:00:00
+#42 10.69 Downloading pytest-8.3.4-py3-none-any.whl (343 kB)
+#42 ...
+
+#41 [backend 5/6] RUN pip install --no-cache-dir -r requirements.txt
+#41 10.30 Successfully installed Pillow-11.0.0 PyMuPDF-1.24.14 annotated-types-0.8.0 anyio-4.16.0 certifi-2026.11.20 click-8.5.1 fastapi-0.115.6 greenlet-3.5.6 h11-0.16.0 httpcore-1.0.9 httptools-0.9.0 httpx-0.28.1 idna-3.20 psycopg-3.2.3 psycopg-binary-3.2.3 pydantic-2.10.4 pydantic-core-2.27.2 pypdf-5.1.0 pytesseract-0.3.13 python-dotenv-1.2.4 python-multipart-0.0.20 pyyaml-6.0.4 sqlalchemy-2.0.36 starlette-0.41.3 typing-extensions-4.16.0 uvicorn-0.34.0 uvloop-0.23.0 watchfiles-1.3.0 websockets-17.4
+#41 10.30 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+#41 10.41 
+#41 10.41 [notice] A new release of pip is available: 24.0 -> 26.3
+#41 10.41 [notice] To update, run: pip install --upgrade pip
+#41 DONE 11.2s
+
+#43 [backend 6/6] COPY . /app/backend
+#43 DONE 0.0s
+
+#42 [telegram-bot 6/9] RUN pip install --no-cache-dir -r requirements.txt -r backend-requirements.txt
+#42 10.70    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 343.1/343.1 kB 246.3 MB/s eta 0:00:00
+#42 10.71 Downloading pytest_asyncio-0.25.0-py3-none-any.whl (19 kB)
+#42 10.73 Downloading prometheus_client-0.21.1-py3-none-any.whl (54 kB)
+#42 10.73    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 54.7/54.7 kB 260.4 MB/s eta 0:00:00
+#42 10.75 Downloading opentelemetry_sdk-1.38.0-py3-none-any.whl (132 kB)
+#42 10.75    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 132.3/132.3 kB 282.8 MB/s eta 0:00:00
+#42 10.76 Downloading opentelemetry_exporter_otlp_proto_http-1.38.0-py3-none-any.whl (19 kB)
+#42 10.78 Downloading fastapi-0.115.6-py3-none-any.whl (94 kB)
+#42 10.78    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 94.8/94.8 kB 184.1 MB/s eta 0:00:00
+#42 10.80 Downloading uvicorn-0.34.0-py3-none-any.whl (62 kB)
+#42 10.80    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 62.3/62.3 kB 194.4 MB/s eta 0:00:00
+#42 10.82 Downloading psycopg-3.2.3-py3-none-any.whl (197 kB)
+#42 10.82    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 197.9/197.9 kB 234.2 MB/s eta 0:00:00
+#42 10.84 Downloading pydantic-2.10.4-py3-none-any.whl (431 kB)
+#42 10.84    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 431.8/431.8 kB 209.6 MB/s eta 0:00:00
+#42 10.86 Downloading PyMuPDF-1.24.14-cp39-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (19.8 MB)
+#42 10.97    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 19.8/19.8 MB 223.9 MB/s eta 0:00:00
+#42 10.98 Downloading pytesseract-0.3.13-py3-none-any.whl (14 kB)
+#42 11.00 Downloading pillow-11.0.0-cp311-cp311-manylinux_2_28_x86_64.whl (4.4 MB)
+#42 11.02    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.4/4.4 MB 256.5 MB/s eta 0:00:00
+#42 11.03 Downloading python_multipart-0.0.20-py3-none-any.whl (24 kB)
+#42 11.05 Downloading httpcore-1.0.9-py3-none-any.whl (78 kB)
+#42 11.05    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 78.8/78.8 kB 264.1 MB/s eta 0:00:00
+#42 11.07 Downloading opentelemetry_api-1.38.0-py3-none-any.whl (65 kB)
+#42 11.07    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 65.9/65.9 kB 190.5 MB/s eta 0:00:00
+#42 11.09 Downloading opentelemetry_exporter_otlp_proto_common-1.38.0-py3-none-any.whl (18 kB)
+#42 11.11 Downloading opentelemetry_proto-1.38.0-py3-none-any.whl (72 kB)
+#42 11.11    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 72.5/72.5 kB 148.7 MB/s eta 0:00:00
+#42 11.13 Downloading opentelemetry_semantic_conventions-0.59b0-py3-none-any.whl (207 kB)
+#42 11.13    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 208.0/208.0 kB 229.3 MB/s eta 0:00:00
+#42 11.15 Downloading psycopg_binary-3.2.3-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (4.2 MB)
+#42 11.17    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.2/4.2 MB 256.9 MB/s eta 0:00:00
+#42 11.18 Downloading pydantic_core-2.27.2-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (2.0 MB)
+#42 11.20    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.0/2.0 MB 170.4 MB/s eta 0:00:00
+#42 11.22 Downloading aiofiles-25.1.0-py3-none-any.whl (14 kB)
+#42 11.23 Downloading aiohttp-3.14.5-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (1.9 MB)
+#42 11.24    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.9/1.9 MB 261.5 MB/s eta 0:00:00
+#42 11.26 Downloading annotated_types-0.8.0-py3-none-any.whl (13 kB)
+#42 11.27 Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+#42 11.27    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 127.9/127.9 kB 229.5 MB/s eta 0:00:00
+#42 11.29 Downloading click-8.5.1-py3-none-any.whl (126 kB)
+#42 11.29    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 126.2/126.2 kB 168.6 MB/s eta 0:00:00
+#42 11.31 Downloading googleapis_common_protos-1.76.0-py3-none-any.whl (307 kB)
+#42 11.31    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 307.7/307.7 kB 334.6 MB/s eta 0:00:00
+#42 11.33 Downloading greenlet-3.5.6-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (624 kB)
+#42 11.33    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 624.4/624.4 kB 291.4 MB/s eta 0:00:00
+#42 11.35 Downloading h11-0.16.0-py3-none-any.whl (37 kB)
+#42 11.36 Downloading httptools-0.9.0-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (499 kB)
+#42 11.37    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 499.1/499.1 kB 299.5 MB/s eta 0:00:00
+#42 11.38 Downloading magic_filter-1.0.12-py3-none-any.whl (11 kB)
+#42 11.40 Downloading pluggy-1.7.0-py3-none-any.whl (27 kB)
+#42 11.42 Downloading python_dotenv-1.2.4-py3-none-any.whl (23 kB)
+#42 11.43 Downloading pyyaml-6.0.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (828 kB)
+#42 11.44    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 828.0/828.0 kB 324.8 MB/s eta 0:00:00
+#42 11.45 Downloading requests-2.34.2-py3-none-any.whl (73 kB)
+#42 11.45    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 73.1/73.1 kB 181.9 MB/s eta 0:00:00
+#42 11.47 Downloading idna-3.20-py3-none-any.whl (69 kB)
+#42 11.47    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 69.6/69.6 kB 215.1 MB/s eta 0:00:00
+#42 11.49 Downloading starlette-0.41.3-py3-none-any.whl (73 kB)
+#42 11.49    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 73.2/73.2 kB 215.6 MB/s eta 0:00:00
+#42 11.51 Downloading anyio-4.16.0-py3-none-any.whl (134 kB)
+#42 11.51    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 134.5/134.5 kB 282.7 MB/s eta 0:00:00
+#42 11.53 Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+#42 11.53    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 45.6/45.6 kB 253.2 MB/s eta 0:00:00
+#42 11.54 Downloading uvloop-0.23.0-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (4.0 MB)
+#42 11.56    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.0/4.0 MB 265.6 MB/s eta 0:00:00
+#42 11.58 Downloading watchfiles-1.3.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (458 kB)
+#42 11.58    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 458.4/458.4 kB 216.1 MB/s eta 0:00:00
+#42 11.60 Downloading websockets-17.4-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (226 kB)
+#42 11.60    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 226.0/226.0 kB 195.4 MB/s eta 0:00:00
+#42 11.62 Downloading iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+#42 11.63 Downloading aiohappyeyeballs-2.7.1-py3-none-any.whl (15 kB)
+#42 11.65 Downloading aiosignal-1.4.0-py3-none-any.whl (7.5 kB)
+#42 11.66 Downloading attrs-26.1.0-py3-none-any.whl (67 kB)
+#42 11.67    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 67.5/67.5 kB 278.6 MB/s eta 0:00:00
+#42 11.68 Downloading charset_normalizer-3.5.3-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (263 kB)
+#42 11.68    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 263.4/263.4 kB 238.0 MB/s eta 0:00:00
+#42 11.70 Downloading frozenlist-1.8.0-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (231 kB)
+#42 11.71    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 231.1/231.1 kB 146.7 MB/s eta 0:00:00
+#42 11.73 Downloading importlib_metadata-8.7.1-py3-none-any.whl (27 kB)
+#42 11.74 Downloading multidict-7.2.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (510 kB)
+#42 11.74    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 510.1/510.1 kB 337.9 MB/s eta 0:00:00
+#42 11.76 Downloading propcache-0.5.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (235 kB)
+#42 11.76    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 235.4/235.4 kB 303.9 MB/s eta 0:00:00
+#42 11.78 Downloading protobuf-6.33.6-cp39-abi3-manylinux2014_x86_64.whl (323 kB)
+#42 11.78    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 323.4/323.4 kB 320.7 MB/s eta 0:00:00
+#42 11.80 Downloading urllib3-2.8.0-py3-none-any.whl (135 kB)
+#42 11.80    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 135.7/135.7 kB 196.3 MB/s eta 0:00:00
+#42 11.82 Downloading yarl-1.25.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (117 kB)
+#42 11.82    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 117.7/117.7 kB 63.3 MB/s eta 0:00:00
+#42 11.84 Downloading zipp-4.1.2-py3-none-any.whl (10 kB)
+#42 12.34 Installing collected packages: zipp, websockets, uvloop, urllib3, tzdata, typing-extensions, pyyaml, python-multipart, python-dotenv, pypdf, PyMuPDF, psycopg-binary, protobuf, propcache, prometheus-client, pluggy, Pillow, multidict, magic-filter, iniconfig, idna, httptools, h11, greenlet, frozenlist, click, charset_normalizer, certifi, attrs, asyncpg, annotated-types, aiohappyeyeballs, aiofiles, yarl, uvicorn, SQLAlchemy, requests, pytest, pytesseract, pydantic-core, psycopg, opentelemetry-proto, importlib-metadata, httpcore, googleapis-common-protos, anyio, aiosqlite, aiosignal, watchfiles, starlette, pytest-asyncio, pydantic, opentelemetry-exporter-otlp-proto-common, opentelemetry-api, httpx, aiohttp, opentelemetry-semantic-conventions, fastapi, aiogram, opentelemetry-sdk, opentelemetry-exporter-otlp-proto-http
+#42 19.41 Successfully installed Pillow-11.0.0 PyMuPDF-1.24.14 SQLAlchemy-2.0.36 aiofiles-25.1.0 aiogram-3.31.0 aiohappyeyeballs-2.7.1 aiohttp-3.14.5 aiosignal-1.4.0 aiosqlite-0.20.0 annotated-types-0.8.0 anyio-4.16.0 asyncpg-0.30.0 attrs-26.1.0 certifi-2026.11.20 charset_normalizer-3.5.3 click-8.5.1 fastapi-0.115.6 frozenlist-1.8.0 googleapis-common-protos-1.76.0 greenlet-3.5.6 h11-0.16.0 httpcore-1.0.9 httptools-0.9.0 httpx-0.28.1 idna-3.20 importlib-metadata-8.7.1 iniconfig-2.3.1 magic-filter-1.0.12 multidict-7.2.1 opentelemetry-api-1.38.0 opentelemetry-exporter-otlp-proto-common-1.38.0 opentelemetry-exporter-otlp-proto-http-1.38.0 opentelemetry-proto-1.38.0 opentelemetry-sdk-1.38.0 opentelemetry-semantic-conventions-0.59b0 pluggy-1.7.0 prometheus-client-0.21.1 propcache-0.5.4 protobuf-6.33.6 psycopg-3.2.3 psycopg-binary-3.2.3 pydantic-2.10.4 pydantic-core-2.27.2 pypdf-5.1.0 pytesseract-0.3.13 pytest-8.3.4 pytest-asyncio-0.25.0 python-dotenv-1.2.4 python-multipart-0.0.20 pyyaml-6.0.4 requests-2.34.2 starlette-0.41.3 typing-extensions-4.16.0 tzdata-2026.1 urllib3-2.8.0 uvicorn-0.34.0 uvloop-0.23.0 watchfiles-1.3.0 websockets-17.4 yarl-1.25.1 zipp-4.1.2
+#42 ...
+
+#44 [backend] exporting to image
+#44 exporting layers 6.9s done
+#44 exporting manifest sha256:5a874e52f31047881cebe472e4c66d1385712887e3f9ce2353553e9c33fbbfb2 done
+#44 exporting config sha256:b25f833292add3a80cd94177241a713235b3606ae6d350372363fc93b121c716 done
+#44 exporting attestation manifest sha256:4fff511e8b53c6a00a3813833bb414cf2972c710dc98889e37e6cfceb961a9dc done
+#44 exporting manifest list sha256:96dceb90d5f5402b9767e4cf69f9cd3cb3d65efadabaa0afc6124d5ac8ec700a done
+#44 naming to docker.io/library/own_final-backend:latest done
+#44 unpacking to docker.io/library/own_final-backend:latest 1.8s done
+#44 DONE 8.7s
+
+#45 [backend] resolving provenance for metadata file
+#45 DONE 0.0s
+
+#42 [telegram-bot 6/9] RUN pip install --no-cache-dir -r requirements.txt -r backend-requirements.txt
+#42 19.41 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+#42 19.55 
+#42 19.55 [notice] A new release of pip is available: 24.0 -> 26.3
+#42 19.55 [notice] To update, run: pip install --upgrade pip
+#42 DONE 21.4s
+
+#46 [telegram-bot 7/9] COPY telegram_bot /app/telegram_bot
+#46 DONE 0.1s
+
+#47 [telegram-bot 8/9] COPY bot /app/bot
+#47 DONE 0.0s
+
+#48 [telegram-bot 9/9] COPY backend /app/backend
+#48 DONE 0.0s
+
+#49 [telegram-bot] exporting to image
+#49 exporting layers 7.7s done
+#49 exporting manifest sha256:1bbbff5e2caa41395ed0c8bbb338ade38180fd229106a31671e047392eadfd01 done
+#49 exporting config sha256:1b9a7614244e099cf7677431075b9a7ab18eb72dde34c7236403899d9bc876ab done
+#49 exporting attestation manifest sha256:6554ae2bfa924c37d8e75d7c7ffa72e8e71e99c982e914f02b7577be972af7e5 done
+#49 exporting manifest list sha256:0e61239ea3183ee3d0e986e230efbf34b0c760d962a9d1d3fb02c239f6e77e2e done
+#49 naming to docker.io/library/own_final-telegram-bot:latest done
+#49 unpacking to docker.io/library/own_final-telegram-bot:latest
+#49 unpacking to docker.io/library/own_final-telegram-bot:latest 2.3s done
+#49 DONE 10.1s
+
+#50 [telegram-bot] resolving provenance for metadata file
+#50 DONE 0.0s
+ Image own_final-frontend Built 
+ Image own_final-telegram-bot Built 
+ Image own_final-tracing Built 
+ Image own_final-ai-service Built 
+ Image own_final-backend Built 
+ Network own_final_edge Creating 
+ Network own_final_edge Created 
+ Network own_final_egress Creating 
+ Network own_final_egress Created 
+ Network own_final_internal Creating 
+ Network own_final_internal Created 
+ Volume own_final_loki-data Creating 
+ Volume own_final_loki-data Created 
+ Volume own_final_traces Creating 
+ Volume own_final_traces Created 
+ Volume own_final_prometheus-data Creating 
+ Volume own_final_prometheus-data Created 
+ Volume own_final_grafana-data Creating 
+ Volume own_final_grafana-data Created 
+ Volume own_final_postgres-data Creating 
+ Volume own_final_postgres-data Created 
+ Container own_final-autoheal-1 Creating 
+ Container own_final-ai-service-1 Creating 
+ Container own_final-loki-1 Creating 
+ Container own_final-postgres-1 Creating 
+ Container own_final-tracing-1 Creating 
+ Container own_final-autoheal-1 Created 
+ Container own_final-ai-service-1 Created 
+ Container own_final-tracing-1 Created 
+ Container own_final-loki-1 Created 
+ Container own_final-promtail-1 Creating 
+ Container own_final-postgres-1 Created 
+ Container own_final-backend-1 Creating 
+ Container own_final-promtail-1 Created 
+ Container own_final-backend-1 Created 
+ Container own_final-frontend-1 Creating 
+ Container own_final-telegram-bot-1 Creating 
+ Container own_final-prometheus-1 Creating 
+ Container own_final-prometheus-1 Created 
+ Container own_final-frontend-1 Created 
+ Container own_final-grafana-1 Creating 
+ Container own_final-telegram-bot-1 Created 
+ Container own_final-grafana-1 Created 
+ Container own_final-ai-service-1 Starting 
+ Container own_final-loki-1 Starting 
+ Container own_final-tracing-1 Starting 
+ Container own_final-postgres-1 Starting 
+ Container own_final-autoheal-1 Starting 
+ Container own_final-autoheal-1 Started 
+ Container own_final-postgres-1 Started 
+ Container own_final-loki-1 Started 
+ Container own_final-promtail-1 Starting 
+ Container own_final-tracing-1 Started 
+ Container own_final-ai-service-1 Started 
+ Container own_final-ai-service-1 Waiting 
+ Container own_final-postgres-1 Waiting 
+ Container own_final-promtail-1 Started 
+ Container own_final-postgres-1 Healthy 
+ Container own_final-ai-service-1 Healthy 
+ Container own_final-backend-1 Starting 
+ Container own_final-backend-1 Started 
+ Container own_final-backend-1 Waiting 
+ Container own_final-postgres-1 Waiting 
+ Container own_final-backend-1 Waiting 
+ Container own_final-backend-1 Waiting 
+ Container own_final-postgres-1 Healthy 
+ Container own_final-backend-1 Healthy 
+ Container own_final-backend-1 Healthy 
+ Container own_final-prometheus-1 Starting 
+ Container own_final-backend-1 Healthy 
+ Container own_final-telegram-bot-1 Starting 
+ Container own_final-frontend-1 Starting 
+ Container own_final-frontend-1 Started 
+ Container own_final-prometheus-1 Started 
+ Container own_final-grafana-1 Starting 
+ Container own_final-telegram-bot-1 Started 
+ Container own_final-grafana-1 Started 
+ Container own_final-autoheal-1 Waiting 
+ Container own_final-prometheus-1 Waiting 
+ Container own_final-ai-service-1 Waiting 
+ Container own_final-telegram-bot-1 Waiting 
+ Container own_final-promtail-1 Waiting 
+ Container own_final-tracing-1 Waiting 
+ Container own_final-grafana-1 Waiting 
+ Container own_final-postgres-1 Waiting 
+ Container own_final-backend-1 Waiting 
+ Container own_final-frontend-1 Waiting 
+ Container own_final-loki-1 Waiting 
+ Container own_final-loki-1 Healthy 
+ Container own_final-tracing-1 Healthy 
+ Container own_final-ai-service-1 Healthy 
+ Container own_final-backend-1 Healthy 
+ Container own_final-autoheal-1 Healthy 
+ Container own_final-promtail-1 Healthy 
+ Container own_final-grafana-1 Healthy 
+ Container own_final-postgres-1 Healthy 
+ Container own_final-prometheus-1 Healthy 
+ Container own_final-frontend-1 Healthy 
+ Container own_final-telegram-bot-1 Healthy 

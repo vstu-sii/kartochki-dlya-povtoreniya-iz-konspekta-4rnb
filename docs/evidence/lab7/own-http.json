@@ -1,0 +1,92 @@
+{
+  "checked_at": "2026-11-29T09:43:28.413446+00:00",
+  "source_sha": "e2c808e6a8a032c198020c8e825f3a4f7654711a",
+  "mode": "deterministic SQLite isolated process, fresh venv; Docker not tested",
+  "checks": [
+    {
+      "method": "GET",
+      "path": "/",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/health",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/openapi.json",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "path": "/v1/ai/card-sets",
+      "status": 201,
+      "body": {
+        "card_set_id": "set_d1799e58131e4a639acea7b956ca6424",
+        "title": "Карточки по загруженному материалу",
+        "model": "deterministic-grounded-v2",
+        "prompt_version": "cards-v2.3",
+        "fallback_used": false,
+        "trace_id": "tr_57fb2acb077d44d8bbfce707fba22371",
+        "latency_ms": 2,
+        "usage": {
+          "input_tokens": 281,
+          "output_tokens": 505
+        },
+        "cards": [
+          {
+            "card_id": "card_fd18eed98c404109a99be1b351a399c4",
+            "question": "Что говорится в материале о «Поток — единица исполнения программы»?",
+            "reference_answer": "Поток — единица исполнения программы.",
+            "source_page": 1,
+            "source_quote": "Поток — единица исполнения программы.",
+            "difficulty": "basic"
+          },
+          {
+            "card_id": "card_eabb1595c5b54ec7a988c484430abef8",
+            "question": "Что говорится в материале о «Потоки одного процесса используют общую память»?",
+            "reference_answer": "Потоки одного процесса используют общую память.",
+            "source_page": 1,
+            "source_quote": "Потоки одного процесса используют общую память.",
+            "difficulty": "basic"
+          },
+          {
+            "card_id": "card_a75b6619185d49508f3a14a41d13ee56",
+            "question": "Что говорится в материале о «Мьютекс защищает критическую секцию»?",
+            "reference_answer": "Мьютекс защищает критическую секцию.",
+            "source_page": 1,
+            "source_quote": "Мьютекс защищает критическую секцию.",
+            "difficulty": "intermediate"
+          },
+          {
+            "card_id": "card_f77a88ba0170445eab5416accb44a0e7",
+            "question": "Что говорится в материале о «Семафор ограничивает число одновременных операций»?",
+            "reference_answer": "Семафор ограничивает число одновременных операций.",
+            "source_page": 1,
+            "source_quote": "Семафор ограничивает число одновременных операций.",
+            "difficulty": "intermediate"
+          },
+          {
+            "card_id": "card_01eb177ff3e64b1e9f1912820f3ab64c",
+            "question": "Что говорится в материале о «Гонка данных возникает при несогласованном доступе к общей памяти»?",
+            "reference_answer": "Гонка данных возникает при несогласованном доступе к общей памяти.",
+            "source_page": 1,
+            "source_quote": "Гонка данных возникает при несогласованном доступе к общей памяти.",
+            "difficulty": "intermediate"
+          }
+        ],
+        "fallback_reason": null,
+        "validation_error": null,
+        "provider_usage": null
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/v1/ai/card-sets/<id>",
+      "status": 404,
+      "same_id": false
+    }
+  ],
+  "startup_seconds": 10.687
+}

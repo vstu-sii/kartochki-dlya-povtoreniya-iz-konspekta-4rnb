@@ -1,0 +1,419 @@
+ Image postgres:16-alpine Pulling 
+ Image postgres:16-alpine Pulling 
+ Image nginx:1.27-alpine Pulling 
+ 98e9a0326760 Pulling fs layer 0B
+ 6cedc56424d1 Pulling fs layer 0B
+ 8e5860b895ab Pulling fs layer 0B
+ 59b353deb50e Pulling fs layer 0B
+ cc382d912eb7 Pulling fs layer 0B
+ b9f6a8f632b2 Pulling fs layer 0B
+ 7a36a4ed4172 Pulling fs layer 0B
+ 881fc932939e Pulling fs layer 0B
+ 576cb8ef4643 Pulling fs layer 0B
+ 47714f1b82c2 Pulling fs layer 0B
+ f18232174bc9 Pulling fs layer 0B
+ 81bd8ed7ec67 Pulling fs layer 0B
+ 39c2ddfd6010 Pulling fs layer 0B
+ 197eb75867ef Pulling fs layer 0B
+ d7e507024086 Pulling fs layer 0B
+ 34a64644b756 Pulling fs layer 0B
+ 61ca4f733c80 Pulling fs layer 0B
+ b464cfdf2a63 Pulling fs layer 0B
+ b464cfdf2a63 Download complete 0B
+ 59b353deb50e Download complete 0B
+ 7a36a4ed4172 Download complete 0B
+ cc382d912eb7 Download complete 0B
+ 881fc932939e Downloading 2.097MB
+ 6cedc56424d1 Download complete 0B
+ 98e9a0326760 Pulling fs layer 0B
+ 59b353deb50e Pulling fs layer 0B
+ 47714f1b82c2 Pulling fs layer 0B
+ 6cedc56424d1 Pulling fs layer 0B
+ 576cb8ef4643 Pulling fs layer 0B
+ 8e5860b895ab Pulling fs layer 0B
+ 7a36a4ed4172 Pulling fs layer 0B
+ cc382d912eb7 Pulling fs layer 0B
+ b9f6a8f632b2 Pulling fs layer 0B
+ 881fc932939e Pulling fs layer 0B
+ 576cb8ef4643 Downloading 5.243MB
+ b9f6a8f632b2 Download complete 0B
+ 8e5860b895ab Download complete 0B
+ 881fc932939e Download complete 0B
+ 197eb75867ef Download complete 0B
+ 881fc932939e Download complete 0B
+ 98e9a0326760 Download complete 0B
+ 8e5860b895ab Download complete 0B
+ 34a64644b756 Download complete 0B
+ 61ca4f733c80 Downloading 1.049MB
+ f18232174bc9 Download complete 0B
+ 98e9a0326760 Download complete 0B
+ 47714f1b82c2 Download complete 0B
+ d7e507024086 Download complete 0B
+ cc382d912eb7 Download complete 0B
+ 576cb8ef4643 Downloading 5.243MB
+ 81bd8ed7ec67 Download complete 0B
+ 39c2ddfd6010 Downloading 8.389MB
+ 6cedc56424d1 Download complete 0B
+ 47714f1b82c2 Download complete 0B
+ 7a36a4ed4172 Download complete 0B
+ b9f6a8f632b2 Download complete 0B
+ 59b353deb50e Download complete 0B
+ f18232174bc9 Extracting 1B
+ 881fc932939e Extracting 1B
+ 881fc932939e Extracting 1B
+ 576cb8ef4643 Downloading 20.97MB
+ 576cb8ef4643 Downloading 20.97MB
+ 02682a6b40e8 Download complete 0B
+ dada3b93fb98 Downloading 598kB
+ 61ca4f733c80 Download complete 0B
+ 39c2ddfd6010 Download complete 0B
+ 881fc932939e Extracting 1B
+ f18232174bc9 Extracting 1B
+ 881fc932939e Extracting 1B
+ 02682a6b40e8 Download complete 0B
+ 2a84448aca9c Download complete 0B
+ 576cb8ef4643 Downloading 38.8MB
+ dada3b93fb98 Download complete 0B
+ 576cb8ef4643 Downloading 38.8MB
+ 59b353deb50e Extracting 1B
+ dada3b93fb98 Download complete 0B
+ 6cedc56424d1 Pull complete 0B
+ 881fc932939e Pull complete 0B
+ f18232174bc9 Pull complete 0B
+ 881fc932939e Pull complete 0B
+ 6cedc56424d1 Pull complete 0B
+ 7a36a4ed4172 Extracting 1B
+ 59b353deb50e Pull complete 0B
+ 576cb8ef4643 Downloading 55.57MB
+ 9261b9aff737 Download complete 0B
+ 576cb8ef4643 Downloading 55.57MB
+ 59b353deb50e Pull complete 0B
+ 7a36a4ed4172 Pull complete 0B
+ cc382d912eb7 Pull complete 0B
+ cc382d912eb7 Pull complete 0B
+ 7a36a4ed4172 Pull complete 0B
+ 61ca4f733c80 Extracting 1B
+ 576cb8ef4643 Downloading 79.69MB
+ 576cb8ef4643 Downloading 79.69MB
+ b464cfdf2a63 Pull complete 0B
+ d7e507024086 Extracting 1B
+ 61ca4f733c80 Pull complete 0B
+ 576cb8ef4643 Downloading 110.1MB
+ 576cb8ef4643 Downloading 110.1MB
+ 197eb75867ef Pull complete 0B
+ 34a64644b756 Pull complete 0B
+ d7e507024086 Pull complete 0B
+ 81bd8ed7ec67 Pull complete 0B
+ 39c2ddfd6010 Extracting 1B
+ 576cb8ef4643 Download complete 0B
+ 576cb8ef4643 Download complete 0B
+ 39c2ddfd6010 Extracting 1B
+ 576cb8ef4643 Extracting 1B
+ 576cb8ef4643 Extracting 1B
+ 39c2ddfd6010 Extracting 1B
+ 576cb8ef4643 Extracting 1B
+ 576cb8ef4643 Extracting 1B
+ 39c2ddfd6010 Extracting 1B
+ 576cb8ef4643 Extracting 1B
+ 576cb8ef4643 Extracting 1B
+ 39c2ddfd6010 Pull complete 0B
+ Image nginx:1.27-alpine Pulled 
+ 576cb8ef4643 Extracting 1B
+ 576cb8ef4643 Extracting 1B
+ 576cb8ef4643 Extracting 1B
+ 576cb8ef4643 Extracting 1B
+ 576cb8ef4643 Extracting 1B
+ 576cb8ef4643 Extracting 1B
+ 576cb8ef4643 Extracting 1B
+ 576cb8ef4643 Extracting 1B
+ 576cb8ef4643 Extracting 1B
+ 576cb8ef4643 Extracting 1B
+ 576cb8ef4643 Extracting 1B
+ 576cb8ef4643 Extracting 1B
+ 576cb8ef4643 Extracting 1B
+ 576cb8ef4643 Extracting 1B
+ 576cb8ef4643 Extracting 1B
+ 576cb8ef4643 Extracting 1B
+ 576cb8ef4643 Extracting 2B
+ 576cb8ef4643 Extracting 2B
+ 576cb8ef4643 Extracting 2B
+ 576cb8ef4643 Extracting 2B
+ 576cb8ef4643 Extracting 2B
+ 576cb8ef4643 Extracting 2B
+ 576cb8ef4643 Extracting 2B
+ 576cb8ef4643 Extracting 2B
+ 576cb8ef4643 Extracting 2B
+ 576cb8ef4643 Extracting 2B
+ 576cb8ef4643 Extracting 2B
+ 576cb8ef4643 Extracting 2B
+ 576cb8ef4643 Extracting 2B
+ 576cb8ef4643 Extracting 2B
+ 576cb8ef4643 Extracting 2B
+ 576cb8ef4643 Extracting 2B
+ 576cb8ef4643 Extracting 2B
+ 576cb8ef4643 Extracting 2B
+ 576cb8ef4643 Extracting 2B
+ 576cb8ef4643 Extracting 3B
+ 576cb8ef4643 Extracting 3B
+ 576cb8ef4643 Extracting 3B
+ 8e5860b895ab Pull complete 0B
+ b9f6a8f632b2 Pull complete 0B
+ 98e9a0326760 Pull complete 0B
+ 8e5860b895ab Pull complete 0B
+ 47714f1b82c2 Pull complete 0B
+ 98e9a0326760 Pull complete 0B
+ b9f6a8f632b2 Pull complete 0B
+ 47714f1b82c2 Pull complete 0B
+ 576cb8ef4643 Pull complete 0B
+ 576cb8ef4643 Pull complete 0B
+ Image postgres:16-alpine Pulled 
+ Image postgres:16-alpine Pulled 
+ Image peer_readme-triage-store Building 
+ Image peer_readme-ai Building 
+ Image peer_readme-llm-adapter Building 
+ Image peer_readme-helpdesk-adapter Building 
+ Image peer_readme-knowledge Building 
+ Image peer_readme-event-ingress Building 
+ Image peer_readme-backend Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 4.61kB done
+#1 DONE 0.0s
+
+#2 [ai internal] load build definition from Dockerfile
+#2 transferring dockerfile: 136B 0.0s done
+#2 DONE 0.0s
+
+#3 [knowledge internal] load build definition from Dockerfile
+#3 transferring dockerfile: 136B 0.0s done
+#3 DONE 0.0s
+
+#4 [triage-store internal] load metadata for docker.io/library/python:3.12-slim
+#4 ...
+
+#5 [auth] library/python:pull token for registry-1.docker.io
+#5 DONE 0.0s
+
+#4 [triage-store internal] load metadata for docker.io/library/python:3.12-slim
+#4 DONE 0.9s
+
+#6 [ai internal] load .dockerignore
+#6 transferring context: 2B done
+#6 DONE 0.0s
+
+#7 [triage-store internal] load .dockerignore
+#7 transferring context: 2B done
+#7 DONE 0.0s
+
+#8 [helpdesk-adapter internal] load build context
+#8 transferring context: 724B done
+#8 DONE 0.0s
+
+#9 [ai internal] load build context
+#9 transferring context: 2.37kB done
+#9 DONE 0.0s
+
+#10 [llm-adapter 1/3] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#10 resolve docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016 0.0s done
+#10 sha256:286d8c291daa64125703b22c3d009462bcae0b630eaa16ad5b934502c4917233 248B / 248B 0.1s done
+#10 sha256:286d8c291daa64125703b22c3d009462bcae0b630eaa16ad5b934502c4917233 248B / 248B 0.1s done
+#10 sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 12.12MB / 12.12MB 0.2s done
+#10 sha256:30cf67d7101c07c55eef20970bc403fbde5f8600c2c4c38b4881a2da4fffb0b6 0B / 1.29MB 0.2s
+#10 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 0B / 29.84MB 0.2s
+#10 sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 12.12MB / 12.12MB 0.2s done
+#10 sha256:30cf67d7101c07c55eef20970bc403fbde5f8600c2c4c38b4881a2da4fffb0b6 1.29MB / 1.29MB 0.3s done
+#10 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 29.84MB / 29.84MB 0.4s done
+#10 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 29.84MB / 29.84MB 0.4s done
+#10 extracting sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861
+#10 extracting sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 0.7s done
+#10 extracting sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 0.7s done
+#10 extracting sha256:30cf67d7101c07c55eef20970bc403fbde5f8600c2c4c38b4881a2da4fffb0b6 0.1s done
+#10 extracting sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712
+#10 extracting sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 0.3s done
+#10 extracting sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 0.3s done
+#10 extracting sha256:286d8c291daa64125703b22c3d009462bcae0b630eaa16ad5b934502c4917233 done
+#10 DONE 1.5s
+
+#11 [backend 2/3] WORKDIR /app
+#11 DONE 1.0s
+
+#12 [ai 3/3] COPY main.py /app/main.py
+#12 DONE 0.0s
+
+#13 [backend 3/3] COPY main.py /app/main.py
+#13 DONE 0.0s
+
+#14 [knowledge] exporting to image
+#14 exporting layers 0.0s done
+#14 exporting manifest sha256:d10f40027083459169211648f962cd1ec03d770257a98d3202fcc2db552468f0 0.0s done
+#14 exporting config sha256:291b0ebcf5d7a8a35fd0f5ffe02d95d8226ce6109c8cdc2d0aa7eb7ecb94ea9b 0.0s done
+#14 exporting attestation manifest sha256:5b94e061565e1073cc94cf187cbf63bd761609042270bdb20aea6e01ab4b7d7e 0.0s done
+#14 exporting manifest list sha256:c4fc4064c4ec2bd049bd652298883c2afa35eb1296b4b739da407cbcf570c169 0.0s done
+#14 naming to docker.io/library/peer_readme-knowledge:latest done
+#14 unpacking to docker.io/library/peer_readme-knowledge:latest
+#14 unpacking to docker.io/library/peer_readme-knowledge:latest 0.0s done
+#14 DONE 0.2s
+
+#15 [llm-adapter] exporting to image
+#15 exporting layers 0.0s done
+#15 exporting manifest sha256:f277f7892ff388f54f2883898eee73fc34a4909c6b06da756a38d8daf368c1b4 0.0s done
+#15 exporting config sha256:2c51ab130f3822c71cf3a5d0f8de2959a62d58cf3ef9a1bd942ac4dc24b3554a 0.0s done
+#15 exporting attestation manifest sha256:9195d201eb04a7a3c3eaa9ab4de58ac4f90c94355f93f9ffb803a3eb4e824577 0.0s done
+#15 exporting manifest list sha256:73cb71b95983ed531acf8e8eda9084f521c52f2ed5711299ca2d76648f01a44f 0.0s done
+#15 naming to docker.io/library/peer_readme-llm-adapter:latest done
+#15 unpacking to docker.io/library/peer_readme-llm-adapter:latest 0.0s done
+#15 DONE 0.2s
+
+#16 [ai] exporting to image
+#16 exporting layers 0.0s done
+#16 exporting manifest sha256:41d52652b143d2e1330f17b491a550d4e1476e9dcffd59cad6b7d98c9cf93e9c done
+#16 exporting config sha256:5485391fc97e3dffff38896d411b774cb82bf16e9098f364966257d8fa25bd55 0.0s done
+#16 exporting attestation manifest sha256:90c92575b1a29607e15bba0393d23745e6fae08605948e35bca7be3d0389c133 0.0s done
+#16 exporting manifest list sha256:d4ccbaf93e75052a2d05f0f34b8691f4ab6b30eb51f601345b930263e32fb05e 0.0s done
+#16 naming to docker.io/library/peer_readme-ai:latest done
+#16 unpacking to docker.io/library/peer_readme-ai:latest 0.0s done
+#16 DONE 0.2s
+
+#17 [triage-store] exporting to image
+#17 exporting layers 0.0s done
+#17 exporting manifest sha256:5eebb99da64d917398fbcd5899b76a451b4256017064f22cbf13a9721c42e638 0.0s done
+#17 exporting config sha256:4ed36f5eba169069d4b175559ac4cb7e7eba41e76caaf9b2760e4a7e2a27c732 0.0s done
+#17 exporting attestation manifest sha256:9b96e35495cba7283dad026e1fc3fba8e8900e0bdc697c5e72eb6db475341016 0.0s done
+#17 exporting manifest list sha256:92684b3c0beceadd6620dbdad265bc51087db4f5633cb562a30974e08228b403 0.0s done
+#17 naming to docker.io/library/peer_readme-triage-store:latest done
+#17 unpacking to docker.io/library/peer_readme-triage-store:latest 0.0s done
+#17 DONE 0.2s
+
+#18 [backend] exporting to image
+#18 exporting layers 0.0s done
+#18 exporting manifest sha256:171b5079bd19c044ce91e1eab85fab2d70c294131c1a59aea0a75bfec6c29d5d 0.0s done
+#18 exporting config sha256:d9aa74e03ae387b661741582649d60a16e37d12085e2a3e6ca360fc9b97af963 0.0s done
+#18 exporting attestation manifest sha256:de9b493879a3f1bb8d02d16c787d8b97c8d0b37befc2a7ff69a77e29dac3ba4a 0.0s done
+#18 exporting manifest list sha256:763408b70063a1735b2e1bf62c32961c83cdfcc07b3e3b1aa7bc8c475c94c5b9 0.0s done
+#18 naming to docker.io/library/peer_readme-backend:latest done
+#18 unpacking to docker.io/library/peer_readme-backend:latest 0.0s done
+#18 DONE 0.2s
+
+#19 [event-ingress] exporting to image
+#19 exporting layers 0.0s done
+#19 exporting manifest sha256:3de1aba31f1febd1bc15f983fb6287367f49eba60c0d9052fc7561da40c75df1 0.0s done
+#19 exporting config sha256:d5e5723fd92b64e70b4eafc073e158a89f21905b285f15925d1bdbca2bed84e8 0.0s done
+#19 exporting attestation manifest sha256:f1fab55a8c181b826970bca6d0ab7bbde688de415c0a93f6cdbadc284dcd05cc 0.0s done
+#19 exporting manifest list sha256:19363413025dae1912ba14684e98e64c8a28116a64877052ef27a82eb1b0d668 0.0s done
+#19 naming to docker.io/library/peer_readme-event-ingress:latest done
+#19 unpacking to docker.io/library/peer_readme-event-ingress:latest 0.0s done
+#19 DONE 0.2s
+
+#20 [helpdesk-adapter] exporting to image
+#20 exporting layers 0.0s done
+#20 exporting manifest sha256:f74410f43bdaaf53902b137dfa771c6a3856642b54c0ed8f13a28a151694a5a6 0.0s done
+#20 exporting config sha256:cefa45cd54b9122ba1ef8cfd3c03ef9320c335cfc2d78c39509f503f9a644d36 0.0s done
+#20 exporting attestation manifest sha256:ef98b3e5e7609da4245d2d581d3b32b11d05f06764ab27f28c5263d4d0947fcf 0.0s done
+#20 exporting manifest list sha256:07d820604f9729828b90558037bc3c816ef761328701c4ae901eee8378d78769 0.0s done
+#20 naming to docker.io/library/peer_readme-helpdesk-adapter:latest done
+#20 unpacking to docker.io/library/peer_readme-helpdesk-adapter:latest 0.0s done
+#20 DONE 0.2s
+
+#21 [backend] resolving provenance for metadata file
+#21 ...
+
+#22 [llm-adapter] resolving provenance for metadata file
+#22 DONE 0.1s
+
+#23 [ai] resolving provenance for metadata file
+#23 DONE 0.1s
+
+#21 [backend] resolving provenance for metadata file
+#21 DONE 0.1s
+
+#24 [helpdesk-adapter] resolving provenance for metadata file
+#24 DONE 0.0s
+
+#25 [triage-store] resolving provenance for metadata file
+#25 DONE 0.0s
+
+#26 [event-ingress] resolving provenance for metadata file
+#26 DONE 0.0s
+
+#27 [knowledge] resolving provenance for metadata file
+#27 DONE 0.1s
+ Image peer_readme-llm-adapter Built 
+ Image peer_readme-ai Built 
+ Image peer_readme-event-ingress Built 
+ Image peer_readme-knowledge Built 
+ Image peer_readme-triage-store Built 
+ Image peer_readme-backend Built 
+ Image peer_readme-helpdesk-adapter Built 
+ Network peer_readme_application Creating 
+ Network peer_readme_application Created 
+ Network peer_readme_triage-data Creating 
+ Network peer_readme_triage-data Created 
+ Network peer_readme_knowledge-data Creating 
+ Network peer_readme_knowledge-data Created 
+ Network peer_readme_frontend Creating 
+ Network peer_readme_frontend Created 
+ Volume peer_readme_triage_db Creating 
+ Volume peer_readme_triage_db Created 
+ Volume peer_readme_knowledge_db Creating 
+ Volume peer_readme_knowledge_db Created 
+ Container peer_readme-helpdesk-adapter-1 Creating 
+ Container peer_readme-knowledge-1 Creating 
+ Container peer_readme-triage-store-1 Creating 
+ Container peer_readme-knowledge-db-1 Creating 
+ Container peer_readme-llm-adapter-1 Creating 
+ Container peer_readme-ai-1 Creating 
+ Container peer_readme-event-ingress-1 Creating 
+ Container peer_readme-ui-1 Creating 
+ Container peer_readme-db-1 Creating 
+ Container peer_readme-event-ingress-1 Created 
+ Container peer_readme-triage-store-1 Created 
+ Container peer_readme-knowledge-1 Created 
+ Container peer_readme-ai-1 Created 
+ Container peer_readme-llm-adapter-1 Created 
+ Container peer_readme-helpdesk-adapter-1 Created 
+ Container peer_readme-ui-1 Created 
+ Container peer_readme-db-1 Created 
+ Container peer_readme-backend-1 Creating 
+ Container peer_readme-knowledge-db-1 Created 
+ Container peer_readme-backend-1 Created 
+ Container peer_readme-llm-adapter-1 Starting 
+ Container peer_readme-triage-store-1 Starting 
+ Container peer_readme-ui-1 Starting 
+ Container peer_readme-helpdesk-adapter-1 Starting 
+ Container peer_readme-knowledge-1 Starting 
+ Container peer_readme-ai-1 Starting 
+ Container peer_readme-event-ingress-1 Starting 
+ Container peer_readme-knowledge-db-1 Starting 
+ Container peer_readme-db-1 Starting 
+ Container peer_readme-ui-1 Started 
+ Container peer_readme-knowledge-db-1 Started 
+ Container peer_readme-ai-1 Started 
+ Container peer_readme-db-1 Started 
+ Container peer_readme-db-1 Waiting 
+ Container peer_readme-helpdesk-adapter-1 Started 
+ Container peer_readme-llm-adapter-1 Started 
+ Container peer_readme-event-ingress-1 Started 
+ Container peer_readme-triage-store-1 Started 
+ Container peer_readme-knowledge-1 Started 
+ Container peer_readme-db-1 Healthy 
+ Container peer_readme-backend-1 Starting 
+ Container peer_readme-backend-1 Started 
+ Container peer_readme-knowledge-1 Waiting 
+ Container peer_readme-backend-1 Waiting 
+ Container peer_readme-ui-1 Waiting 
+ Container peer_readme-ai-1 Waiting 
+ Container peer_readme-db-1 Waiting 
+ Container peer_readme-triage-store-1 Waiting 
+ Container peer_readme-event-ingress-1 Waiting 
+ Container peer_readme-llm-adapter-1 Waiting 
+ Container peer_readme-helpdesk-adapter-1 Waiting 
+ Container peer_readme-knowledge-db-1 Waiting 
+ Container peer_readme-llm-adapter-1 Healthy 
+ Container peer_readme-knowledge-1 Healthy 
+ Container peer_readme-db-1 Healthy 
+ Container peer_readme-knowledge-db-1 Healthy 
+ Container peer_readme-ui-1 Healthy 
+ Container peer_readme-triage-store-1 Healthy 
+ Container peer_readme-ai-1 Healthy 
+ Container peer_readme-helpdesk-adapter-1 Healthy 
+ Container peer_readme-event-ingress-1 Healthy 
+ Container peer_readme-backend-1 Healthy 

@@ -1,0 +1,22 @@
+[
+  {
+    "method": "GET",
+    "path": "/health",
+    "status": 200,
+    "seconds": 0.010795836999989206,
+    "response": {
+      "status": "ok",
+      "baseline_mode": "extractive",
+      "architecture": "event-queue-v1",
+      "infrastructure": "lab04",
+      "revision": "local"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/",
+    "status": 200,
+    "seconds": 0.0033142780000048333,
+    "response": "<!doctype html>\n<html lang=\"ru\"><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n<title>Разбор обращений в поддержку</title>\n<style>body{font:16px system-ui;ba"
+  }
+]
