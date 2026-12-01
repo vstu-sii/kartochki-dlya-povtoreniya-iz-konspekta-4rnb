@@ -1,0 +1,1 @@
+{"scope": "offline_reference_bm25_not_deployed_retriever", "cases": 28, "positive_cases": 8, "mean_recall_at_3": 0.875, "no_gold_evidence_cases_with_hits": 13, "source_sha256": "7f00018ee9e2ce7b299203cdebb08c41c051f3afdba97c624ef10a6ca226b921", "api_calls": 0}
