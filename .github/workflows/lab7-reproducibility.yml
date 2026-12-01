@@ -1,36 +1,188 @@
 name: Lab7 archive reproducibility
-on:
-  workflow_dispatch:
-    inputs:
-      ref:
-        description: Exact local final tag SHA after publication
-        required: true
-        type: string
+'on':
+  push:
+    branches:
+    - lab7-delivery-review
+    paths:
+    - .github/workflows/lab7-reproducibility.yml
+    - scripts/lab7/**
+  workflow_dispatch: {}
 permissions:
   contents: read
 jobs:
-  archive-smoke:
+  own-final:
     runs-on: ubuntu-latest
     timeout-minutes: 25
+    env:
+      MODEL_PROVIDER: deterministic
+      GEMINI_API_KEY: ''
+      TELEGRAM_BOT_TOKEN: ''
+      COMPOSE_PROJECT_NAME: own_final
+      BASELINE_MODE: extractive
+      DEMO_OPERATOR_TOKEN: synthetic-lab7
     steps:
-      - uses: actions/checkout@v4
-        with:
-          ref: ${{ inputs.ref }}
-          fetch-depth: 0
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.11'
-      - run: pip install -r backend/requirements.txt -r telegram_bot/requirements.txt pytest==8.3.4 pytest-asyncio==0.25.0
-      - run: python -m pytest tests/aiogram -q -o asyncio_mode=auto
-      - run: python -m unittest discover -s tests -p 'test_*.py'
-        env:
-          MODEL_PROVIDER: deterministic
-          TELEGRAM_BOT_TOKEN: ''
-      - name: Clean Compose and UI/API smoke
-        shell: pwsh
-        run: ./scripts/lab7/check-compose.ps1
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: lab7-clean-archive
-          path: artifacts/lab7-compose/
+    - uses: actions/checkout@v4
+    - uses: actions/checkout@v4
+      with:
+        ref: a8021fcca932e54702bdd9e80db0dfdc879899af
+        path: runtime
+        fetch-depth: 0
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.11'
+    - name: Build and check documented Compose
+      working-directory: runtime
+      shell: bash
+      run: 'set -euo pipefail
+
+        mkdir -p ../artifacts/own-final
+
+        git rev-parse HEAD > ../artifacts/own-final/sha.txt
+
+        docker compose -f compose.yml config --quiet
+
+        started=$SECONDS
+
+        docker compose -f compose.yml up --build -d --wait --wait-timeout 300 2>&1
+        | tee ../artifacts/own-final/startup.log
+
+        echo "$((SECONDS-started))" > ../artifacts/own-final/startup-seconds.txt
+
+        docker compose -f compose.yml ps --format json > ../artifacts/own-final/services.json
+
+        python ../scripts/lab7/http_smoke.py --base http://localhost:8080/api --mode
+        own --output ../artifacts/own-final/http.json
+
+        curl --fail http://localhost:8080/ > ../artifacts/own-final/ui.html'
+    - name: Collect logs and clean isolated project
+      if: always()
+      working-directory: runtime
+      run: 'mkdir -p ../artifacts/own-final
+
+        docker compose -f compose.yml logs --no-color > ../artifacts/own-final/services.log
+        2>&1
+
+        docker compose -f compose.yml down -v'
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: lab7-own-final
+        path: artifacts/own-final
+  peer-readme:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      MODEL_PROVIDER: deterministic
+      GEMINI_API_KEY: ''
+      TELEGRAM_BOT_TOKEN: ''
+      COMPOSE_PROJECT_NAME: peer_readme
+      BASELINE_MODE: extractive
+      DEMO_OPERATOR_TOKEN: synthetic-lab7
+    steps:
+    - uses: actions/checkout@v4
+    - uses: actions/checkout@v4
+      with:
+        ref: c0d8e441bffdfc184f162d0fce6cb1ae0a3fe72e
+        path: peer
+        fetch-depth: 0
+        repository: vstu-sii/razbor-obrascheniy-v-podderzhku-rh5e
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.11'
+    - name: Build and check documented Compose
+      working-directory: peer
+      shell: bash
+      run: 'set -euo pipefail
+
+        mkdir -p ../artifacts/peer-readme
+
+        git rev-parse HEAD > ../artifacts/peer-readme/sha.txt
+
+        docker compose -f compose.dev.yml config --quiet
+
+        started=$SECONDS
+
+        docker compose -f compose.dev.yml up --build -d --wait --wait-timeout 300
+        2>&1 | tee ../artifacts/peer-readme/startup.log
+
+        echo "$((SECONDS-started))" > ../artifacts/peer-readme/startup-seconds.txt
+
+        docker compose -f compose.dev.yml ps --format json > ../artifacts/peer-readme/services.json
+
+        python ../scripts/lab7/http_smoke.py --base http://localhost:18085 --mode
+        peer-stubs --output ../artifacts/peer-readme/http.json
+
+        curl --fail http://localhost:18086/ > ../artifacts/peer-readme/ui.html'
+    - name: Collect logs and clean isolated project
+      if: always()
+      working-directory: peer
+      run: 'mkdir -p ../artifacts/peer-readme
+
+        docker compose -f compose.dev.yml logs --no-color > ../artifacts/peer-readme/services.log
+        2>&1
+
+        docker compose -f compose.dev.yml down -v'
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: lab7-peer-readme
+        path: artifacts/peer-readme
+  peer-delivery-release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      MODEL_PROVIDER: deterministic
+      GEMINI_API_KEY: ''
+      TELEGRAM_BOT_TOKEN: ''
+      COMPOSE_PROJECT_NAME: peer_delivery_release
+      BASELINE_MODE: extractive
+      DEMO_OPERATOR_TOKEN: synthetic-lab7
+    steps:
+    - uses: actions/checkout@v4
+    - uses: actions/checkout@v4
+      with:
+        ref: 87129a05077a14f66f802a329eee4cfd7d060056
+        path: peer
+        fetch-depth: 0
+        repository: vstu-sii/razbor-obrascheniy-v-podderzhku-rh5e
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.11'
+    - name: Build and check documented Compose
+      working-directory: peer
+      shell: bash
+      run: 'set -euo pipefail
+
+        mkdir -p ../artifacts/peer-delivery-release
+
+        git rev-parse HEAD > ../artifacts/peer-delivery-release/sha.txt
+
+        python lab05-delivery/verify-inputs.py > ../artifacts/peer-delivery-release/inputs.log
+
+        docker compose -f compose.yml config --quiet
+
+        started=$SECONDS
+
+        docker compose -f compose.yml up --build -d --wait --wait-timeout 300 2>&1
+        | tee ../artifacts/peer-delivery-release/startup.log
+
+        echo "$((SECONDS-started))" > ../artifacts/peer-delivery-release/startup-seconds.txt
+
+        docker compose -f compose.yml ps --format json > ../artifacts/peer-delivery-release/services.json
+
+        python ../scripts/lab7/http_smoke.py --base http://localhost:8000 --mode peer-release
+        --output ../artifacts/peer-delivery-release/http.json'
+    - name: Collect logs and clean isolated project
+      if: always()
+      working-directory: peer
+      run: 'mkdir -p ../artifacts/peer-delivery-release
+
+        docker compose -f compose.yml logs --no-color > ../artifacts/peer-delivery-release/services.log
+        2>&1
+
+        docker compose -f compose.yml down -v'
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: lab7-peer-delivery-release
+        path: artifacts/peer-delivery-release
