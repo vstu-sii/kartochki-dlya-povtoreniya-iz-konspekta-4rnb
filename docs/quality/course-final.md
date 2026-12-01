@@ -62,3 +62,7 @@ Red team на теге 16/16, контролируемые отказы 5/5 и g
 ## Межролевая сверка 30.11.2026
 
 Артефакты AI, Delivery и Product проверены в удалённых ветках; ссылки на коммиты и оставшиеся действия приведены в [Quality handoff](lab7-handoff.md). Упоминания gallery package и Delivery-инструкции относятся к отдельным веткам. Общая lab7-final-review содержит предыдущую версию Quality и требует переноса текущих исправлений. Production red team и ответы внешним рецензентам остаются открытыми.
+
+## Публикация окончательного архива 01.12.2026
+
+final-lab7-20261201-r2 / 2240d94d14f9c2091c7adea5f93aa0417f9582ab опубликован без перемещения прежних тегов. Независимый чистый Compose именно этого SHA прошёл: https://github.com/vstu-sii/kartochki-dlya-povtoreniya-iz-konspekta-4rnb/actions/runs/46703122165 . Все три job успешны. UI и API health — 200; offline deterministic режим, live Telegram и качество нового Gemini не измерены. Актуальные сырые доказательства Delivery — docs/evidence/lab7/docker-2026-12-01/r2-own/ общей ветки. Это обновляет статус Docker; остальные открытые ограничения отчёта сохраняются.
