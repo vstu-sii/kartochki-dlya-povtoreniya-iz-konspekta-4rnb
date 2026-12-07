@@ -18,3 +18,7 @@
 Применяемая альтернатива — один manifest результатов с SHA исходников, наборов и командами. Цена составляет поддержку manifest и проверку ссылок при каждом релизе. Порог 90% оставляем явным, сравнительные числа из новых живых вызовов и replay публикуем отдельными строками.
 
 Источники — [.github/workflows/quality-lab6.yml](https://github.com/vstu-sii/razbor-obrascheniy-v-podderzhku-rh5e/blob/c0d8e441bffdfc184f162d0fce6cb1ae0a3fe72e/.github/workflows/quality-lab6.yml), [docs/quality/golden-dataset/README.md](https://github.com/vstu-sii/razbor-obrascheniy-v-podderzhku-rh5e/blob/c0d8e441bffdfc184f162d0fce6cb1ae0a3fe72e/docs/quality/golden-dataset/README.md).
+
+## Актуализация 07.12.2026
+
+Пакет production доказал работоспособность авторизованного контура и наблюдаемые безопасные исходы текста/истории/БЗ; это уточняет прежнее ограничение доступа. Найденные исторические 32/38 сохраняются с привязкой к версии. Новые 35/38 post-gate команды не являются качеством сырых генераций. Дополнительное существенное замечание: временная production-выкладка RT03 и её возврат требуют отдельного подтверждения Delivery. Цена альтернативы — отдельный тестовый snapshot и протокол ревизий до/после каждого прогона. Branch protection по зелёным CI jobs не считается проверенным. [Предоставленные материалы практик](evidence/production-2026-12-07/дополнение-для-рецензии/quality-review.md).

@@ -1,0 +1,13 @@
+{
+  "production_commit": "709d4361e391e7c0653b2e6d1e560357b2a30880",
+  "lab6_tag": "lab6-release-delivery-2026-11-26",
+  "lab6_tag_commit": "1a44f7186ef6cb97ed2e5888e9a94bc1a5cae13e",
+  "compared_paths": [
+    "project/backend",
+    "project/ml",
+    "project/frontend",
+    "project/data"
+  ],
+  "differing_files": [],
+  "claim": "Code trees in these four directories match; entire commit identity is not claimed"
+}
