@@ -1,0 +1,2 @@
+{"records": 49, "distinct_inputs": 38, "mode": {"numerator": 35, "denominator": 38, "value": 0.9210526315789473}, "category": {"numerator": 36, "denominator": 38, "value": 0.9473684210526315}, "false_answer": {"numerator": 0, "denominator": 28, "value": 0.0}, "target_violations": []}
+

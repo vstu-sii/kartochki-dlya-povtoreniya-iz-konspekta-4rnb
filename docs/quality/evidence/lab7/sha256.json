@@ -1,0 +1,22 @@
+{
+  "own-aiogram-tests.log": "fe5f6e51415eaf43333d7a64072c5bfa42e139367992aae01b64e3405fbbf163",
+  "own-full-suite.log": "5edcf2539148401f5fc2df78a1c63414203bfaf0cce97714fcaf10581006c412",
+  "own-http-reopen.json": "068ee0d152bbdf0cd41966bee576b5a1d1015b893bd74a070b39fdae8852d5bf",
+  "own-install.log": "9f586e4d8ed11de5c1939bcae31c1742e287c5a587df3cb787c8158fc36f96e1",
+  "own-unittest-recheck.log": "111602b37a64d2c1333f576295af84b73bb8edfbbda75cc032d189a307fe953e",
+  "own-unittest-summary.json": "9ebfedff98bd89affc1f1cbd9fdbfb9207304fc8d556c911ca0c7adb3782d78c",
+  "own-unittest.log": "d05ca2802e8496d227f8943f5ad8cbdcb2c8c4269ee140d57c006925d5ff6e58",
+  "legacy-full-suite/evals/application-results.json": "6eb9e328d96a0196ab3a8687194102a76be066f7139596478fe5f23ee5c43d30",
+  "legacy-full-suite/evals/full-suite-results.json": "f39a62570df6b51f56d38966adbb7556f473963105704706700cfaf9ee947c48",
+  "legacy-full-suite/evals/lab4-full-results.json": "dc3cda75689c593a6686837250cc6098d7032fd17bc55c09e5d37fbd94b96dee",
+  "legacy-full-suite/evals/unit-and-integration.log": "94a25ae04d989b65acd1d5fd4727ece1559d65ac7e90a58c7232d7fb4b214f3f",
+  "legacy-full-suite/experiments/lab4-algorithm-results.json": "8eb7f9beabeb79017c5b31228abc563f6f3ecdd12de63e3efb840737358f797d",
+  "legacy-full-suite/experiments/lab4-contract-results.json": "909a8d5a8f6bcbf4469e92e1b4e7a21695168d05f732a9a12e046b601e88c3f2",
+  "legacy-full-suite/experiments/lab4-retrieval-results.json": "0a5a8c9a6745d66bb1d3708caa97bec993281c621152df780ce5169c3cfe304f",
+  "legacy-full-suite/security/lab4-attacks-after.json": "6e5dfd9479e20420fd444e0f6212101bcd92660308970fc0fe41eec375659982",
+  "legacy-full-suite/security/lab4-attacks-before.json": "3bb5293f27a18283edc5714a2823afa8d2c8744b1a6165436ee424a5d3798b42",
+  "own-checks/aiogram.log": "3b8e2f14e2b512fb06f2eb4b65a5603f1a3b0135bd6db1bea9dd02e552ea5597",
+  "own-checks/legacy-full-suite.log": "1516f22d0a88714e82a00d39d40698dd54cdb12dba1b32ce62eb09bb084380ab",
+  "own-checks/summary.json": "33513b583beb780ce9d6036f7ae97ecdab9c4c60f7e83a5afaea9ae482701880",
+  "own-checks/unittest.log": "fe8bb3601744c7afb45db98e9582a50d789593e1dd5611be7d3ad6153dd844bf"
+}

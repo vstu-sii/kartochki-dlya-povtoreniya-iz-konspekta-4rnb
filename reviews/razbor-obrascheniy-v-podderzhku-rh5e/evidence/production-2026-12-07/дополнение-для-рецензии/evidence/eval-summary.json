@@ -1,0 +1,33 @@
+{
+  "source_commit": "709d4361e391e7c0653b2e6d1e560357b2a30880",
+  "source_method": "git archive of exact production revision; no source edits",
+  "date": "2026-12-07T09:14:40.005967+00:00",
+  "external_model_calls": 0,
+  "checks": [
+    {
+      "check": "legacy-full-golden",
+      "command": [
+        "python",
+        "tests/evals/evaluate_model.py",
+        "--require-targets",
+        "--output",
+        "<EVIDENCE_OUTPUT>"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 5.594,
+      "log": "legacy-full-golden.log"
+    },
+    {
+      "check": "cascade-release",
+      "command": [
+        "python",
+        "tests/evals/cascade_release.py",
+        "--output",
+        "<EVIDENCE_OUTPUT>"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 6.047,
+      "log": "cascade-release.log"
+    }
+  ]
+}

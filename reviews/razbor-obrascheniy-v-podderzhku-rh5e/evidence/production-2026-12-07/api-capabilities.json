@@ -1,0 +1,53 @@
+{
+  "url": "https://siiski-volchkova-shared-repository-ic7x.onrender.com/openapi.json",
+  "checked_at": "2026-12-07T09:10:25.854918+00:00",
+  "http_status": 200,
+  "paths_and_methods": {
+    "/health": [
+      "get"
+    ],
+    "/metrics": [
+      "get"
+    ],
+    "/": [
+      "get"
+    ],
+    "/api/quota/tokens": [
+      "get"
+    ],
+    "/api/analyses": [
+      "post"
+    ],
+    "/api/proposals": [
+      "get"
+    ],
+    "/api/proposals/{proposal_id}": [
+      "get"
+    ],
+    "/api/jobs/{job_id}/attempts": [
+      "get"
+    ],
+    "/api/proposals/{proposal_id}/reviews": [
+      "post"
+    ],
+    "/internal/snapshots": [
+      "post"
+    ],
+    "/ingress/events": [
+      "post"
+    ],
+    "/api/demo/tickets": [
+      "post"
+    ],
+    "/api/jobs/{job_id}": [
+      "get"
+    ],
+    "/api/tickets": [
+      "get"
+    ],
+    "/api/traces": [
+      "get"
+    ]
+  },
+  "kb_mutation_endpoint_found": false
+}
