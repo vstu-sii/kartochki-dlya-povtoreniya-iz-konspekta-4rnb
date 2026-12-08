@@ -10,7 +10,7 @@ Telegram-бот для подготовки к устному ответу. За
 
 ## Поднять архив через год
 
-Требуются Git и Docker Engine с Compose v2. Тег final опубликован на GitHub. Обновлённый архив документов и проверок выпускается новым тегом final-lab7-20261201-r2; старый final сохраняется. Клонирование ниже загружает его из репозитория; старые теги не перемещаются.
+Требуются Git и Docker Engine с Compose v2. Тег final опубликован на GitHub. Обновлённый архив документов и проверок выпускается новым тегом final-lab7-20261201-r2; старый final сохраняется. Команды ниже открывают обновлённый тег. На Windows выполните их из короткого пути без глубоких вложений, например `C:\work`.
 
 ```powershell
 git clone https://github.com/vstu-sii/kartochki-dlya-povtoreniya-iz-konspekta-4rnb.git flashcards
@@ -28,6 +28,14 @@ Invoke-RestMethod http://localhost:8080/api/health
 ```
 
 Web UI находится на http://localhost:8080, OpenAPI — http://localhost:8080/api/docs. Остановить сервисы с сохранением данных можно командой docker compose down. Повторный up использует сохранённый postgres-data volume. Веб-сервис Render использует единый корневой Dockerfile, Compose запускает отдельный telegram-bot. Одновременно один Telegram-токен должен обслуживаться одним активным адаптером.
+
+## Диагностика локального запуска
+
+- Проверьте конфигурацию командой `docker compose -f compose.yml config --quiet`.
+- После запуска проверьте все контейнеры через `docker compose -f compose.yml ps -a`. Сервисы с healthcheck должны быть `healthy`. У остальных проверьте, что они запущены и не перезапускаются.
+- Если Loki на Windows сообщает `config does not exist`, проверьте файл `monitoring/loki/loki-config.yml`, затем выполните `docker compose -f compose.yml logs loki promtail`. Если существующий файл не читается из глубокой папки, повторите запуск из короткого пути.
+- Если `/api/health` показывает `commit_sha=unknown`, сверяйте версию локального checkout командами `git rev-parse HEAD` и `git rev-parse 'final-lab7-20261201-r2^{commit}'`.
+- Для первой проверки достаточно открыть UI и `/api/health` с моделью `deterministic`. Этот запуск подтверждает работоспособность локального контура. Доставку Telegram и живой Gemini проверяйте отдельно.
 
 ## Настройка Telegram
 
